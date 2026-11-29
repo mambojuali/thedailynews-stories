@@ -1,0 +1,51 @@
+{
+  "id": "2026-11-29-aaronson-ai-encryption-rumours",
+  "title": "Scientist says rumoured AI code-breaking poses no immediate threat",
+  "slug": "aaronson-ai-encryption-rumours",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "encryption",
+    "artificial intelligence",
+    "cyber security",
+    "openai",
+    "anthropic",
+    "asd"
+  ],
+  "image_query": [
+    "padlock",
+    "computer server room",
+    "fibre optic cable"
+  ],
+  "excerpt": "Computer scientist Scott Aaronson says an expected AI breakthrough in code-breaking theory will not put today's encryption in immediate danger.",
+  "content_html": "<p>A prominent US computer scientist whose claims about secret artificial intelligence breakthroughs rattled cryptocurrency and security circles this week has said an expected result in code-breaking theory will not put today's encryption at immediate risk.</p><p>Scott Aaronson, a theoretical computer scientist and quantum computing researcher, wrote on his blog on 25 November that he was \"virtually certain, from multiple reliable sources\" that leading AI labs were holding one or more major results in cryptography. In the same post he said he was far less sure what those results were, and warned that rumours could be distorted as they spread.</p><h2>A walk-back on the biggest fears</h2><p>Online speculation quickly focused on whether AI systems had found a fast way to factor large numbers, which would undermine RSA, one of the systems that protects banking, web traffic and digital signatures. Aaronson later edited a comment on his blog to say the parts he was confident about fell well short of that.</p><p>In a post on 27 November, he said he expected AI labs to soon release a significant advance in theoretical cryptanalysis, the study of how codes can be broken. He said it \"will not lead to imminent danger for any currently deployed cryptosystems\". He added that he had heard many other rumours, including of breaks that would be dangerous if true, but had no specific information to support them.</p><p>No AI company has commented publicly on the rumours, and no fast factoring method or confirmed break of RSA has been published, according to Dealroom News.</p><h2>Why the claims were taken seriously</h2><p>The speculation follows a run of maths results credited to AI. On 23 November, Anthropic and OpenAI each released computer-checked proofs on a long-standing problem in complexity theory, and OpenAI has since posted papers on matrix multiplication and the Fourier transform, Dealroom reported. Aaronson has said he treats the machine-verified proofs as likely correct, though they have not yet been independently reviewed.</p><p>The claims rippled through the crypto industry. Charles Guillemet, chief technology officer at hardware wallet maker Ledger, said he had heard similar rumours but that it was hard to tell what was true, according to Forbes. Forbes also reported that Bank of England governor Andrew Bailey told the Financial Times AI companies should be cautious about releasing their latest models.</p><h2>The Australian picture</h2><p>Australia's cyber security agency already expects today's public-key encryption to be retired. The Australian Signals Directorate's guidance says organisations should stop using traditional systems such as RSA and elliptic-curve methods by the end of 2030, and move to approved post-quantum algorithms, with critical systems to be transitioned first.</p><p>That timetable was set because of the long-term threat from quantum computers. The latest debate has raised the question of whether advances in AI could add pressure to move faster.</p>",
+  "sources": [
+    {
+      "name": "Scott Aaronson, Shtetl-Optimized — post of 25 November 2026",
+      "url": "https://scottaaronson.blog/?p=10379"
+    },
+    {
+      "name": "Scott Aaronson, Shtetl-Optimized — 'Every call' (27 November 2026)",
+      "url": "https://scottaaronson.blog/?p=10387"
+    },
+    {
+      "name": "Scott Aaronson, Shtetl-Optimized — post of 24 November 2026",
+      "url": "https://scottaaronson.blog/?p=10362"
+    },
+    {
+      "name": "Dealroom News — AI labs likely sitting on crypto 'bombshells', Aaronson says",
+      "url": "https://dealroom.co/news/175858-ai-labs-likely-sitting-on-crypto-bombshells-aaronson-says/"
+    },
+    {
+      "name": "Forbes — Fears of secret AI 'bombshells' trigger crypto warnings",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/11/27/no-reason-to-panic-yet-fears-of-secret-ai-bombshells-trigger-urgent-bitcoin-and-crypto-price-warnings/"
+    },
+    {
+      "name": "Australian Signals Directorate (cyber.gov.au) — Planning for post-quantum cryptography",
+      "url": "https://www.cyber.gov.au/business-government/secure-design/planning-for-post-quantum-cryptography"
+    }
+  ],
+  "editor_notes": "Fresh: Aaronson's 27 Nov post and continuing coverage (Guardian 28 Nov, not readable, not used). Framed around what is and isn't confirmed; rumours explicitly labelled unverified; no claim that any lab has broken encryption. Quotes: two, from Aaronson's own blog (primary), both <20 words, attributed. Guillemet and Bailey attributed to Forbes (Bailey via FT, as reported). Lab proofs attributed to Dealroom and cross-checked against Aaronson's 24 Nov post. Labs' no-comment per Dealroom. ASD 2030 deadline and critical-systems-first from cyber.gov.au primary page. Affiliation not stated (unverified). No crypto price/financial advice. Headline 66 chars; excerpt <160; Australian spelling; image_query objects only.",
+  "created_at": "2026-11-29T12:00:00+10:00",
+  "run": "2026-11-29-1200"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-29-taiwan-local-elections-dpp-gains-kmt-holds-taipei",
+  "title": "Taiwan's ruling party doubles local seats as KMT keeps hold of Taipei",
+  "slug": "taiwan-local-elections-dpp-gains-kmt-holds-taipei",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "taiwan",
+    "elections",
+    "dpp",
+    "kuomintang",
+    "china",
+    "nuclear power"
+  ],
+  "image_query": [
+    "Taipei City Hall",
+    "Taichung City Hall",
+    "Taipei 101 skyline"
+  ],
+  "excerpt": "Taiwan's DPP won 10 of 22 local leadership posts and retook Taichung, while the KMT kept Taipei and voters backed a nuclear power referendum.",
+  "content_html": "<p>Taiwan's governing Democratic Progressive Party (DPP) has doubled its hold on local government in Saturday's municipal elections, winning back the central city of Taichung, while the opposition Kuomintang (KMT) kept the capital, Taipei.</p><p>The DPP took 10 of the 22 city and county leadership posts, up from five at the last local elections in 2022, according to Taiwan's Central News Agency (CNA). The KMT won 11, down from 14, and an independent held the remaining seat in Hsinchu City.</p><p>The two major parties split Taiwan's six largest cities three each. Four years ago the KMT held four of them.</p><h2>Key results</h2><ul><li><strong>Taipei:</strong> KMT mayor Chiang Wan-an won a second term, defeating DPP challenger Puma Shen by about eight percentage points, according to CNA and public broadcaster TaiwanPlus.</li><li><strong>Taichung:</strong> the DPP's Ho Hsin-chun narrowly beat the KMT's Johnny Chiang, ending eight years of KMT control of the city.</li><li><strong>New Taipei and Taoyuan:</strong> both stayed with the KMT, with Lee Shu-chuan winning a close race in New Taipei.</li><li><strong>Tainan and Kaohsiung:</strong> both stayed with the DPP. Chen Ting-fei is set to become Tainan's first female mayor.</li></ul><p>The DPP also gained Changhua, Yilan, Hsinchu County, Yunlin and Chiayi City, but lost the island county of Penghu to the KMT. The races in Yunlin and Hualien were extremely tight, and losing candidates in both have said they will seek recounts.</p><p>Voters also backed a KMT-proposed national referendum calling for the use of nuclear power and an end to the government's nuclear-free policy. With most votes counted on Saturday night, about 7.1 million people had voted yes and 4.4 million no, clearing the threshold of roughly five million yes votes, according to the Central Election Commission figures reported by CNA. Taiwan shut its last nuclear reactor in May 2025.</p><h2>China watches</h2><p>The vote was closely watched by Beijing, which claims Taiwan as its territory. On the eve of polling, Taiwan's defence ministry said 33 Chinese military aircraft and eight warships had operated around the island, Reuters reported, while Chinese state media accused the United States of interfering in the election.</p><h2>Reaction</h2><p>President Lai Ching-te, who also leads the DPP, said the outcome showed that \"election results reflect the true voice of the people\", according to TaiwanPlus.</p><p>KMT chair Cheng Li-wun called the result a setback compared with 2022 and promised a full review, saying the party would examine its performance \"in every city, county, and constituency\", CNA reported.</p><p>The results are seen as a test of both parties ahead of presidential and parliamentary elections due in early 2028. The KMT has not yet named its presidential candidate, Reuters reported.</p>",
+  "sources": [
+    {
+      "name": "Focus Taiwan (CNA) — DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei",
+      "url": "https://focustaiwan.tw/politics/202611290003"
+    },
+    {
+      "name": "Focus Taiwan (CNA) — Taiwan local elections live results",
+      "url": "https://focustaiwan.tw/politics/202611285002"
+    },
+    {
+      "name": "TaiwanPlus — KMT Taipei mayor Chiang Wan-an wins second term as DPP expands local footprint",
+      "url": "https://www.taiwanplus.com/news/taiwan-news/politics/261129002/kmt-taipei-mayor-chiang-wan-an-wins-second-term-as-dpp-expands-local-footprint"
+    },
+    {
+      "name": "Reuters via Investing.com — Taiwan's ruling party gains ground in local elections watched by China",
+      "url": "https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403"
+    }
+  ],
+  "editor_notes": "Fresh: polls closed 28 Nov, results 28-29 Nov. Seat totals (DPP 10, KMT 11, ind 1) from CNA final tally; Reuters' earlier 'at least nine' superseded and not used. Municipality winners/flips from CNA live blog; Taipei ~8-point margin matches CNA and TaiwanPlus. Referendum figures are partial (CEC 9pm via CNA) and labelled as such. China military activity attributed to Reuters. Two quotes (Lai via TaiwanPlus, Cheng via CNA), both <20 words, attributed. Balance: DPP and KMT both given results and reaction. Close races flagged with recounts; no winners stated for Yunlin/Hualien beyond 'tight'. No minors/court issues. Headline 70 chars; excerpt <160; Australian spelling (defence); image_query places only.",
+  "created_at": "2026-11-29T12:00:00+10:00",
+  "run": "2026-11-29-1200"
+}
