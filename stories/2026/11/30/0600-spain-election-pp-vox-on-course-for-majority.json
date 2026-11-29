@@ -1,0 +1,58 @@
+{
+  "id": "2026-11-30-spain-election-pp-vox-on-course-for-majority",
+  "title": "Spain's conservatives lead count and could govern with far-right Vox",
+  "slug": "spain-election-pp-vox-on-course-for-majority",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "spain",
+    "spanish election",
+    "pedro sanchez",
+    "alberto nunez feijoo",
+    "vox"
+  ],
+  "image_query": [
+    "Congress of Deputies Madrid",
+    "Palacio de las Cortes Madrid",
+    "Puerta del Sol Madrid"
+  ],
+  "excerpt": "Partial results from Spain's snap election put the conservative Popular Party first, with Vox's support needed to reach a majority.",
+  "content_html": "<p>Spain's conservative Popular Party (PP) has taken a clear lead in the count from Sunday's snap general election, and with the far-right Vox party appears on track to command a majority in parliament, partial results show.</p><p>With about 73 per cent of votes counted by 10.15pm Madrid time (7.15am AEST on Monday), provisional Interior Ministry figures gave the PP, led by Alberto Núñez Feijóo, 134 of the 350 seats in the Congress of Deputies. Prime Minister Pedro Sánchez's Socialist Party (PSOE) was second on 117 seats and Vox, led by Santiago Abascal, third on 50, up from 33 at the last election in 2023.</p><p>That would give the PP and Vox about 184 seats between them, comfortably above the 176 needed for a majority. The PP held about 32 per cent of the counted vote, the PSOE about 29 per cent and Vox almost 16 per cent.</p><p>Smaller parties included the Catalan party ERC on 11 seats and the left-wing Frente Amplio on 10, according to the provisional count. AFP and CNN both reported the right-wing bloc was on course for a majority as the count passed the halfway mark.</p><p>The figures are not final. Votes cast by Spaniards living abroad have yet to be added and could still change the outcome in close seats.</p><p>A PP government relying on Vox would bring the far right into national government for the first time since the end of Francisco Franco's dictatorship in 1975. The two parties already govern together in four of Spain's regions. Before polling day Feijóo said he would seek parliamentary support agreements with Vox.</p><p>Sánchez, who has led Spain for eight years but has lacked a reliable majority since 2023, called the election in early October ahead of the vote due in 2027. The decision followed parliament's rejection of his emergency housing measures, which included tighter limits on evictions and automatic renewal of rental contracts.</p><p>Housing had become a national flashpoint after an elderly woman was evicted in September from the Madrid flat she had rented for more than 70 years. Her case sparked protests across the country, and she died in hospital in October.</p><p>Casting his vote in Madrid on Sunday, Sánchez said the election \"is very important not only for Spain, but also for Europe\", and described a PP-Vox coalition as a step backwards.</p><p>Turnout was heavy throughout the day. By 6pm the ministry recorded 68.1 per cent participation, a record for that hour, and provisional figures put final turnout at about 79 per cent.</p><p>No party leader had claimed victory or conceded defeat at the time of publication.</p>",
+  "sources": [
+    {
+      "name": "ElectoralLab — 29N results (provisional Interior Ministry data, 72.72% counted)",
+      "url": "https://electorallab.com/resultados-29n.html"
+    },
+    {
+      "name": "La Voz del Sur — PP and Vox exceed absolute majority with more than half counted",
+      "url": "https://www.lavozdelsur.es/actualidad/politica/elecciones-generales/pp-y-vox-superan-ampliamente-la-mayoria-absoluta-con-mas-de-la-mitad-de-los-votos-escrutados.html"
+    },
+    {
+      "name": "France 24 (AFP) — Spain live: vote count under way",
+      "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+    },
+    {
+      "name": "CNN — Conservatives win Spain's election but need far right to govern, partial results show",
+      "url": "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl"
+    },
+    {
+      "name": "Euronews — PP and Vox projected to secure narrow majority",
+      "url": "https://www.euronews.com/2026/11/29/pp-and-vox-projected-to-secure-narrow-parliamentary-majority-in-poll-as-schools-close-in-s"
+    },
+    {
+      "name": "AFP via Yahoo News — Sánchez prays for election miracle",
+      "url": "https://www.yahoo.com/news/politics/articles/sanchez-prays-election-miracle-voting-084147715.html"
+    },
+    {
+      "name": "RTÉ — Elderly Madrid woman's eviction case",
+      "url": "https://www.rte.ie/news/europe/2026/1007/1594479-spain-madrid-elderly-woman/"
+    },
+    {
+      "name": "Al Jazeera — Spain elections live",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election"
+    }
+  ],
+  "editor_notes": "Seat and vote figures are PROVISIONAL Interior Ministry data at 72.72% counted (22:15 Madrid), via ElectoralLab; matched within one or two seats by La Voz del Sur (>50% counted) and OKDiario (70%); overall picture (PP first, right bloc on course for majority) corroborated by AFP/France 24 and CNN headlines. Story is explicitly framed as partial results. Exit polls omitted because Sigma Dos and SW Demoscopia contradicted each other. Human editor: please refresh seat numbers against the final provisional count before publishing. Turnout comparison with 2023 omitted (sources used different baselines). Evicted woman not named. One quote (Sánchez, 15 words, AFP/political.org), attributed. Balance: PP plans, Vox, and Sánchez/PSOE position all included. Australian spelling checked.",
+  "created_at": "2026-11-30T07:30:00+10:00",
+  "run": "2026-11-30-0600"
+}
