@@ -1,0 +1,61 @@
+{
+  "id": "2026-11-30-builder-collapses-construction-slowdown-buyers",
+  "title": "Builder collapses and a lending slump weigh on new home construction",
+  "slug": "builder-collapses-construction-slowdown-buyers",
+  "format": "explainer",
+  "category": "Property",
+  "tags": [
+    "construction",
+    "builders",
+    "insolvency",
+    "housing supply",
+    "building approvals"
+  ],
+  "image_query": [
+    "house under construction timber frame",
+    "residential construction site Australia"
+  ],
+  "excerpt": "Construction leads insolvencies and investor lending has fallen by a record. What it means for buyers, builders and housing supply.",
+  "content_html": "<p>Australia's home-building industry is heading into 2027 under pressure from two sides: a record number of builders have failed in recent years, and the buyers and investors who fund new homes have pulled back sharply as interest rates rose.</p>\n<h2>What happened</h2>\n<p>About 3,470 construction companies entered insolvency for the first time in 2025-26, according to ASIC data. That is the second-highest total on record after 2024-25, and construction made up nearly a quarter of all company failures.</p>\n<p>Finance for new building is also falling. ABS lending figures released on 11 November showed new home lending across all borrower types fell in the September quarter, with investor loans down a record 30.6 per cent. Lending for the construction of new homes also declined, although new builds made up a record share of the investor loans that were written, according to analysis of the ABS data by The Good Builder.</p>\n<p>Approvals, the pipeline for future building, are softening. The ABS said private house approvals fell 5.3 per cent in September, the largest monthly drop since August 2025, with falls in every state. Total approvals rose only because of a rebound in apartments.</p>\n<p>The value of residential building approved slipped 2.8 per cent to about $11.1 billion in September. Analysis of the ABS trend series by The Good Builder found monthly growth in house approvals has slowed in every month of 2026, from about 1.8 per cent in January to 0.1 per cent in September.</p>\n<p>There is one partial offset. Because investors are buying far fewer existing homes, new builds made up a record 27.6 per cent of investor loans in the September quarter, on The Good Builder's calculations.</p>\n<h2>Why it matters</h2>\n<p>Australia has a national target of 1.2 million new homes over five years to mid-2029, and construction has run well below the pace needed to meet it. A downturn in building would make the shortfall larger, which could keep upward pressure on rents and prices once the market recovers.</p>\n<p>Builders are caught in a squeeze. Many residential jobs are signed on fixed-price contracts, so rising costs for labour, materials and finance come out of the builder's margin. When sales slow, the cash flow that funds those contracts dries up.</p>\n<p>Falling home values add to the strain. Cotality data show national values 6.7 per cent below their March peak, and NAB expects capital-city values to fall about 14 per cent from peak to trough. When values fall, some buyers struggle to settle off-the-plan purchases because the bank's valuation comes in below the contract price.</p>\n<h2>What it means for you</h2>\n<p><strong>Building a home:</strong> Check the builder's licence and history with the state regulator, and confirm home warranty insurance (called domestic building insurance or a similar name in some states) is in place before paying a deposit. Payments should match completed stages of work.</p>\n<p><strong>Buying off the plan:</strong> Get the contract reviewed, understand the sunset clause and plan for the possibility of a low valuation at settlement.</p>\n<p><strong>If your builder collapses:</strong> Contact the state building regulator and your warranty insurer quickly. Cover and claim rules differ between states.</p>\n<p><strong>Tradespeople and subcontractors:</strong> Security of payment laws in each state set timeframes for getting paid. Unpaid trades are often the hardest hit when a builder fails.</p>\n<h2>What's next</h2>\n<p>The September quarter GDP figures, due on Wednesday, and October building approvals, due in early December, and will show how much residential construction contributed to growth. The Reserve Bank's 8 December decision and any change to its outlook for rates will shape whether buyers return in 2027.</p>\n<p>Some in the industry see a silver lining: a slower market can ease the trade and materials shortages that drove costs up over the past five years.</p>",
+  "sources": [
+    {
+      "name": "Cyberate — Australian construction insolvencies FY2025-26 (ASIC Series 1)",
+      "url": "https://cyberate.com.au/insights/one-source-two-insolvency-numbers"
+    },
+    {
+      "name": "ASIC — Corporate Insolvency Update, Issue 41, October 2026",
+      "url": "https://www.asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-41-october-2026"
+    },
+    {
+      "name": "ABS — Lending Indicators, September quarter 2026 (via Mirage News release copy)",
+      "url": "https://www.miragenews.com/australias-largest-ever-quarterly-fall-led-by-1775295/"
+    },
+    {
+      "name": "The Good Builder — Construction lending falls in September quarter 2026",
+      "url": "https://thegoodbuilder.com.au/building-was-the-bright-spot-in-home-lending-last-quarter-the-september-numbers-are-in/"
+    },
+    {
+      "name": "ABS — Total dwelling approvals rise 5.1% in September",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/total-dwelling-approvals-rise-51-september"
+    },
+    {
+      "name": "The Good Builder — House approvals slip in every state",
+      "url": "https://thegoodbuilder.com.au/house-approvals-slip-in-every-state-as-the-2026-trend-loses-pace/"
+    },
+    {
+      "name": "Cotality — Housing downturn broadens as Brisbane and Perth lead the decline",
+      "url": "https://www.cotality.com/au/insights/articles/housing-downturn-broadens-as-brisbane-and-perth-lead-the-decline"
+    },
+    {
+      "name": "NAB — Australian Forward View, November 2026",
+      "url": "https://www.nab.com.au/news/economy-markets/australian-forward-view-november-2026"
+    },
+    {
+      "name": "Broker News — House approvals record largest fall since August 2025",
+      "url": "https://www.brokernews.com.au/news/breaking-news/australian-house-approvals-record-largest-fall-since-august-2025-290241.aspx"
+    }
+  ],
+  "editor_notes": "Editor-requested piece on construction/developer collapses. No individual builder named. 1.2m homes target is the National Housing Accord (federal). 'October building approvals due this week' — ABS approvals typically released early in the month; verify the date before publishing. Consumer guidance general. 616 words, explainer format (in-depth on editor request).",
+  "created_at": "2026-11-30T20:30:00+10:00",
+  "run": "editor"
+}

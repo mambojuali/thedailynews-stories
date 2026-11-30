@@ -1,0 +1,61 @@
+{
+  "id": "2026-11-30-rising-unemployment-cooling-rents",
+  "title": "Rents start to cool as vacancies rise and the jobs market softens",
+  "slug": "rising-unemployment-cooling-rents",
+  "format": "explainer",
+  "category": "Property",
+  "tags": [
+    "rents",
+    "rental market",
+    "vacancy rate",
+    "sqm research",
+    "melbourne"
+  ],
+  "image_query": [
+    "apartment buildings Melbourne",
+    "for lease sign Australia"
+  ],
+  "excerpt": "Vacancy rates are at their highest in years and Melbourne rents have fallen two months running. Renters may get some relief in 2027.",
+  "content_html": "<p>After years of record rent rises, Australia's rental market is showing the clearest signs of easing since before the pandemic. Analysts link the shift to higher vacancies, stretched affordability and a weakening jobs market, and some expect the cooling to continue into 2027.</p>\n<h2>What happened</h2>\n<p>SQM Research reported that the national rental vacancy rate rose to 1.5 per cent in October, up from 1.4 per cent in September and 1.3 per cent in August. Melbourne now has the highest vacancy rate of any capital at 2.0 per cent, and its combined rents fell 1.0 per cent in October to about $686 a week, the second monthly fall in a row.</p>\n<p>SQM managing director Louis Christopher noted that because the firm counts only listings advertised for three weeks or more, the rise means <strong>\"rental properties are taking longer to lease\"</strong>. He said rents usually rise through spring, so falls alongside rising vacancies suggested more than new supply was at work.</p>\n<p>Cotality's quarterly review showed national rents rose just 0.5 per cent in the September quarter, taking the national median to $713 a week, while its measure of the vacancy rate rose from 1.7 to 2.1 per cent. Sydney rents fell 0.4 per cent over the quarter.</p>\n<p>Annual rent growth is still positive. SQM puts it at 6.4 per cent, but the pace has slowed sharply in the larger capitals.</p>\n<h2>City by city</h2>\n<ul><li><strong>Sydney:</strong> SQM's vacancy rate held at 1.8 per cent in October, with about 13,900 homes listed for rent, up from 1.3 per cent a year earlier.</li>\n<li><strong>Melbourne:</strong> the highest vacancy rate of any capital at 2.0 per cent, with about 10,800 listings and rents falling.</li>\n<li><strong>Brisbane:</strong> SQM recorded falls in both house and unit asking rents in October, although vacancies remain lower than in the two largest cities.</li>\n<li><strong>Perth, Adelaide, Darwin and Hobart:</strong> still tight, with little sign of relief for tenants.</li></ul>\n<p>Cotality's September quarter review put median rents at $843 a week in Sydney and $798 in Perth, the two most expensive capitals.</p>\n<h2>Why it matters</h2>\n<p>About a third of Australian households rent, according to the census, and rent is usually their largest regular cost. A slowdown would ease one of the biggest cost-of-living pressures, particularly for younger and lower-income households.</p>\n<p>Several forces appear to be at work:</p>\n<ul><li><strong>Affordability:</strong> Cotality has said cost-of-living pressures have taken the heat out of rents, with tenants unable to absorb further large rises.</li>\n<li><strong>Jobs:</strong> unemployment rose to 4.9 per cent in October. In past downturns, some renters have moved in with family or into share houses, which reduces demand for separate homes.</li>\n<li><strong>Investors selling:</strong> with home values falling and investor lending down a record 30.6 per cent in the September quarter, some landlords are selling, which can add to vacancies in the short term but reduce rental supply over time.</li></ul>\n<p>The smaller capitals remain tight. SQM said Brisbane, Perth, Adelaide, Darwin and Hobart still show little relief for tenants, with vacancy rates near or below 1 per cent in some cities.</p>\n<h2>What it means for you</h2>\n<p><strong>Renters:</strong> In Sydney and Melbourne especially, tenants have more choice and may be able to negotiate on renewal. Checking current listings for comparable homes is the best evidence to bring to that conversation.</p>\n<p><strong>Landlords:</strong> Properties are taking longer to lease, so pricing to the current market can reduce costly vacancy periods. Gross yields have risen to about 3.9 per cent nationally as values fall, according to SQM.</p>\n<p><strong>Would-be investors:</strong> Higher yields and lower prices improve the numbers, but rents are no longer rising quickly enough to offset high interest costs on most purchases.</p>\n<h2>What's next</h2>\n<p>SQM's November vacancy figures are due in early to mid-December and Cotality's next quarterly rental review in January. Economists will also watch population data, since migration settings remain a central issue in the rents debate ahead of the next federal election.</p>\n<p>Rental markets vary sharply by city and suburb, and national figures can hide tight conditions in individual areas.</p>",
+  "sources": [
+    {
+      "name": "Broker News — Rental vacancy rate rises to 1.5% as Sydney and Melbourne ease (SQM)",
+      "url": "https://www.brokernews.com.au/news/breaking-news/rental-vacancy-rate-rises-to-1-5-as-sydney-and-melbourne-ease-290337.aspx"
+    },
+    {
+      "name": "PropertyUpdate — SQM national vacancy rate October 2026",
+      "url": "https://propertyupdate.com.au/?p=176660"
+    },
+    {
+      "name": "PropertyUpdate — Cotality Quarterly Rental Review: rental growth loses momentum",
+      "url": "https://propertyupdate.com.au/rental-growth-loses-momentum-as-vacancy-rates-rise-cotality-quarterly-rental-review/"
+    },
+    {
+      "name": "API Magazine — Rental market finally gives tenants a break",
+      "url": "https://www.apimagazine.com.au/news/article/rental-market-finally-gives-tenants-a-break-as-rent-growth-stalls"
+    },
+    {
+      "name": "Canberra Times — Sydney rents fall despite fears of a post-budget spike",
+      "url": "https://www.canberratimes.com.au/story/9365344/sydney-rents-fall-despite-fears-of-a-post-budget-spike/"
+    },
+    {
+      "name": "Savings.com.au — Rental growth slows as affordability pressures bite",
+      "url": "https://www.savings.com.au/news/rental-growth-slows-as-affordability-pressures-bite"
+    },
+    {
+      "name": "Broker News — Sydney leads easing rental conditions while smaller capitals stay tight",
+      "url": "https://www.brokernews.com.au/news/breaking-news/sydney-leads-easing-rental-conditions-while-smaller-capitals-stay-tight-290136.aspx"
+    },
+    {
+      "name": "ABS — Labour Force, Australia, October 2026",
+      "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"
+    },
+    {
+      "name": "ABS — Lending Indicators, September quarter 2026 (via Mirage News release copy)",
+      "url": "https://www.miragenews.com/australias-largest-ever-quarterly-fall-led-by-1775295/"
+    }
+  ],
+  "editor_notes": "Editor-requested piece linking jobs to rents. SQM and Cotality vacancy measures differ in method; both shown and labelled. 'About a third of households rent' is the long-run ABS census share (approx.). Renters doubling up in downturns presented as a past pattern, not a forecast. 659 words, explainer format (in-depth on editor request).",
+  "created_at": "2026-11-30T20:30:00+10:00",
+  "run": "editor"
+}

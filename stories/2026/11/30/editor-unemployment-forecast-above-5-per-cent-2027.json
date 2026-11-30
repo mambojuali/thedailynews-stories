@@ -1,0 +1,69 @@
+{
+  "id": "2026-11-30-unemployment-forecast-above-5-per-cent-2027",
+  "title": "Forecasters see unemployment climbing above 5 per cent in 2027",
+  "slug": "unemployment-forecast-above-5-per-cent-2027",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "unemployment",
+    "jobs",
+    "abs",
+    "nab",
+    "rba"
+  ],
+  "image_query": [
+    "Centrelink office Australia",
+    "job vacancy sign shop window"
+  ],
+  "excerpt": "Unemployment hit 4.9 per cent in October. Banks and the RBA now expect it to keep rising, with NAB tipping 5.4 per cent by end-2027.",
+  "content_html": "<p>Australia's jobless rate has risen faster than almost anyone expected this year, and forecasters now expect it to keep climbing through 2027. The question is no longer whether unemployment passes 5 per cent, but how far above it goes.</p>\n<h2>What happened</h2>\n<p>The ABS reported on 19 November that the unemployment rate rose to 4.9 per cent in October, up from 4.7 per cent in September and 4.1 per cent at the end of 2025. It is the highest rate since October 2021.</p>\n<p>Key figures from the October release:</p>\n<ul><li>Employment fell by 43,500, after a fall of about 36,000 in September.</li>\n<li>About 754,000 people were unemployed.</li>\n<li>Youth unemployment rose to 11.3 per cent.</li>\n<li>The participation rate eased to 66.6 per cent.</li></ul>\n<p>Employers have announced further cuts that are not yet in the data. AAP reported that job losses flagged at David Jones, General Pants and NAB had not yet shown up in the official figures. David Jones announced in November that it would close about half its stores.</p>\n<h2>What forecasters expect</h2>\n<ul><li><strong>NAB:</strong> 5.4 per cent by the end of 2027, peaking at about 5.5 per cent in 2028.</li>\n<li><strong>Commonwealth Bank:</strong> a peak of about 5.1 per cent in late 2027, up from its earlier forecast of 4.8 per cent.</li>\n<li><strong>Reserve Bank:</strong> 4.9 per cent by the end of 2027 and 5.1 per cent by the end of 2028. That path was published in early November and the October result has already reached the bank's end-2027 figure.</li></ul>\n<p>Reserve Bank governor Michele Bullock said in September that unemployment might need to rise towards 5 per cent to take pressure off inflation.</p>\n<h2>Why it matters</h2>\n<p>Each 0.1 percentage point rise in the unemployment rate means roughly 15,000 more people out of work. A move from 4.9 to 5.4 per cent would add about 75,000 people to the jobless queue.</p>\n<p>Rising unemployment also slows wage growth. The Wage Price Index rose 3.5 per cent in the year to September, below inflation of 4.9 per cent, meaning many workers' pay is falling in real terms.</p>\n<p>Economists say the adjustment is likely to come mainly through slower hiring and reduced hours rather than mass layoffs, although that can change quickly if business conditions deteriorate.</p>\n<h2>The political response</h2>\n<p>Treasurer Jim Chalmers and Employment Minister Amanda Rishworth said the October rise reflected higher interest rates and global uncertainty, including the conflict in the Middle East.</p>\n<p>The Coalition has repeatedly criticised the rise in unemployment, particularly among young people, and argues weak productivity under Labor has left the economy with rising joblessness and rising rates at the same time. The government says unemployment remains low by historical standards.</p>\n<h2>What it means for you</h2>\n<p><strong>Workers:</strong> Bargaining power usually weakens as unemployment rises. Job switching becomes harder, and economists expect smaller pay rises in 2027.</p>\n<p><strong>Young people:</strong> Youth unemployment is more than double the overall rate and usually rises fastest in a downturn. Entry-level roles in retail and hospitality tend to be cut first.</p>\n<p><strong>Employers:</strong> Recruiting is getting easier after years of shortages, but softer demand means many firms are freezing hiring rather than expanding.</p>\n<p><strong>If you lose your job:</strong> Services Australia's JobSeeker payment, employer redundancy entitlements under the National Employment Standards and free career support through Workforce Australia are the main supports.</p>\n<h2>What's next</h2>\n<p>The November labour force figures are due in mid-December. The Reserve Bank meets on 8 December, and the federal government's mid-year budget update later in December will include Treasury's revised jobs forecasts.</p>\n<p>Labour force data can be volatile from month to month, and the ABS recommends its trend series, which put unemployment at 4.8 per cent in October, as the best guide to the underlying direction.</p>",
+  "sources": [
+    {
+      "name": "ABS — Labour Force, Australia, October 2026",
+      "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"
+    },
+    {
+      "name": "NAB — Australian Forward View, November 2026",
+      "url": "https://www.nab.com.au/news/economy-markets/australian-forward-view-november-2026"
+    },
+    {
+      "name": "CommBank Newsroom — Households to bear brunt of sharper, longer slowdown",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/11/commbank-economists-households-sharper-longer-slowdown.html"
+    },
+    {
+      "name": "Yahoo Finance — Aussie unemployment forecast not seen for 35 years",
+      "url": "https://au.finance.yahoo.com/news/aussie-unemployment-forecast-not-seen-for-35-years-180000909.html"
+    },
+    {
+      "name": "Nacionale (citing AAP and Yahoo Finance) — Is Australia in a recession?",
+      "url": "https://nacionale.com/en/articles/is-australia-in-a-recession-2026-gdp-december-2-unemployment-4-9-rba"
+    },
+    {
+      "name": "ABC News — David Jones shutters half its stores (11 Nov live blog)",
+      "url": "https://www.abc.net.au/news/2026-11-11/asx-markets-business-live-news-nov-11/107370848"
+    },
+    {
+      "name": "HCAMag — Get ready for higher unemployment (Bullock on 5%)",
+      "url": "https://www.hcamag.com/au/news/general/get-ready-for-higher-unemployment-as-chalmers-flags-weaker-growth/594670"
+    },
+    {
+      "name": "Reserve Bank of Australia — Statement on Monetary Policy, November 2026",
+      "url": "https://www.rba.gov.au/publications/smp/2026/nov/"
+    },
+    {
+      "name": "Liberal Party — Shadow Treasurer statement on unemployment (May 2026)",
+      "url": "https://www.liberal.org.au/2026/05/21/jims-rotten-budget-past-its-use-by-date-labors-economy-delivers-higher-unemployment"
+    },
+    {
+      "name": "The Spectator Australia — The boast the Prime Minister will regret (productivity argument)",
+      "url": "https://www.spectator.com.au/2026/11/the-boast-the-prime-minister-will-regret/"
+    },
+    {
+      "name": "DEWR/Treasury ministers — Joint media release on October labour force",
+      "url": "https://ministers.dewr.gov.au/hon-jim-chalmers-mp"
+    }
+  ],
+  "editor_notes": "Editor-requested piece. Editor's brief said 'high 5s for 18 months'; no major forecaster projects that, so the piece reports the actual range (RBA 4.9-5.1, CBA 5.1, NAB 5.4-5.5) rather than state a forecast as fact. Labour force ~154,000 per 1pt used for the 0.1pt rule of thumb (labour force ~15.4m from 753,700/4.9%). WPI 3.5% per research notes (ABS WPI Sep qtr). 609 words, explainer format (in-depth on editor request).",
+  "created_at": "2026-11-30T20:30:00+10:00",
+  "run": "editor"
+}

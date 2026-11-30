@@ -1,0 +1,78 @@
+{
+  "id": "2026-11-30-industries-most-exposed-2027-slowdown",
+  "title": "Which industries are most exposed if the economy slows in 2027",
+  "slug": "industries-most-exposed-2027-slowdown",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "insolvency",
+    "asic",
+    "construction",
+    "hospitality",
+    "retail"
+  ],
+  "image_query": [
+    "construction site cranes Australia",
+    "empty restaurant tables",
+    "shopping centre Australia"
+  ],
+  "excerpt": "Construction and hospitality already lead insolvencies. Here is where analysts see the most risk, and which sectors are holding up.",
+  "content_html": "<p>A slowing economy rarely hits every industry equally. Insolvency data, spending figures and Reserve Bank analysis point to a handful of sectors that are already under the most strain, while others, led by data centres, are still investing heavily.</p>\n<h2>What happened</h2>\n<p>ASIC figures show construction accounted for 24.5 per cent of companies entering external administration in 2025-26, the largest share of any industry. Accommodation and food services followed at 14.7 per cent, then other services at 9.8 per cent and retail at 7.1 per cent.</p>\n<p>About 3,470 construction companies entered insolvency for the first time in 2025-26, the second-highest annual total on record and only slightly below the previous year's record.</p>\n<p>Measured against the number of businesses in each industry, hospitality looks the most fragile. An analysis by business lender eCommerce Loans, combining ASIC and ABS data, estimated hospitality insolvencies at about 18 per 1,000 businesses in 2025-26, more than three times the all-industry rate of about five.</p>\n<h2>The sectors most at risk</h2>\n<ul><li><strong>Hospitality:</strong> Cafes, restaurants and bars depend on discretionary spending, which is usually the first thing households cut. They also face higher wages, energy and food costs.</li>\n<li><strong>Residential construction:</strong> Builders are squeezed between fixed-price contracts and rising costs. Falling investor lending, down a record 30.6 per cent in the September quarter, threatens future work. Private house approvals fell 5.3 per cent in September, with declines in every state.</li>\n<li><strong>Retail:</strong> ABS data show spending fell across most categories in October. David Jones announced it would close about half its stores. Clothing, furniture and household goods retailers tend to be most exposed.</li>\n<li><strong>Transport and travel:</strong> Higher fuel costs led households to cut back on air travel and new vehicle purchases in October, according to the ABS.</li>\n<li><strong>Small business generally:</strong> The Reserve Bank's Financial Stability Review identified smaller firms in hospitality, construction, retail and transport as the most vulnerable to higher rates and weaker demand.</li></ul>\n<h2>The cost squeeze</h2>\n<p>Many of the most exposed businesses face rising costs and falling sales at the same time. The Fair Work Commission's 2026 Annual Wage Review lifted modern award wages by 4.75 per cent and the national minimum wage by 6 per cent from 1 July. Electricity prices rose about 25 per cent in the year to October as government rebates ended, according to the ABS, and fuel costs have climbed.</p>\n<p>On the demand side, Commonwealth Bank expects household spending growth to slow to about 0.7 per cent by mid-2027. For labour-intensive, low-margin businesses such as cafes and small retailers, that combination leaves little room for error.</p>\n<h2>Who is holding up</h2>\n<p>Business investment is the bright spot. The ABS reported on 26 November that private capital expenditure rose strongly in the September quarter, led by equipment spending in information technology and telecommunications as data-centre construction continues.</p>\n<p>Economists generally regard essential services such as utilities, health care and groceries as more resilient in downturns, because demand for them changes little when incomes fall.</p>\n<h2>Why it matters</h2>\n<p>Construction, hospitality and retail are among Australia's largest employers. Job losses in those industries tend to fall on younger and lower-paid workers, and can spread to suppliers and subcontractors. In construction, a failed builder can also leave home buyers with unfinished houses.</p>\n<p>It is important to separate risk from certainty. Rising insolvencies point to stress, but industries rarely collapse outright. Many firms adapt by cutting costs, changing what they sell or merging.</p>\n<h2>What it means for you</h2>\n<p><strong>Business owners:</strong> Cash flow is usually what sinks a business. Getting early advice from an accountant or a registered small-business restructuring practitioner gives more options than waiting until creditors act.</p>\n<p><strong>Workers:</strong> If your employer collapses, the federal Fair Entitlements Guarantee can cover unpaid wages, leave and redundancy pay up to set limits.</p>\n<p><strong>Customers and home buyers:</strong> Check that a builder holds home warranty insurance where required, and be wary of large deposits paid in advance to businesses in sectors under strain.</p>\n<h2>What's next</h2>\n<p>ASIC publishes insolvency figures monthly, and the September quarter GDP figures on Wednesday 2 December will show how each part of the economy performed. Economists expect insolvencies to stay elevated through 2027 while rates remain high.</p>",
+  "sources": [
+    {
+      "name": "ASIC — Corporate Insolvency Update, Issue 41, October 2026",
+      "url": "https://www.asic.gov.au/about-asic/corporate-publications/newsletters/asic-corporate-insolvency-update/asic-corporate-insolvency-update-issue-41-october-2026"
+    },
+    {
+      "name": "Cyberate — Australian construction insolvencies FY2025-26 (ASIC Series 1)",
+      "url": "https://cyberate.com.au/insights/one-source-two-insolvency-numbers"
+    },
+    {
+      "name": "eCommerce Loans — Business insolvency rate by industry and state, 2025-26",
+      "url": "https://ecommerceloans.com.au/insights/business-insolvency-rate-australia/"
+    },
+    {
+      "name": "Broker News — Investor lending suffers record plunge",
+      "url": "https://www.brokernews.com.au/news/breaking-news/investor-lending-suffers-record-plunge-as-firsthome-buyers-retreat-290294.aspx"
+    },
+    {
+      "name": "ABS — Total dwelling approvals rise 5.1% in September (house approvals down 5.3%)",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/total-dwelling-approvals-rise-51-september"
+    },
+    {
+      "name": "ABS — Monthly Household Spending Indicator, October 2026",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/oct-2026"
+    },
+    {
+      "name": "Drinks Digest — Alcohol drives growth in household spending (ABS Ewing comments)",
+      "url": "https://drinksdigest.com/2026/11/30/alcohol-drives-growth-in-household-spending/"
+    },
+    {
+      "name": "ABC News — David Jones shutters half its stores (11 Nov)",
+      "url": "https://www.abc.net.au/news/2026-11-11/asx-markets-business-live-news-nov-11/107370848"
+    },
+    {
+      "name": "Reserve Bank of Australia — Financial Stability Review, October 2026",
+      "url": "https://www.rba.gov.au/publications/fsr/2026/oct/"
+    },
+    {
+      "name": "ABS — Private New Capital Expenditure and Expected Expenditure, September 2026",
+      "url": "https://www.abs.gov.au/statistics/economy/business-indicators/private-new-capital-expenditure-and-expected-expenditure-australia/sep-2026"
+    },
+    {
+      "name": "DEWR ministers — 2026 Annual Wage Review decision (award wages +4.75%)",
+      "url": "https://ministers.dewr.gov.au/hon-jim-chalmers-mp"
+    },
+    {
+      "name": "ABS — Monthly Consumer Price Index Indicator, October 2026",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/monthly-consumer-price-index-indicator/latest-release"
+    },
+    {
+      "name": "CommBank Newsroom — Households to bear brunt of sharper, longer slowdown",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/11/commbank-economists-households-sharper-longer-slowdown.html"
+    }
+  ],
+  "editor_notes": "Editor asked 'which industries will collapse in 2027'. Reframed as exposure/risk; no industry stated as certain to collapse. Hospitality per-1,000 rate attributed to eCommerce Loans' own analysis (not an official ASIC/ABS stat). Capex figure kept qualitative because the exact Q3 2026 % came from a Reuters/AAP report not separately verified. FEG and home warranty info is general. 686 words, explainer format (in-depth on editor request).",
+  "created_at": "2026-11-30T20:30:00+10:00",
+  "run": "editor"
+}
