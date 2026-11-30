@@ -2,7 +2,7 @@
 /**
  * Plugin Name: The Daily News – GitHub Story Importer
  * Description: Imports stories from GitHub as drafts, finds licensed photos, imports desk replies to reader comments, publishes editor-approved stories, and runs email subscriptions.
- * Version: 1.5.0
+ * Version: 1.6.0
  * Author: The Daily News
  * License: GPL-2.0-or-later
  */
@@ -182,6 +182,7 @@ class TDN_GitHub_Importer {
 			TDN_Comments::import_replies( $tree );
 		}
 		if ( class_exists( 'TDN_Approvals' ) ) {
+			TDN_Approvals::process_updates( $tree );
 			TDN_Approvals::process( $tree );
 		}
 		if ( 0 === $new ) {
@@ -434,13 +435,8 @@ class TDN_GitHub_Importer {
 		return $att_id;
 	}
 
-	private static function create_draft( $story, $path ) {
-		$sid = sanitize_text_field( $story['id'] ?? $path );
-		$dup = get_posts( array( 'post_type' => 'post', 'post_status' => 'any', 'meta_key' => '_tdn_story_id', 'meta_value' => $sid, 'fields' => 'ids', 'numberposts' => 1 ) );
-		if ( $dup ) {
-			return (int) $dup[0];
-		}
-
+	/** Build post content (body + Sources list) from a story array. */
+	public static function build_content( $story ) {
 		$content = wp_kses_post( $story['content_html'] );
 		$sources = (array) ( $story['sources'] ?? array() );
 		if ( $sources ) {
@@ -454,6 +450,37 @@ class TDN_GitHub_Importer {
 			}
 			$content .= '</ul>';
 		}
+		return $content;
+	}
+
+	/** Replace an auto-set featured image (licensed photo or card) using the story's image_query. */
+	public static function replace_photo( $post_id, $story, $png_path ) {
+		$cur = get_post_thumbnail_id( $post_id );
+		if ( $cur && ! get_post_meta( $cur, '_tdn_source_page', true ) && ! get_post_meta( $cur, '_tdn_card', true ) ) {
+			self::log( 'Kept hand-picked image on #' . $post_id );
+			return 0;
+		}
+		if ( $cur ) {
+			delete_post_thumbnail( $post_id );
+		}
+		$att = self::attach_photo( $post_id, $story );
+		if ( ! $att && $png_path ) {
+			$att = self::attach_card( $post_id, $png_path );
+		}
+		if ( ! $att && $cur ) {
+			set_post_thumbnail( $post_id, $cur ); // nothing better found: restore
+		}
+		return $att;
+	}
+
+	private static function create_draft( $story, $path ) {
+		$sid = sanitize_text_field( $story['id'] ?? $path );
+		$dup = get_posts( array( 'post_type' => 'post', 'post_status' => 'any', 'meta_key' => '_tdn_story_id', 'meta_value' => $sid, 'fields' => 'ids', 'numberposts' => 1 ) );
+		if ( $dup ) {
+			return (int) $dup[0];
+		}
+
+		$content = self::build_content( $story );
 
 		$admins = get_users( array( 'role' => 'administrator', 'number' => 1, 'fields' => 'ID' ) );
 		$cat    = in_array( $story['category'] ?? '', self::CATS, true ) ? $story['category'] : 'Australia';
@@ -544,8 +571,8 @@ class TDN_GitHub_Importer {
 						<p class="description">Create at GitHub → Settings → Developer settings → Fine-grained tokens. Repository access: only <code>thedailynews-stories</code>. Permissions: Contents → Read-only.</p></td></tr>
 					<tr><th>Desk replies to comments</th><td><label><input type="checkbox" name="<?php echo esc_attr( self::OPT ); ?>[auto_replies]" value="1" <?php checked( ! empty( $s['auto_replies'] ) ); ?>> Publish replies automatically</label>
 						<p class="description">Off: replies wait under <a href="<?php echo esc_url( admin_url( 'edit-comments.php?comment_status=moderated' ) ); ?>">Comments → Pending</a> for your approval.</p></td></tr>
-					<tr><th>Publish approvals</th><td><label><input type="checkbox" name="<?php echo esc_attr( self::OPT ); ?>[allow_publish]" value="1" <?php checked( ! empty( $s['allow_publish'] ) ); ?>> Publish approved stories from GitHub</label>
-						<p class="description">When you approve a story in chat, the desk commits a file to <code>publish/</code> and the matching draft is published on the next check. Off: everything stays a draft until you publish it here.</p></td></tr>
+					<tr><th>Publish approvals</th><td><label><input type="checkbox" name="<?php echo esc_attr( self::OPT ); ?>[allow_publish]" value="1" <?php checked( ! empty( $s['allow_publish'] ) ); ?>> Publish approved stories and apply approved updates from GitHub</label>
+						<p class="description">When you approve a story in chat, the desk commits a file to <code>publish/</code> and the matching draft is published on the next check. Approved updates (<code>update/</code>) refresh a story's text, sources and picture. Off: everything stays a draft until you publish it here.</p></td></tr>
 				</table>
 				<?php submit_button( 'Save settings' ); ?>
 			</form>
