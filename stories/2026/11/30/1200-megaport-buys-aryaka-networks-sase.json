@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-30-megaport-buys-aryaka-networks-sase",
+  "title": "Megaport strikes US$84 million deal to buy US security firm Aryaka",
+  "slug": "megaport-buys-aryaka-networks-sase",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "megaport",
+    "aryaka networks",
+    "sase",
+    "cyber security",
+    "asx"
+  ],
+  "image_query": [
+    "data centre network cables",
+    "fibre optic network switch",
+    "server rack data centre"
+  ],
+  "excerpt": "ASX-listed Megaport will pay up to US$84 million for Aryaka Networks, adding cloud-based network security to its global connectivity platform.",
+  "content_html": "<p>Network connectivity company Megaport has agreed to buy US-based Aryaka Networks for up to US$84 million, a deal it says will let it sell secure networking services directly to the offices and branches of its enterprise customers.</p><p>The ASX-listed company told the market on Monday that it would pay about US$74 million in cash upfront, with up to US$10 million more depending on how the business performs after the sale, according to IT trade publication ARN and financial news service Finimize.</p><p>Megaport also plans to spend about US$22 million integrating Aryaka and upgrading the combined network. Both the purchase and that extra investment will be paid for from cash on hand and existing debt facilities, rather than by raising money from shareholders.</p><h2>What Aryaka does</h2><p>Aryaka, based in Santa Clara, California, sells what the industry calls secure access service edge, or SASE. The approach bundles wide-area networking and security tools into a single cloud-delivered service, so companies can link branch offices and remote staff without running separate hardware for each job.</p><p>The company has more than 350 enterprise customers, and over 130 of them spend more than US$100,000 a year, ARN reported. It runs network access points across the Americas, Europe, the Middle East, Africa and the Asia-Pacific.</p><p>Megaport chief executive Michael Reid said customers had repeatedly asked for secure networking at the edge, and that buying an existing platform was quicker than developing one.</p><p>“Building a global, cloud-native SASE platform from scratch takes years,” Reid said, according to ARN.</p><h2>Why it matters</h2><p>Megaport's core business is linking companies to data centres and cloud services over its own private network. Reid said bringing Aryaka's technology onto that backbone would get it to customers sooner than building it in-house. Adding Aryaka moves it further toward the user end of the network and into cyber security, a market where customers tend to stay with a provider once its tools are built into their systems.</p><p>The acquisition follows a strong year for the company. ARN reported that Megaport's annual recurring revenue rose 62 per cent to a record $395.2 million in the 2026 financial year, while total revenue climbed 37 per cent to $312.2 million.</p><p>Megaport said it expected its available cash and credit to stay above $250 million through the 2027 financial year, according to Finimize.</p><h2>What's next</h2><p>Finimize reported that the deal is expected to be completed in December. Megaport has not said how quickly it will fold Aryaka's services into its own platform or how the purchase will affect its earnings forecasts.</p>",
+  "sources": [
+    {
+      "name": "ARN — Megaport extends into SASE with US$84M Aryaka Networks acquisition",
+      "url": "https://www.arnnet.com.au/article/4254204/megaport-extends-into-sase-with-us84m-aryaka-networks-acquisition.html"
+    },
+    {
+      "name": "Finimize — Megaport buys Aryaka to add SASE security",
+      "url": "https://finimize.com/content/megaport-buys-aryaka-to-add-sase-security"
+    },
+    {
+      "name": "Kalkine Media — Morning Wrap, 30 November 2026",
+      "url": "https://kalkinemedia.com/au/news/morning-wrap/morning-wrap-30-nov-2026-which-companies-including-megaport-asxmp1-challenger-develop-global-and-forrestania-have-updates-to-follow"
+    }
+  ],
+  "editor_notes": "Fresh: ASX announcement on Monday 30 Nov, reported by ARN (30 Nov) and Finimize (30 Nov); Kalkine confirms the announcement and cash-and-debt funding. ASX PDF not reachable; deal terms ($74m upfront, up to $10m earn-out, $22m integration, cash and debt) agree across ARN and Finimize. Currency given as US$ per ARN; no A$ conversion used because sources differ (Capital Brief slug says 126m, not readable). FY26 figures attributed to ARN; liquidity and December completion attributed to Finimize (single source). One quote (Reid, 10 words, via ARN). No share-price claim (single source). Headline 66 chars; excerpt <160; Australian spelling; image_query objects only. Second Reid remark paraphrased from ARN.",
+  "created_at": "2026-11-30T12:00:00+10:00",
+  "run": "2026-11-30-1200"
+}

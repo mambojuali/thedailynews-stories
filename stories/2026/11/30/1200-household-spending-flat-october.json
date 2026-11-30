@@ -1,0 +1,47 @@
+{
+  "id": "2026-11-30-household-spending-flat-october",
+  "title": "Household spending stalls in October as fuel costs bite",
+  "slug": "household-spending-flat-october",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "household spending",
+    "abs",
+    "rba",
+    "interest rates",
+    "fuel prices",
+    "consumers"
+  ],
+  "image_query": [
+    "shopping centre Australia",
+    "petrol station fuel prices",
+    "supermarket checkout"
+  ],
+  "excerpt": "Household spending rose just 0.1 per cent in October, well short of forecasts, as Australians cut back on most categories except recreation.",
+  "content_html": "<p>Australian households barely increased their spending in October, with outlays rising just 0.1 per cent as people pulled back on everything from clothing and furniture to restaurant meals and air travel, new Australian Bureau of Statistics figures show.</p><h2>What happened</h2><p>The ABS monthly household spending indicator, released on Monday, showed seasonally adjusted spending edged up 0.1 per cent in October after a 0.5 per cent rise in September. Forecasters had expected growth of about 0.5 per cent, according to market data service Newsquawk. Compared with a year earlier, spending was 5.4 per cent higher, down from annual growth of 6.8 per cent the previous month.</p><p>The figures are measured in current prices, which means they include the effect of rising prices rather than showing how much more households actually bought.</p><p>Of the nine spending categories, six fell. Transport dropped 0.5 per cent, ending five straight monthly rises, while spending at hotels, cafes and restaurants also fell 0.5 per cent. Miscellaneous goods and services slipped 0.4 per cent, furnishings and household equipment 0.3 per cent, clothing and footwear 0.2 per cent and health 0.1 per cent. Food was flat.</p><p>The standout was recreation and culture, which jumped 1.7 per cent. The ABS said the rise was driven largely by gambling, including lotteries and betting linked to the Rugby League World Cup. Alcohol and tobacco rose 0.5 per cent.</p><p>“Households spent less on almost all categories in October,” said Robert Ewing, the bureau's head of business statistics.</p><h2>Why it matters</h2><p>Fuel is a big part of the story. The ABS said petrol and diesel prices rose 5 per cent in October to their highest level since the conflict in the Middle East began. Even so, its experimental measure of the amount of fuel bought fell 0.8 per cent, following a 1.8 per cent drop in September, which Finimize said points to households buying less fuel, not just paying more for it.</p><p>Within transport, spending on air travel, new cars and vehicle repairs fell, while fuel spending kept rising, Ewing said.</p><p>Separate data released on Monday showed company gross operating profits rose 1.5 per cent in the September quarter and business inventories grew 0.4 per cent, according to Newsquawk. Both feed into the national accounts.</p><p>Credit growth also cooled. Reserve Bank figures showed private sector credit grew 0.4 per cent in October, below expectations of 0.5 per cent, taking annual growth to 8.1 per cent from 8.4 per cent, Newsquawk reported. Housing credit rose 0.4 per cent, unchanged from September.</p><h2>What it means for you</h2><p>For households, the figures reflect a squeeze that many will recognise. The Reserve Bank lifted the cash rate to 4.85 per cent on 3 November, an 18-year high, adding to mortgage repayments at the same time as fuel bills climb.</p><p>For retailers and hospitality operators, many of them small businesses, October brought lower spending on clothing, furniture and eating out in the weeks before the Christmas trading period. The ABS said the rise in recreation spending came mainly from gambling rather than a broader lift in leisure activity.</p><p>Because the figures are in current prices, annual growth of 5.4 per cent overstates how much more households are actually buying. Part of that increase reflects higher prices for fuel and other goods, so real spending growth is considerably weaker, Finimize noted.</p><p>For investors, the data adds to a mixed picture: company profits grew in the September quarter, while consumers held back and credit growth eased in October.</p><h2>What's next</h2><p>The ABS is due to publish the September quarter national accounts, including economic growth figures, on Wednesday. The Reserve Bank board is scheduled to meet again in December, its last meeting of the year.</p>",
+  "sources": [
+    {
+      "name": "Australian Bureau of Statistics — Recreation and culture drive growth in household spending (media release, 30 November 2026)",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/recreation-and-culture-drive-growth-household-spending"
+    },
+    {
+      "name": "Newsquawk — Australian household spending, October",
+      "url": "https://www.newsquawk.com/headlines/australian-household-spending-oct-yy-54-prev-68"
+    },
+    {
+      "name": "Newsquawk — Australian private sector credit, October",
+      "url": "https://www.newsquawk.com/headlines/australian-private-sector-credit-oct-yy-81-prev-84"
+    },
+    {
+      "name": "Finimize — Australian household spending barely budged in October",
+      "url": "https://finimize.com/content/australian-household-spending-barely-budged-in-october"
+    },
+    {
+      "name": "Canberra Times — Cash rate hits 18-year high in fresh blow for borrowers",
+      "url": "https://www.canberratimes.com.au/story/9384716/cash-rate-hits-18-year-high-in-fresh-blow-for-borrowers/"
+    }
+  ],
+  "editor_notes": "Fresh: ABS release 11:30am AEDT 30 Nov. All category figures, fuel price (+5%), fuel volume (-0.8%, -1.8%), gambling/RLWC driver and Ewing quote (9 words, verbatim, attributed) from ABS primary release. Annual 5.4% (prev 6.8%) and 0.5% forecast from Newsquawk, matched by Bushletter/Finimize. September shown as 0.5% per ABS release (Newsquawk shows revised-from 0.6%). Private credit, housing credit, profits and inventories from Newsquawk, attributed (RBA page not reached); profits/inventories also match Bushletter. Cash rate 4.85% on 3 Nov confirmed by Canberra Times/AAP and others. Fuel-volume interpretation attributed to Finimize. No forecasts or advice; no political content. National accounts date and December RBA meeting per Bushletter, stated without specific RBA date. Headline 55 chars; excerpt <160; Australian spelling; image_query places/objects only.",
+  "created_at": "2026-11-30T12:00:00+10:00",
+  "run": "2026-11-30-1200"
+}
