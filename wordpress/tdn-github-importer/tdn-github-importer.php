@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: The Daily News – GitHub Story Importer
- * Description: Imports stories from GitHub as drafts, finds licensed photos, imports desk replies to reader comments, and runs email subscriptions.
- * Version: 1.4.0
+ * Description: Imports stories from GitHub as drafts, finds licensed photos, imports desk replies to reader comments, publishes editor-approved stories, and runs email subscriptions.
+ * Version: 1.5.0
  * Author: The Daily News
  * License: GPL-2.0-or-later
  */
@@ -58,7 +58,7 @@ class TDN_GitHub_Importer {
 	}
 
 	private static function settings() {
-		return wp_parse_args( get_option( self::OPT, array() ), array( 'owner' => '', 'repo' => '', 'branch' => 'main', 'token' => '', 'auto_replies' => 0 ) );
+		return wp_parse_args( get_option( self::OPT, array() ), array( 'owner' => '', 'repo' => '', 'branch' => 'main', 'token' => '', 'auto_replies' => 0, 'allow_publish' => 0 ) );
 	}
 
 	public static function get_settings() {
@@ -180,6 +180,9 @@ class TDN_GitHub_Importer {
 		update_option( self::DONE, $done, false );
 		if ( class_exists( 'TDN_Comments' ) ) {
 			TDN_Comments::import_replies( $tree );
+		}
+		if ( class_exists( 'TDN_Approvals' ) ) {
+			TDN_Approvals::process( $tree );
 		}
 		if ( 0 === $new ) {
 			self::log( 'Checked GitHub: no new stories.' );
@@ -504,6 +507,7 @@ class TDN_GitHub_Importer {
 						'branch' => sanitize_text_field( $in['branch'] ?? 'main' ),
 						'token'  => ( isset( $in['token'] ) && '' !== trim( $in['token'] ) ) ? trim( $in['token'] ) : $old['token'],
 						'auto_replies' => empty( $in['auto_replies'] ) ? 0 : 1,
+						'allow_publish' => empty( $in['allow_publish'] ) ? 0 : 1,
 					);
 				},
 			)
@@ -540,6 +544,8 @@ class TDN_GitHub_Importer {
 						<p class="description">Create at GitHub → Settings → Developer settings → Fine-grained tokens. Repository access: only <code>thedailynews-stories</code>. Permissions: Contents → Read-only.</p></td></tr>
 					<tr><th>Desk replies to comments</th><td><label><input type="checkbox" name="<?php echo esc_attr( self::OPT ); ?>[auto_replies]" value="1" <?php checked( ! empty( $s['auto_replies'] ) ); ?>> Publish replies automatically</label>
 						<p class="description">Off: replies wait under <a href="<?php echo esc_url( admin_url( 'edit-comments.php?comment_status=moderated' ) ); ?>">Comments → Pending</a> for your approval.</p></td></tr>
+					<tr><th>Publish approvals</th><td><label><input type="checkbox" name="<?php echo esc_attr( self::OPT ); ?>[allow_publish]" value="1" <?php checked( ! empty( $s['allow_publish'] ) ); ?>> Publish approved stories from GitHub</label>
+						<p class="description">When you approve a story in chat, the desk commits a file to <code>publish/</code> and the matching draft is published on the next check. Off: everything stays a draft until you publish it here.</p></td></tr>
 				</table>
 				<?php submit_button( 'Save settings' ); ?>
 			</form>
@@ -571,5 +577,6 @@ class TDN_GitHub_Importer {
 TDN_GitHub_Importer::init();
 require_once __DIR__ . '/includes/comments.php';
 require_once __DIR__ . '/includes/subscriptions.php';
+require_once __DIR__ . '/includes/approvals.php';
 register_activation_hook( __FILE__, array( 'TDN_GitHub_Importer', 'activate' ) );
 register_deactivation_hook( __FILE__, array( 'TDN_GitHub_Importer', 'deactivate' ) );
