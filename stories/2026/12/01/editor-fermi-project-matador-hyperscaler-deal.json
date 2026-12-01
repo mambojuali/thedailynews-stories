@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-01-fermi-project-matador-hyperscaler-deal",
+  "title": "Fermi bets on a hyperscaler deal as its shares sink 90 per cent",
+  "slug": "fermi-project-matador-hyperscaler-deal",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "fermi",
+    "data centres",
+    "ai",
+    "texas",
+    "nasdaq"
+  ],
+  "image_query": [
+    "Texas Panhandle wind farm",
+    "Amarillo Texas",
+    "Natural gas power plant"
+  ],
+  "excerpt": "Texas AI data-centre developer Fermi has a US$200 million prepayment from an unnamed tech giant, but needs a signed lease by year's end.",
+  "content_html": "<p>Fermi, the Texas developer co-founded by former US energy secretary Rick Perry to build a giant power and data-centre campus for artificial intelligence, faces a year-end deadline to sign a major tenant, with its share price down more than 90 per cent from its peak.</p>\n<h2>What happened</h2>\n<p>Fermi, which trades on the Nasdaq under the ticker FRMI, closed at US$2.02 on 27 November, according to StockAnalysis. The shares listed in October 2025 at US$21, and have traded as high as US$16.89 and as low as US$1.44 over the past year. The company is valued at about US$1.3 billion.</p>\n<p>On 12 November Fermi said an unnamed \"investment-grade hyperscaler\", meaning one of the large cloud computing companies, had agreed to advance an initial 600 megawatts of capacity at its site from 2027 and pay a US$200 million prepayment. The company later confirmed in a filing that it had received the money. The Financial Times reported, citing people familiar with the matter, that the customer is Amazon. Neither company has confirmed that.</p>\n<p>The shares jumped 26 per cent on 13 November, their best day on record, Stocktwits reported. They have since given back much of that gain.</p>\n<h2>Why it matters</h2>\n<p>Fermi's Project Matador is planned for about 5,000 acres near Amarillo in the Texas Panhandle, leased from the Texas Tech University System for 99 years. The company wants to generate its own power on site from gas, nuclear, solar and batteries. It says 2.2 gigawatts is near-term capacity, with a long-term goal of about 17 gigawatts if it can secure customers, permits and finance. The nuclear part of the plan depends on a licence application to the US Nuclear Regulatory Commission that is still pending, the Texas Tribune reported.</p>\n<p>Fermi says it holds air permits for 6 gigawatts of generation and has secured more than 2 gigawatts of generating equipment. It spent about US$760 million on construction and equipment in the first nine months of 2026. In August it appointed Lee McIntire, a former chief executive of nuclear developer TerraPower, as chief executive.</p>\n<p>So far it has no revenue. Fermi lost US$141.6 million in the September quarter, had about US$315 million in cash and net debt of about US$958 million, according to its results release.</p>\n<p>The hyperscaler arrangement is not yet a signed long-term lease. That matters because Fermi must give Texas Tech a \"notice to proceed\" by 31 December, which requires a signed lease with a first tenant of at least 200 megawatts. Otherwise the university can end the land lease, local outlet Lubbock Lights reported. An earlier lease with AI cloud company TensorWave was terminated in November.</p>\n<p>The company has also been through a public boardroom dispute with co-founder and former chief executive Toby Neugebauer, who was removed in April. On 19 November a Texas court dismissed his challenge to a company rule requiring a 70 per cent shareholder vote for some changes, the Texas Tribune reported. He plans to appeal.</p>\n<h2>What it means for you</h2>\n<p>The project shows the scale of power that AI data centres now demand. At full use, 600 megawatts would consume roughly as much electricity in a year as all of Australia's data centres use today, based on Australian Energy Market Operator figures reported by iTnews. AEMO expects Australian data-centre demand to grow about seven-fold over the next decade.</p>\n<p>Fermi is a pre-revenue developer with a large, untested project, so its shares are highly speculative. Australians holding it through US platforms are also exposed to currency movements.</p>\n<h2>What's next</h2>\n<p>The key date is 31 December, the Texas Tech deadline. Fermi is aiming for first power in mid-2027.</p><p><em>This article is general information only and is not financial advice. Consider your own circumstances and seek licensed advice before investing.</em></p>",
+  "sources": [
+    {
+      "name": "Fermi — New agreements with investment-grade hyperscaler and Q3 2026 results (via Finviz)",
+      "url": "https://finviz.com/news/421459/fermi-announces-new-agreements-with-investment-grade-hyperscaler-and-third-quarter-2026-financial-results"
+    },
+    {
+      "name": "Texas Tribune — Texas Tech, Cody Campbell and Fermi's Project Matador (20 November 2026)",
+      "url": "https://www.texastribune.org/2026/11/20/texas-tech-cody-campbell-board-fermi-data-center-matador/"
+    },
+    {
+      "name": "Texas Tribune — Rick Perry's Fermi annual meeting (30 October 2026)",
+      "url": "https://www.texastribune.org/2026/10/30/rick-perry-texas-data-center-fermi-project-matador/"
+    },
+    {
+      "name": "Lubbock Lights — Fermi prepayment and Texas Tech lease",
+      "url": "https://lubbocklights.com/fermi-prepayment-texas-tech-lease/"
+    },
+    {
+      "name": "Stocktwits — FRMI stock clocks best day ever after report names Amazon",
+      "url": "https://stocktwits.com/news-articles/markets/equity/frmi-stock-clocks-best-day-ever-after-report-names-amazon-as-project-matador-customer/cNbRKIiR9Qc"
+    },
+    {
+      "name": "StockAnalysis — FRMI quote",
+      "url": "https://stockanalysis.com/stocks/frmi/"
+    },
+    {
+      "name": "iTnews — AEMO predicts seven-fold rise in data centre power use",
+      "url": "https://www.itnews.com.au/news/aemo-predicts-seven-fold-rise-in-data-centre-power-use-over-next-decade-628396"
+    },
+    {
+      "name": "Newswire — Fermi names Lee McIntire as chief executive officer",
+      "url": "https://www.newswire.com/news/fermi-names-lee-mcintire-as-chief-executive-officer"
+    }
+  ],
+  "editor_notes": "Stock explainer commissioned by the editor (ticker list in chat). Fact sheet built by research agents from company releases/SEC filings and named outlets; every number below traces to a listed source. Prices are US-dollar closes as dated. No buy/sell/hold advice; 'What it means for you' is general information only. Analyst targets attributed. Checks: headline 63 chars, excerpt 136 chars, 622 words, no images of people in image_query, quotes <=1 and under 622 words.",
+  "created_at": "2026-12-01T10:30:00+10:00",
+  "run": "2026-12-01-editor"
+}

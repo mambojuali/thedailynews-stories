@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-01-aurora-innovation-driverless-trucks-delay",
+  "title": "Aurora shares hit a 12-month low after driverless truck delay",
+  "slug": "aurora-innovation-driverless-trucks-delay",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "aurora innovation",
+    "autonomous vehicles",
+    "trucking",
+    "nasdaq",
+    "us shares"
+  ],
+  "image_query": [
+    "Semi-trailer truck Texas interstate",
+    "Interstate 45 Texas",
+    "Autonomous truck"
+  ],
+  "excerpt": "US driverless truck company Aurora cut its revenue forecast and pushed back its 200-truck target, sending its shares to a 12-month low.",
+  "content_html": "<p>Shares in Aurora Innovation, one of the leading developers of driverless trucks in the United States, have fallen by about a fifth since late October after the company cut its revenue forecast and delayed a key fleet target.</p>\n<h2>What happened</h2>\n<p>Aurora, listed on the Nasdaq under the ticker AUR, reported third-quarter results on 28 October. Revenue was US$3 million and the net loss was US$234 million, according to its shareholder letter filed with the US Securities and Exchange Commission.</p>\n<p>The company cut its 2026 revenue forecast to about US$9 million, from US$14 million to US$16 million. It also said production of its trucks at partner Roush in Michigan was about six weeks behind schedule because of material shortages, component quality and testing. Aurora now expects to have 200 driverless trucks on the road by the end of February 2027, rather than by the end of this year.</p>\n<p>The shares fell 13.5 per cent in the session after the results, Tickeron reported. They hit a 12-month low near US$3.50 on 20 November, according to Investing.com, before recovering to US$4.02 on 27 November. That was still down from US$5.09 before the results.</p>\n<h2>Why it matters</h2>\n<p>Aurora is one of the first companies running fully driverless heavy trucks on public highways. It has passed 500,000 commercial driverless miles, mostly in Texas, including routes between Dallas, Houston, Laredo and El Paso.</p>\n<p>The company is still burning through cash while it builds the business. It had a little over US$1 billion in cash and short-term investments at the end of September and expects to use about US$250 million in the fourth quarter, FreightWaves reported. It is aiming for positive cash flow in 2028 and has been selling new shares into the market to raise money.</p>\n<p>There has been progress on regulation. On 7 October the US truck safety regulator granted a five-year exemption allowing driverless trucks to use cab-mounted warning beacons instead of placing triangles on the road after a breakdown, FreightWaves reported.</p>\n<p>Demand appears to be there. Aurora says its first 200 trucks are fully contracted across 10 customers. In October, carrier Charger Logistics signed a non-binding memorandum for up to 500 trucks. Chief executive Chris Urmson told FreightWaves the company still expected more than 1,000 trucks on the road by the end of 2027.</p>\n<p>Truck makers are lining up behind the technology. Volvo plans to put more than 300 trucks with Aurora's system on the road in 2027 and reach full production in 2028, while PACCAR is building it into its Peterbilt and Kenworth lines. Carrier Hirschbach has separately signed a memorandum for 500 trucks, FreightWaves reported.</p>\n<p>Analysts remain divided. Cantor Fitzgerald and Needham both cut their price targets in November while keeping positive ratings, Investing.com reported.</p>\n<h2>What it means for you</h2>\n<p>Aurora does not operate in Australia, but driverless haulage is not new here. Mining companies have used autonomous haul trucks on private mine sites for years, and contractor Thiess says it has run autonomous haulage for close to 15 years. Driverless trucks on public roads remain a US story for now.</p>\n<p>Aurora is an early-stage company with little revenue and large losses, so its share price can move sharply on news about timelines and funding. Australians who hold it through US share platforms also take on currency risk.</p>\n<h2>What's next</h2>\n<p>Aurora expects its truck production to reach 20 a week in early December. Volvo plans to start driverless operations with Aurora's system in the first quarter of 2027. The company's full-year results are expected in February.</p><p><em>This article is general information only and is not financial advice. Consider your own circumstances and seek licensed advice before investing.</em></p>",
+  "sources": [
+    {
+      "name": "Aurora Innovation — Q3 2026 shareholder letter (SEC Form 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1828108/000182810826000092/aurora26q3shareholderlet.htm"
+    },
+    {
+      "name": "FreightWaves — Aurora Q3 2026 earnings",
+      "url": "https://www.freightwaves.com/news/aurora-q3-2026-earnings"
+    },
+    {
+      "name": "FreightWaves — FMCSA grants Aurora five-year warning beacon exemption",
+      "url": "https://www.freightwaves.com/news/fmcsa-aurora-warning-beacon-exemption-five-year"
+    },
+    {
+      "name": "FreightWaves — Aurora and Charger Logistics sign MOU for 500 driverless trucks",
+      "url": "https://www.freightwaves.com/news/aurora-charger-logistics-500-driverless-trucks-mou"
+    },
+    {
+      "name": "Investing.com — Aurora Innovation stock hits 52-week low",
+      "url": "https://www.investing.com/news/company-news/aurora-innovation-stock-hits-52week-low-at-36-usd-93CH-5042294"
+    },
+    {
+      "name": "Tickeron — Aurora drops 21% after guidance cut and milestone delay",
+      "url": "https://tickeron.com/blogs/aurora-innovation-aur-drops-21-after-guidance-cut-and-milestone-delay-49718/"
+    },
+    {
+      "name": "Medianet — EACON completes first fully autonomous haulage test cycle in Australia",
+      "url": "https://newshub.medianet.com.au/2026/01/eacon-completes-first-fully-autonomous-haulage-test-cycle-in-australia/135396/"
+    }
+  ],
+  "editor_notes": "Stock explainer commissioned by the editor (ticker list in chat). Fact sheet built by research agents from company releases/SEC filings and named outlets; every number below traces to a listed source. Prices are US-dollar closes as dated. No buy/sell/hold advice; 'What it means for you' is general information only. Analyst targets attributed. Checks: headline 61 chars, excerpt 135 chars, 606 words, no images of people in image_query, quotes <=1 and under 606 words.",
+  "created_at": "2026-12-01T10:30:00+10:00",
+  "run": "2026-12-01-editor"
+}

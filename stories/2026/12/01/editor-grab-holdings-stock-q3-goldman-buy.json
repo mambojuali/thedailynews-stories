@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-01-grab-holdings-stock-q3-goldman-buy",
+  "title": "Grab shares sit near a 12-month low despite record profit growth",
+  "slug": "grab-holdings-stock-q3-goldman-buy",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "grab",
+    "nasdaq",
+    "southeast asia",
+    "ride-hailing",
+    "us shares"
+  ],
+  "image_query": [
+    "Singapore central business district skyline",
+    "Motorcycle taxi Jakarta street",
+    "Food delivery motorcycle Bangkok"
+  ],
+  "excerpt": "Southeast Asia's super-app lifted its forecasts and won a Goldman Sachs buy rating, but its US-listed shares are down about 42 per cent this year.",
+  "content_html": "<p>Shares in Grab Holdings, the Singapore-based ride-hailing, delivery and payments company, are trading close to their lowest level in a year, even after the group raised its full-year forecasts and reported a sharp rise in earnings.</p>\n<h2>What happened</h2>\n<p>Grab, which is listed on the Nasdaq under the ticker GRAB, reported third-quarter revenue of US$1.11 billion on 3 November, up 27 per cent on a year earlier. Reuters said that was ahead of analysts' consensus estimate of about US$1.07 billion.</p>\n<p>Adjusted earnings before interest, tax, depreciation and amortisation (EBITDA) rose 73 per cent to US$237 million. Net profit for the quarter was US$18 million. For the first time, all three of Grab's main businesses (deliveries, mobility and financial services) were profitable on an adjusted EBITDA basis, according to the company's filing with the US Securities and Exchange Commission.</p>\n<p>Grab lifted its 2026 forecasts. It now expects revenue of US$4.15 billion to US$4.20 billion and adjusted EBITDA of US$790 million to US$800 million, up from earlier ranges.</p>\n<p>Financial services led the growth, with revenue up 124 per cent to US$201 million. Deliveries revenue rose 21 per cent to US$561 million and mobility revenue rose 10 per cent to US$349 million. Grab also generated US$286 million in adjusted free cash flow in the quarter.</p>\n<p>The shares rose after the result but did not hold the gains. At about US$2.87 in late November, they were near the 12-month low of US$2.67 and down about 42 per cent for the year, according to Investing.com.</p>\n<h2>Why it matters</h2>\n<p>Grab operates across eight Southeast Asian countries and counted 57.2 million monthly transacting users in the quarter, up 20 per cent. Its loan book tripled over the year to US$2.7 billion as it pushes further into digital banking and lending.</p>\n<p>The company is spending heavily to expand that financial services arm. In September it agreed to buy 60 per cent of buy-now-pay-later and lending group Atome for US$1.49 billion in cash, with a deal expected to close by the third quarter of 2027.</p>\n<p>Not every deal has gone through. On 21 October, Taiwan's Fair Trade Commission blocked Grab's planned US$600 million purchase of food delivery business foodpanda Taiwan, citing Uber's shareholding in Grab, Focus Taiwan reported. Grab will book a US$60 million break fee in the fourth quarter.</p>\n<p>The company remains cash-rich, with US$7.1 billion in gross cash at the end of September, and bought back US$400 million of its own shares in September and October.</p>\n<h2>What analysts say</h2>\n<p>Goldman Sachs resumed coverage of the stock with a buy rating and a US$4.35 price target, Investing.com reported on 30 November. The bank forecast adjusted EBITDA above market consensus over the next three years, but flagged competition, regulation and the arrival of driverless vehicles as risks, including a possible return by Uber to the region.</p>\n<p>Grab chief executive Anthony Tan said in the results release that \"more users are transacting on Grab than ever\".</p>\n<h2>What it means for you</h2>\n<p>Grab does not operate in Australia and is not listed on the ASX. Australians who buy the shares do so through platforms that offer US stocks, which means returns are also affected by movements in the Australian dollar against the US dollar.</p>\n<p>The gap between Grab's improving profits and its falling share price shows how sentiment, interest rates and broader moves in US technology stocks can outweigh company results in the short term.</p>\n<h2>What's next</h2>\n<p>Grab is expected to report fourth-quarter and full-year results in February, although the company has not yet confirmed a date. Investors will be watching whether it refiles the foodpanda Taiwan deal and how much of its remaining US$500 million buyback it uses.</p><p><em>This article is general information only and is not financial advice. Consider your own circumstances and seek licensed advice before investing.</em></p>",
+  "sources": [
+    {
+      "name": "Grab Holdings — Third quarter 2026 results (SEC Form 6-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001855612/000185561226000148/a2026q3-earningspressrelea.htm"
+    },
+    {
+      "name": "Reuters via New Straits Times — Singapore's Grab lifts 2026 forecasts",
+      "url": "https://www.nst.com.my/amp/business/corporate/2026/11/1569533/singapores-grab-lifts-2026-forecasts-strong-ride-hailing"
+    },
+    {
+      "name": "Investing.com — Grab rating resumed with Buy by Goldman Sachs",
+      "url": "https://www.investing.com/news/analyst-ratings/grab-stock-rating-resumed-with-buy-by-goldman-sachs-price-target-435-93CH-5055081"
+    },
+    {
+      "name": "Focus Taiwan (CNA) — Fair Trade Commission blocks foodpanda deal",
+      "url": "https://focustaiwan.tw/business/202610210018"
+    },
+    {
+      "name": "Grab Holdings — Atome transaction release (SEC Form 6-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001855612/000185561226000138/exhibit991f-3xatometransac.htm"
+    }
+  ],
+  "editor_notes": "Stock explainer commissioned by the editor (ticker list in chat). Fact sheet built by research agents from company releases/SEC filings and named outlets; every number below traces to a listed source. Prices are US-dollar closes as dated. No buy/sell/hold advice; 'What it means for you' is general information only. Analyst targets attributed. Checks: headline 64 chars, excerpt 146 chars, 628 words, no images of people in image_query, quotes <=1 and under 628 words.",
+  "created_at": "2026-12-01T10:30:00+10:00",
+  "run": "2026-12-01-editor"
+}
