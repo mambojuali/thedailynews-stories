@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-01-estonia-closes-road-border-russia",
+  "title": "Estonia shuts every road crossing into Russia for at least six months",
+  "slug": "estonia-closes-road-border-russia",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "estonia",
+    "russia",
+    "narva",
+    "border closure",
+    "european union"
+  ],
+  "image_query": [
+    "Narva border crossing",
+    "Narva Ivangorod fortresses river",
+    "Koidula border checkpoint"
+  ],
+  "excerpt": "Estonia has closed all five road checkpoints on its border with Russia, citing sabotage it blames on Moscow. Russia denies involvement.",
+  "content_html": "<p>Estonia has closed all five of its road border crossings with Russia from Tuesday, 1 December, in a move its government says is needed to protect national security after attempted sabotage it blames on Moscow.</p><p>The checkpoints at Narva-1, Narva-2, Koidula, Luhamaa and Saatse will stay shut for at least six months, when the decision is due for review. The government approved the measure on 20 November, Estonian public broadcaster ERR reported. Rail freight is not covered and continues under strict customs checks.</p><p>Estonian authorities have linked the decision to suspected sabotage targeting the country's defence industry, including a foiled arson attempt at drone maker Threod Systems, which they have blamed on Russian intelligence services. Russia rejects the accusations.</p><p>Prime Minister Kristen Michal said the closure was a matter of national security. &ldquo;Our duty is to make these attacks harder to carry out,&rdquo; he wrote on X, the ABC reported. He has also said Estonia could halt rail links with Russia if the threat continues.</p><p>Interior Minister Igor Taro told local media there would be no exceptions once the crossings closed, including for family visits, according to Meduza and UNITED24 Media.</p><h2>Moscow's response</h2><p>Russia has accused Estonia of building a new Iron Curtain, and its foreign ministry warned of a growing risk of open conflict, the ABC reported. The Kremlin said the closure would create hardship for border communities on both sides, Meduza reported.</p><h2>Border towns affected</h2><p>The closure hits hardest in Narva, a city of about 50,000 people where more than 95 per cent of residents speak Russian. Local authorities there opposed the decision and sought exemptions for residents.</p><p>In the days before the deadline, travellers queued for a day or more to cross, before traffic fell away on the final day, Meduza reported.</p><p>Estonian citizens keep the right to travel, but must now reach Russia through crossings in neighbouring Latvia, some more than 400 kilometres from Narva, or by air via third countries. The government says it will open advice centres in affected areas.</p><h2>A wider pattern</h2><p>Estonia joins Finland, which closed its land border with Russia in December 2023. Latvia, Lithuania and Poland have also significantly restricted crossings, ERR reported.</p><p>Estonia's trade with Russia has already shrunk sharply since 2021, with goods exports falling to roughly a third of their former level, according to ERR.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Estonia closes land borders with Russia after sabotage attack",
+      "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528"
+    },
+    {
+      "name": "ERR News — Estonia to close land border with Russia from December 1",
+      "url": "https://news.err.ee/1610201515/estonia-to-close-land-border-with-russia-from-december-1"
+    },
+    {
+      "name": "Meduza — Estonia's border crossings with Russia sit nearly empty on their final day",
+      "url": "https://meduza.io/en/feature/2026/12/01/estonia-s-border-crossings-with-russia-sit-nearly-empty-on-their-final-day-after-people-waited-in-line-for-a-day-or-more-last-week"
+    },
+    {
+      "name": "UNITED24 Media — Estonia closes all road crossings with Russia",
+      "url": "https://united24media.com/world/estonia-closes-all-road-crossings-with-russia-december-1-no-exceptions-allowed-24836"
+    }
+  ],
+  "editor_notes": "Sources: ABC (AFP), ERR (public broadcaster), Meduza, UNITED24. Exact closure hour conflicts (ERR 7am 1 Dec vs ABC 7pm) — omitted, date only. Sabotage framed as Estonian allegation, Russian denial given; Russian response gets its own section. Number of sabotage incidents differs (ABC two, ERR/Meduza one named) — used 'suspected sabotage ... including'. Madise's title disputed between sources — not named. Private individuals quoted in sources (residents) not named. Taro 'no exceptions' attributed to Meduza/UNITED24. One quote: Michal (11 words, ABC). Latvia distances (420–470 km per Meduza) given as 'more than 400 km'. Headline 69 chars; excerpt <160; Australian spelling. image_query places only.",
+  "created_at": "2026-12-01T12:00:00+10:00",
+  "run": "2026-12-01-1200"
+}

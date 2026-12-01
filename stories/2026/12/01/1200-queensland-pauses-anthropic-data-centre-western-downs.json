@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-01-queensland-pauses-anthropic-data-centre-western-downs",
+  "title": "Queensland puts $32 billion Anthropic-backed data centre on hold",
+  "slug": "queensland-pauses-anthropic-data-centre-western-downs",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "data centres",
+    "anthropic",
+    "queensland",
+    "jarrod bleijie",
+    "western downs",
+    "artificial intelligence"
+  ],
+  "image_query": [
+    "Darling Downs farmland Queensland",
+    "Dalby Queensland",
+    "data centre server hall"
+  ],
+  "excerpt": "Deputy Premier Jarrod Bleijie has frozen the council decision on a giant AI data centre near Dalby, citing its demand for power and water.",
+  "content_html": "<p>The Queensland government has stopped a regional council from ruling on a $32 billion data centre campus near Dalby that would host artificial intelligence company Anthropic, pushing any decision on the project into 2027.</p><p>Deputy Premier and planning minister Jarrod Bleijie used a direction published in the Queensland Government Gazette on Friday to bar Western Downs Regional Council from deciding the Western Downs Digital Park application for 60 business days. News of the pause emerged on Monday.</p><p>The direction says the campus would place heavy demands on electricity and water and put strain on infrastructure used by nearby communities. During the pause, Bleijie can take over the application for state assessment, or approve or refuse it himself, Forbes Australia and CoStar reported.</p><p>Bleijie described the proposal as a &ldquo;complex and significant project&rdquo;, the ABC reported. According to CoStar, he has said the state wants the jobs and investment that data centres bring, but not at the expense of household power prices, water security or neighbouring residents.</p><h2>The project</h2><p>The campus, about 250 kilometres west of Brisbane, is being developed by Singapore-based Zerra DC with Macquarie Capital and Australian Data Centres, a business majority-owned by ASX-listed Dexus. Plans lodged in August show four large buildings built in stages, with a combined load of 1.44 gigawatts.</p><p>That is close to the total operating capacity of every data centre in Australia today, estimated at about 1.6 gigawatts by industry figures cited by CoStar and Reuters.</p><p>Anthropic signed lease documents for the first stage in September, subject to approvals, and had planned to begin using the site in 2027. It would be the US company's first data centre in Australia.</p><p>In a joint statement, Anthropic and the developer said: &ldquo;We support the Deputy Premier's decision to provide a defined period,&rdquo; according to Forbes Australia. They added that they expected to keep working with the state and the council.</p><h2>Local opposition</h2><p>The gazette notice records about 730 public submissions on the application. According to the ABC, only two of the 627 formal submissions backed the project, and a petition to state parliament opposing it has drawn nearly 25,000 signatures.</p><p>The federal environment regulator found last week that the campus did not need further assessment under national environment law, leaving the state and local decisions outstanding.</p><p>The pause comes as Queensland prepares a new framework that would move approval of large data centres from councils to the state. The government announced the change about two months ago but has not yet released the rules.</p><p>It also follows community pushback against data centres elsewhere. In September, Goodman Group withdrew plans for a $1.2 billion data centre at Lane Cove in Sydney after objections from residents.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Anthropic-backed data centre put on pause by Queensland government",
+      "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382"
+    },
+    {
+      "name": "Forbes Australia — Anthropic's $32 billion Queensland data centre hit with planning freeze",
+      "url": "https://www.forbes.com.au/news/innovation/anthropic-western-downs-data-centre-planning-freeze/"
+    },
+    {
+      "name": "CoStar — Queensland freezes $32 billion Anthropic data centre campus",
+      "url": "https://www.costar.com/article/767548313/queensland-freezes-32-billion-anthropic-data-centre-campus"
+    },
+    {
+      "name": "The Next Web (Reuters reporting) — Queensland pauses Anthropic-anchored data centre decision",
+      "url": "https://thenextweb.com/news/queensland-pauses-anthropic-data-centre"
+    }
+  ],
+  "editor_notes": "Sources: ABC, Forbes Australia, CoStar, TNW (Reuters-based); gazette not fetched directly, its contents cited via Forbes/CoStar. Pause length: ABC says '60 days', Forbes/CoStar/TNW say 60 business days citing the gazette — used business days. Submissions differ (gazette ~730 per Forbes/CoStar; 627 formal/2 supporting per ABC) — both given, ABC figures attributed. Site area (801 vs 725 ha) and Dexus stake (75% vs 85%) disagree — omitted; 'majority-owned' used. Capacity 1.6 GW (CoStar, TNW/Reuters) preferred over Forbes 1.5 GW. Anthropic IPO/share figures single-source — omitted. Two quotes: Bleijie (4 words, ABC), joint statement (11 words, Forbes). Not a party-political dispute; no opposition comment found in sources — residents' objections and backers' response both given. No people in image_query. Note: Anthropic is the maker of the model drafting this story; copy kept strictly factual. Headline 63 chars; excerpt <160; Australian spelling.",
+  "created_at": "2026-12-01T12:00:00+10:00",
+  "run": "2026-12-01-1200"
+}
