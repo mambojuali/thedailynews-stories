@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-02-bullock-inflation-uncomfortably-high-housing-risk",
+  "title": "Bullock says inflation is uncomfortably high as housing slump deepens",
+  "slug": "bullock-inflation-uncomfortably-high-housing-risk",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "rba",
+    "michele bullock",
+    "interest rates",
+    "inflation",
+    "housing"
+  ],
+  "image_query": [
+    "Reserve Bank of Australia building Sydney",
+    "Martin Place Sydney",
+    "Australian banknotes"
+  ],
+  "excerpt": "The RBA governor says inflation is too high and the bank must stay agile, while warning a deeper housing slump is a risk to the economy.",
+  "content_html": "<p>Reserve Bank governor Michele Bullock has warned that inflation is still running too hot, and that the central bank must be ready to change course quickly, a week before its final interest rate decision of 2026.</p><h2>What happened</h2><p>Speaking at the Australian Business Economists' annual dinner in Sydney on Tuesday evening, in an on-stage conversation with ABC host Carrington Clarke, Bullock described October's inflation result as “uncomfortably high”.</p><p>Figures from the Australian Bureau of Statistics last week showed consumer prices rose 4.9 per cent in the year to October, up from 4.3 per cent in September. The trimmed mean, a measure of underlying inflation the RBA watches closely, climbed to 3.8 per cent. Both sit well above the bank's 2 to 3 per cent target band.</p><p>Bullock pointed to stubborn price pressures at home, and to the knock-on effects of the conflict in the Middle East, including higher freight costs that businesses are starting to pass on. She said some firms appeared resigned to inflation staying above target, and that fairly high inflation was locked in for about the next nine months.</p><p>“The underlying pressures are still there,” she said.</p><p>She said the board believes its settings are restrictive, but with so much uncertain it needs to stay agile. Asked whether rising unemployment or high inflation worried her more, she said both did.</p><h2>Why it matters</h2><p>The RBA lifted the cash rate to 4.85 per cent in November, its fifth increase this year. Its November forecasts have headline and underlying inflation staying above 3 per cent until the end of 2027 and returning to the middle of the target range only in mid-2028.</p><p>At the same time the jobs market is weakening faster than the bank expected. Unemployment rose to 4.9 per cent in October, the highest since October 2021, from 4.7 per cent in September. Bullock said this suggested the RBA may have been too optimistic about how low joblessness could go without fuelling inflation.</p><p>Housing is the other pressure point. Bullock said the fall in lending to owner-occupiers was within the range of past downturns, but investor activity had dropped far more sharply than expected, partly because of tax changes. Some price falls would help affordability, she said, but a deeper slump would be a downside risk to the wider economy. The RBA's November statement noted prices in September were almost 5 per cent below their March peak.</p><p>Bullock also flagged the data centre construction boom, saying it was adding to demand in sectors already short of capacity, especially construction, and that other spending may need to slow to make room for it.</p><h2>What it means for you</h2><ul><li><strong>Borrowers:</strong> The RBA's own forecasts have inflation above 3 per cent until the end of 2027, and its November statement said the board saw a rising risk that higher inflation expectations become embedded.</li><li><strong>Home owners and investors:</strong> The bank is watching the housing downturn as a risk, not only as a fix for affordability. A sharper fall in prices could weigh on spending and growth.</li><li><strong>Workers:</strong> Rising unemployment is now a concern for the board alongside inflation, which is why Bullock stressed the need to be flexible.</li><li><strong>Small business:</strong> Higher transport and energy costs are flowing through supply chains, and the RBA is watching whether businesses keep passing them on to customers.</li></ul><h2>What's next</h2><p>The Bureau of Statistics releases September quarter national accounts on Wednesday, with data centre investment expected to be a key contributor to growth. The RBA board then meets early next week, when it is widely expected to leave the cash rate on hold, according to the ABC.</p><p>Bullock said the bank's forecasts show inflation easing after the next nine months or so as earlier rate rises take full effect.</p>",
+  "sources": [
+    {
+      "name": "ABC News — RBA governor warns inflation remains too high and flags risks from housing downturn",
+      "url": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244"
+    },
+    {
+      "name": "Bloomberg — Bullock says RBA must be agile as inflation 'uncomfortably' high",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/bullock-says-rba-must-be-agile-as-inflation-uncomfortably-high"
+    },
+    {
+      "name": "Australian Bureau of Statistics — CPI rose 4.9% in the year to October 2026",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/cpi-rose-49-year-october-2026"
+    },
+    {
+      "name": "Australian Bureau of Statistics — Unemployment rate rises to 4.9%",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-rises-49"
+    },
+    {
+      "name": "Reserve Bank of Australia — Statement on Monetary Policy, November 2026",
+      "url": "https://www.rba.gov.au/publications/smp/2026/nov/overview.html"
+    }
+  ],
+  "editor_notes": "Editor checks (round 1 + fixes): Remarks traced to ABC report (1 Dec) and Bloomberg headline (paywalled; used only to confirm 'agile' and 'uncomfortably high'). Numbers checked against primary sources: ABS CPI 4.9% headline, 3.8% trimmed mean, Sept 4.3%/3.6% (25 Nov release); ABS unemployment 4.9% Oct, 4.7% Sept, highest since Oct 2021; RBA SMP Nov 2026: cash rate 4.85%, inflation >3% to end-2027, midpoint mid-2028, prices ~5% below March peak in Sept. Fifth hike this year per multiple reports (RBA Aug statement noted three by August). Fixed speech day to Tuesday evening (reports dated 1 Dec AEDT evening). Removed interpretive line on rate relief; replaced with RBA forecast facts. Meeting date left as 'early next week' per ABC (8 Dec from single weak source not used). Quotes: 'uncomfortably high', 'The underlying pressures are still there' - both Bullock, attributed, under 20 words. No financial advice; expectations attributed. Headline 69 chars, excerpt 136, ~625 words, Australian spelling, image_query places/objects only.",
+  "created_at": "2026-12-02T06:00:00+10:00",
+  "run": "2026-12-02-0600"
+}
