@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-01-kim-jong-un-first-state-visit-china",
+  "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+  "slug": "kim-jong-un-first-state-visit-china",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "north korea",
+    "china",
+    "kim jong un",
+    "xi jinping",
+    "beijing"
+  ],
+  "image_query": [
+    "Great Hall of the People Beijing",
+    "Tiananmen Square Beijing",
+    "Sino-Korean Friendship Bridge Dandong"
+  ],
+  "excerpt": "North Korea's leader travelled to Beijing by private train for talks with Xi Jinping, the first state visit by a North Korean leader since 1982.",
+  "content_html": "<p>North Korean leader Kim Jong Un reached Beijing on Tuesday for talks with Chinese President Xi Jinping, beginning what Chinese state media describes as a state visit, the first by a North Korean leader since his grandfather Kim Il Sung in 1982.</p><p>Kim left Pyongyang on his private train on Monday evening, according to North Korea's state news agency KCNA. Japanese media reported that a train believed to be carrying him was seen in Beijing at about 2pm local time (4pm AEST), and South Korea's Korea Times said the trip from the border took roughly 14 hours.</p><h2>Who is travelling and what is planned</h2><p>Foreign Minister Choe Son Hui and senior Workers' Party official Jo Yong Won are part of the delegation, KCNA reported. Al Jazeera, citing Chinese state media, said Xi would host a welcome ceremony, formal talks and a banquet. The Korea Times reported the visit is expected to last three days, ending on Thursday.</p><p>China's foreign ministry said the two leaders would discuss bilateral ties and other matters of shared concern. Analysts quoted by Al Jazeera and the Associated Press expect regional issues to feature, including the G20 summit due to be held in the United States later this month.</p><p>The trip is Kim's seventh to China as leader. His most recent was a one-day visit in late October to the border city of Dandong.</p><h2>Why it matters</h2><p>In recent years Kim has leaned heavily on Russia, supplying troops and weapons for Moscow's war in Ukraine. Experts told the AP he now appears keen to deepen economic links with China, his country's dominant trading partner, ahead of an eventual end to that war. China accounted for about 98 per cent of North Korea's recorded foreign trade in 2025.</p><p>John Delury, of the Hopkins-Nanjing Center, told the AP that \"Beijing does not like to be flying blind when it comes to Pyongyang\".</p><p>The visit is also being watched for signs of movement with Washington. US President Donald Trump said at last month's APEC meetings in China that he wanted to meet Kim again, but Kim has not responded publicly. Kim and Trump met three times during Trump's first term before talks broke down over North Korea's nuclear program, which Pyongyang has since expanded.</p><p>Observers will be looking for any sign that Kim uses the Beijing talks to set out conditions for resuming dialogue with the United States, the Korea Times reported.</p>",
+  "sources": [
+    {
+      "name": "Al Jazeera — North Korea's Kim Jong Un travels to China for first state visit",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    },
+    {
+      "name": "Associated Press via KPBS/NPR — North Korea's Kim Jong Un heads to China for first state visit",
+      "url": "https://www.kpbs.org/news/international/2026/11/30/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+    },
+    {
+      "name": "The Korea Times — Kim Jong-un arrives in Beijing for 1st state visit to China",
+      "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china"
+    }
+  ],
+  "editor_notes": "Sources: Al Jazeera (AFP/AP/KCNA/Xinhua), AP (via KPBS/NPR), Korea Times. 1982 precedent: Al Jazeera (Xinhua) + Korea Times. Departure Monday evening by train: all three (KCNA). Arrival: unconfirmed officially — attributed to Japanese media via Korea Times; 2pm Beijing = 4pm AEST. Delegation (Choe, Jo): AP + Korea Times (KCNA). Ceremony/talks/banquet attributed to Al Jazeera; three-day length attributed to Korea Times (AJ says two days in Beijing — conflict, attributed). Seventh visit: AJ says since 2018, AP/KT since 2011 — written as 'seventh to China as leader'. AJ's 'June 2026 Pyongyang meeting' single-sourced — omitted. Trade ~98%: AP + AJ (KOTRA 98.2%). Trump three meetings first term: AJ; APEC overture: AP + AJ. One quote: Delury, 13 words, attributed (AP). Headline 61 chars; excerpt <160; Australian spelling (program). image_query places only.",
+  "created_at": "2026-12-01T17:00:00+10:00",
+  "run": "2026-12-01-1700"
+}

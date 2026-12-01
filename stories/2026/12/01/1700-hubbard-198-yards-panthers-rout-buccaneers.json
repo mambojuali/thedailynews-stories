@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-01-hubbard-198-yards-panthers-rout-buccaneers",
+  "title": "Hubbard runs for 198 yards as Panthers rout Bucs to tighten NFC South grip",
+  "slug": "hubbard-198-yards-panthers-rout-buccaneers",
+  "format": "wire",
+  "category": "Sports",
+  "tags": [
+    "nfl",
+    "carolina panthers",
+    "tampa bay buccaneers",
+    "chuba hubbard",
+    "monday night football"
+  ],
+  "image_query": [
+    "Raymond James Stadium Tampa",
+    "American football field night game"
+  ],
+  "excerpt": "Chuba Hubbard scored three rushing touchdowns as Carolina beat Tampa Bay 38-20 on Monday Night Football to go three games clear in the NFC South.",
+  "content_html": "<p>Running back Chuba Hubbard piled up 198 rushing yards and three touchdowns as the Carolina Panthers beat the Tampa Bay Buccaneers 38-20 at Raymond James Stadium in Tampa on Monday night, US time, a result that leaves Carolina three games clear at the top of the NFC South.</p><p>The game kicked off on Tuesday morning Australian time and was the Monday Night Football fixture of the NFL's 12th week.</p><h2>How it unfolded</h2><p>Hubbard carried the ball 25 times, breaking away for gains of 48 and 71 yards and finishing off drives with scoring runs of three, two and one yard. Quarterback Bryce Young was efficient alongside him, completing 22 of 29 passes for 304 yards and two touchdowns without throwing an interception.</p><p>Receiver Jalen Coker was Young's main target, catching six passes for 162 yards and a 15-yard touchdown. Tight end Mitchell Evans caught the other scoring pass, from nine yards out. Carolina finished with 494 yards of offence.</p><p>Tampa Bay moved the ball too, gaining 439 yards, but could not match the visitors on the scoreboard. Quarterback Baker Mayfield completed 31 of 46 passes for more than 320 yards with one touchdown and two interceptions, and the Carolina defence sacked him six times. Running back Bucky Irving ran for 144 yards on 15 carries, and kicker Chase McLaughlin missed both of his field goal attempts in the first half.</p><h2>What it means</h2><p>The Panthers came into the game at five wins and five losses, two games ahead of Tampa Bay. The win was their third in a row and moved them to 6-5, while the Buccaneers fell to 3-8, level with the Atlanta Falcons and New Orleans Saints at the bottom of the division.</p><p>The stakes were high for Tampa Bay. A home win would have pulled the Buccaneers within a game of Carolina and handed them the head-to-head tiebreaker, after they thrashed the Panthers 43-13 in their first meeting this season. Instead, the defeat was their third in a row.</p><p>It was also Carolina's first win in Tampa since 2017, according to NBC Sports' Pro Football Talk.</p><h2>What's next</h2><p>Carolina travels to face the Minnesota Vikings next, before a road game against the Pittsburgh Steelers. The Panthers then finish the regular season with four games at home, against New Orleans, Cincinnati, Seattle and Atlanta.</p>",
+  "sources": [
+    {
+      "name": "NBC Sports (Pro Football Talk) — Monday Night Football: Panthers crush Bucs 38-20",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-crush-bucs-38-20"
+    },
+    {
+      "name": "NBC Boston — Winners, losers as Panthers rout Bucs on Monday Night Football",
+      "url": "https://www.nbcboston.com/news/sports/nfl/panthers-buccaneers-score-bryce-young-baker-mayfield/4056767/"
+    },
+    {
+      "name": "CBS Sports — Buccaneers vs. Panthers live updates",
+      "url": "https://www.cbssports.com/nfl/news/buccaneers-vs-panthers-live-updates-score-highlights/live/"
+    },
+    {
+      "name": "CBNC — Panthers beat Buccaneers 38-20",
+      "url": "https://cbnc.com/panthers-beat-buccaneers-38-20-monday-night-football-recap/"
+    }
+  ],
+  "editor_notes": "Score, Hubbard 25-198-3 (runs 48, 71; TDs 3, 2, 1 yds), Young 22/29 304 2TD 0INT, Coker 6-162-1, Evans 9-yd TD, team yards 494/439, Irving 15-144: PFT + NBC Boston + CBNC agree. Mayfield yards conflict (323 PFT/CBNC vs 322 NBC Boston) — written as 'more than 320'. Irving TD count conflicts (2 vs 1) — omitted. Venue Raymond James Stadium per CBS preview + CBNC. Pre-game records 5-5 / 3-7 and Week 7 43-13 result per CBS. Records 6-5 / 3-8, Falcons and Saints 3-8 per PFT + NBC Boston. 'First win in Tampa since 2017' single-sourced to PFT — attributed. Remaining schedule per NBC Boston (Vikings date not stated in body to avoid conflict). Kick-off AEST not given as a precise time. No quotes, no betting odds. Headline 74 chars; excerpt <160; Australian spelling (offence, defence). image_query venue/equipment only.",
+  "created_at": "2026-12-01T17:00:00+10:00",
+  "run": "2026-12-01-1700"
+}
