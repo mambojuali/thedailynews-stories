@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-03-russian-strikes-kyiv-german-embassy-kharkiv",
+  "title": "Russian drone blasts outside German embassy as eight die in Kyiv",
+  "slug": "russian-strikes-kyiv-german-embassy-kharkiv",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "ukraine",
+    "russia",
+    "kyiv",
+    "kharkiv",
+    "germany"
+  ],
+  "image_query": [
+    "National Opera of Ukraine Kyiv",
+    "Kyiv city centre Shevchenkivskyi district",
+    "Kharkiv bus station"
+  ],
+  "excerpt": "A Russian drone exploded outside Germany's embassy in central Kyiv as strikes across Ukraine killed at least 17 people on Wednesday.",
+  "content_html": "<p>A Russian drone exploded outside the German embassy in central Kyiv on Wednesday (local time), during a day of attacks that killed at least 17 people across Ukraine, eight of them in the capital.</p><p>The blast set several cars alight and shattered windows in surrounding buildings, AAP reported. Witnesses told German news agency dpa the embassy itself suffered minor damage, including broken windows, while Der Spiegel reported that the nearby national opera house was also hit. Kyiv mayor Vitali Klitschko confirmed on Telegram that the central Shevchenkivskyi district had been struck.</p><p>Earlier in the day, a strike on the bus station in Kharkiv, Ukraine's second-largest city, killed six people and injured at least 12, according to President Volodymyr Zelenskyy. It hit in the morning while passengers were waiting to board, damaging the terminal and a neighbouring apartment block and wrecking dozens of buses and cars. Kharkiv mayor Ihor Terekhov said the attack was \"shocking in its brutality\".</p><p>Two people were also killed in Zaporizhzhia and one in Poltava, according to AAP.</p><h2>Calls for more air defence</h2><p>Zelenskyy described the attacks on social media as \"absolutely deliberate, brazen, and vile Russian terror\". He urged Ukraine's partners not to stay silent and called for tougher sanctions, more air defence systems, ammunition for Ukraine's F-16 fighter jets and faster production of interceptors.</p><p>The European Union's ambassador to Ukraine, Katarina Mathernova, wrote that Russia had attacked Kyiv in the middle of the day and that life in the city was becoming extremely hard.</p><p>NATO secretary-general Mark Rutte, speaking after a meeting of alliance foreign ministers in Brussels, described Russia's air campaign as unrelenting and said members were working to make sure Ukraine was prepared for winter.</p><h2>Diplomatic buildings in the firing line</h2><p>The strike near the German mission came a day after drone fragments hit the British ambassador's residence in Kyiv. No one was hurt, and the United Kingdom summoned Russia's chargé d'affaires. Austria and the Netherlands have said their embassies in Kyiv were damaged in Russian attacks in recent weeks.</p><p>Russia's foreign ministry has suggested the damage to the British residence may have been caused by Ukrainian air defences, and on Wednesday it urged the UK and other countries to withdraw their diplomats from Ukraine. Moscow denies deliberately targeting civilians.</p><h2>A city under pressure</h2><p>Russia has intensified its bombardment of Kyiv since the end of the northern summer, leaving the city of about three million people facing long blackouts. On Wednesday, city authorities suspended above-ground electric public transport, citing strain on the energy system.</p><p>US Secretary of State Marco Rubio said this week there were alarming signs the war could spread to other countries. Ukrainian Foreign Minister Andrii Sybiha said Kyiv remained ready to keep working through diplomatic channels to end the war.</p>",
+  "sources": [
+    {
+      "name": "AAP — Russian attacks on Kyiv kill eight, hit German embassy",
+      "url": "https://aapnews.aap.com.au/news/russian-attacks-on-kyiv-kill-eight-hit-german-embassy"
+    },
+    {
+      "name": "Euronews — Russian attack on Kyiv kills at least eight, wounds 27 and damages German embassy",
+      "url": "https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house"
+    },
+    {
+      "name": "ABC News — Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
+      "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308"
+    }
+  ],
+  "editor_notes": "Editor checks (round 1 + 2 fixes): Toll of at least 17 dead nationally and 8 in Kyiv from AAP (Reuters copy) and Euronews/dpa (8 dead, 27 injured in Kyiv). Kharkiv 6 dead per Zelenskyy; injured given as 'at least 12' because ABC/AP says 12 and AAP says at least 13 (fixed from 'more than a dozen'). Embassy damage: AAP (cars alight, windows) and dpa eyewitnesses via Euronews (minor damage); opera house damage attributed to Der Spiegel and matches ABC headline. Zelenskyy platform changed to 'social media' as outlets differ (X vs Telegram). Two quotes, both under 20 words and attributed (Terekhov, Zelenskyy). Mathernova, Rutte, Rubio, Sybiha, Russian foreign ministry paraphrased. Russia's denial included for balance. No graphic detail; official tolls only with sources. Wording compared against AAP, Euronews and ABC: no mirrored sentences. Headline 64 chars, excerpt 132 chars, 460 words (wire range). Australian spelling checked (neighbouring, defence). image_query: places only, no people.",
+  "created_at": "2026-12-03T06:00:00+10:00",
+  "run": "2026-12-03-0600"
+}
