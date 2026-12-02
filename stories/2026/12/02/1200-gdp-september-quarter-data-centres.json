@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-02-gdp-september-quarter-data-centres",
+  "title": "Economy grows 0.3 per cent as data centre boom is offset by imports",
+  "slug": "gdp-september-quarter-data-centres",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "gdp",
+    "abs",
+    "national accounts",
+    "data centres",
+    "household spending"
+  ],
+  "image_query": [
+    "data centre server room",
+    "shipping containers Port Botany",
+    "Australian Bureau of Statistics Canberra"
+  ],
+  "excerpt": "Australia's economy grew 0.3 per cent in the September quarter as a surge in data centre investment was largely cancelled out by rising imports.",
+  "content_html": "<p>Australia's economy expanded by 0.3 per cent in the three months to September, a touch slower than the previous quarter, as heavy spending on data centres was blunted by a surge in imported equipment, the Australian Bureau of Statistics (ABS) said on Wednesday.</p><p>Annual growth came in at 1.9 per cent. The quarterly figure was below what economists had forecast in the lead-up to the release.</p><h2>What happened</h2><p>The September quarter national accounts showed growth easing from 0.4 per cent in the June quarter. Output per person was essentially flat over the three months and up 0.5 per cent across the year.</p><p>Private business investment jumped 6.6 per cent in the quarter and 14.2 per cent on a year earlier, adding 0.8 percentage points to growth. Data centres and energy infrastructure did most of the lifting.</p><p>ABS head of national accounts Grace Kim said \"data centre construction and fit outs continued to support high levels of private business investment\".</p><p>Much of the equipment going into those projects is bought from overseas, however. Imports climbed 3.6 per cent while exports rose only 0.1 per cent, so net trade took 0.9 percentage points off growth.</p><p>Construction elsewhere was also firm. Investment in new homes rose 3.2 per cent, the strongest quarterly gain since December 2020, and state and local government investment grew by the same rate, led by road and rail projects.</p><h2>Why it matters</h2><p>Household spending, the largest part of the economy, rose 0.5 per cent, but the increase was concentrated in essentials, which grew 0.9 per cent. Discretionary spending slipped 0.1 per cent, and spending on recreation and culture fell 0.4 per cent.</p><p>The household saving ratio dropped to 5.1 per cent from 5.3 per cent, its third fall in a row, meaning households set aside a smaller share of their income.</p><p>Total pay to employees rose 1.2 per cent in the quarter. Over the year it was up 5.5 per cent, the slowest annual increase since the March quarter of 2021, which the ABS linked to a cooling jobs market.</p><p>Company profits rose 3.9 per cent, helped by a 23 per cent jump in oil and gas exports. Measured in current prices, GDP grew 2.1 per cent, its fastest rise since mid-2022, and the terms of trade improved by 2.3 per cent.</p><p>The figures arrive as the Reserve Bank weighs inflation that governor Michele Bullock has called uncomfortably high against signs that consumers are tightening their belts. Bullock has said the bank expects economic growth to slow considerably.</p><h2>What it means for you</h2><ul><li><strong>Households:</strong> the figures show a growing share of budgets going on necessities and less on extras, while growth in the total wages bill is slowing and savings buffers are being drawn down.</li><li><strong>Investors:</strong> the data highlight where the growth is concentrated. Data centre and energy projects drove business investment, and resource exporters, particularly oil and gas producers, lifted profits.</li><li><strong>Small business:</strong> the dip in discretionary spending matters most for retailers, hospitality venues and recreation operators, whose sales depend on purchases households can put off.</li></ul><h2>What's next</h2><p>Before the release, Commonwealth Bank currency strategist Carol Kong said a solid result would support the Reserve Bank holding a restrictive stance, and that markets were pricing a quarter-point rate cut by August 2027, according to the ABC.</p><p>The softer-than-expected quarter will feed into Treasury's Mid-Year Economic and Fiscal Outlook, which will update the government's forecasts for growth and the budget.</p><p>Economists will also be watching whether the gap between strong investment and weak discretionary spending persists, and how much of the data centre boom continues to flow offshore through imported equipment rather than adding to local output.</p>",
+  "sources": [
+    {
+      "name": "Australian Bureau of Statistics — Australian National Accounts, September 2026",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+    },
+    {
+      "name": "ABC News — Markets live updates, 2 December 2026",
+      "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496"
+    },
+    {
+      "name": "Grafa — Australian economy grows 0.3% in September quarter",
+      "url": "https://grafa.com/en/news/australia/australian-economy-grows-0-3-in-september-quarter"
+    },
+    {
+      "name": "Mirage News — ABS release: Australian economy grew 0.3% in September quarter",
+      "url": "https://www.miragenews.com/australian-economy-grew-0-3-in-september-quarter-1786814/"
+    }
+  ],
+  "editor_notes": "Headline numbers (0.3% q/q, 1.9% y/y, per capita flat/+0.5% y/y, business investment +6.6% & 0.8ppt, imports +3.6%, exports +0.1%, net trade -0.9ppt, consumption +0.5%, essentials +0.9%, discretionary -0.1%, saving ratio 5.1% from 5.3%, CoE +1.2%/5.5%, ToT +2.3%) checked against ABS latest-release page. New dwelling +3.2%, state/local investment +3.2%, profits +3.9%, oil/gas exports +23%, nominal GDP +2.1%, business inv +14.2% y/y from ABS media release (via Mirage), ABC and Grafa (they agree). ABS page shows total public investment +0.3% and total dwelling investment +1.9%, so copy specifies 'new homes' and 'state and local government' to match the release. One quote (Kim, 15 words) appears in ABC and the ABS release. Kong comment attributed 'according to the ABC' (single outlet). No political reaction available at time of writing; story is data-led, no partisan claims. No market index levels used (ABC and Grafa timings conflicted). Explainer format, Australian spelling, headline/excerpt lengths checked.",
+  "created_at": "2026-12-02T12:00:00+10:00",
+  "run": "2026-12-02-1200"
+}

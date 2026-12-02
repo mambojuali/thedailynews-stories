@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-02-bunnings-facial-recognition-rollout-2027",
+  "title": "Bunnings to scan shoppers' faces in most stores from February",
+  "slug": "bunnings-facial-recognition-rollout-2027",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "bunnings",
+    "facial recognition",
+    "privacy",
+    "oaic",
+    "retail crime"
+  ],
+  "image_query": [
+    "Bunnings Warehouse store",
+    "CCTV camera retail store",
+    "hardware store aisle"
+  ],
+  "excerpt": "Bunnings will switch on facial recognition in South Australian stores from February 2027, with Victoria and the other states to follow later in the year.",
+  "content_html": "<p>Bunnings will bring facial recognition technology back into most of its Australian stores next year, starting in South Australia in February, after a tribunal ruled the hardware chain could use it to tackle violent and serious crime.</p><p>Victorian stores will follow from mid-2027 and the remaining states and territories later in the year, iTnews reported. Bunnings has said it will publish a list of participating stores before the system goes live.</p><h2>How it will work</h2><p>Every person entering a participating store, children included, will have their face converted into a biometric template and checked against watchlists of people who have previously offended. Bunnings says templates that do not match are deleted in under two seconds.</p><p>A possible match must be reviewed by two members of the company's organised retail crime team, and both must agree before anyone acts. Images from alerts are deleted after 72 hours.</p><p>Only senior loss prevention leaders can add someone to a watchlist, and no one under 18 or considered vulnerable will be listed. Entries lapse after two years at most unless the person reoffends. The company says the data will be stored in Australia, will not be shared with other retailers and will go to police only when the law requires it, such as under a warrant or court order.</p><p>Managing director Mike Schneider said the system would \"not be used to monitor our team, track customers or for marketing\".</p><h2>Why Bunnings wants it</h2><p>The retailer recorded 8,066 threatening, aggressive, intimidating or violent incidents across its Australian stores in 2025–26, a 161 per cent increase on 2021–22. It already uses security guards, CCTV, body-worn cameras and number plate recognition.</p><p>\"Our case for FRT is simple and clear,\" Schneider said.</p><h2>A long legal fight</h2><p>Bunnings previously trialled facial recognition in more than 60 stores in Victoria and New South Wales between 2018 and 2021. In late 2024, the Office of the Australian Information Commissioner (OAIC) found the trial breached the Privacy Act.</p><p>Earlier this year the Administrative Review Tribunal overturned most of that finding, ruling Bunnings was entitled to use the technology for the limited purpose of combating very significant retail crime. The tribunal upheld findings that customers were not properly notified and that appropriate policies were missing.</p><p>The OAIC has since updated its guidance for retailers. It says each proposed deployment must be assessed against the Privacy Act on its own facts, that Australian law requires a precautionary approach, and that the Bunnings decision should be treated as a case study rather than a green light for biometric technology.</p><p>A separate OAIC finding that Kmart breached the Privacy Act with facial recognition in 28 stores is under tribunal review, with hearings scheduled for early 2027.</p>",
+  "sources": [
+    {
+      "name": "iTnews — Bunnings to deploy facial recognition from early 2027",
+      "url": "https://www.itnews.com.au/news/bunnings-to-deploy-facial-recognition-from-early-2027-630766"
+    },
+    {
+      "name": "Inside Retail Australia — Bunnings introduces facial recognition technology after tribunal review",
+      "url": "https://insideretail.com.au/digital/security/bunnings-introduces-facial-recognition-technology-after-tribunal-review-202612"
+    },
+    {
+      "name": "ID Tech — Bunnings to roll out facial recognition across most Australian stores from February",
+      "url": "https://idtechwire.com/bunnings-to-roll-out-facial-recognition-across-most-australian-stores-from-february/"
+    },
+    {
+      "name": "OAIC — Updated guidance on facial recognition in retail spaces",
+      "url": "https://www.oaic.gov.au/news/media-centre/privacy-commissioner-publishes-updated-guidance-on-facial-recognition-in-retail-spaces"
+    },
+    {
+      "name": "OAIC — Statement on the Administrative Review Tribunal's Bunnings decision",
+      "url": "https://www.oaic.gov.au/news/media-centre/privacy-commissioner-statement-on-administrative-review-tribunals-bunnings-decision"
+    }
+  ],
+  "editor_notes": "Announcement 1 Dec 2026 (iTnews 12:35pm AEST, ID Tech; Inside Retail 2 Dec) — within 24 hours. Rollout timing (SA Feb 2027, Vic mid-2027, others later 2027), safeguards (2-second deletion, two-person review, 72-hour alert deletion, under-18s/vulnerable excluded, 24-month expiry, Australian storage, police only when legally required) confirmed by iTnews and ID Tech. 8,066 incidents / 161% in iTnews, ID Tech and Inside Retail. Trial details: sources differ on store count (62/63/'more than 60') and start (Nov 2018 vs Jan 2019) and on dates of OAIC determination (Oct/Nov 2024) and ART decision (Feb/Mar 2026), so copy uses 'more than 60', '2018 and 2021', 'late 2024', 'earlier this year'. Tribunal and regulator positions taken from OAIC primary statements. Two quotes, both Schneider, under 20 words: 'simple and clear' (iTnews, ID Tech); 'not be used to monitor...' (Inside Retail). Vendor detail (Imagus/Vix Vizion) omitted as unconfirmed. Kmart determination and review status from OAIC guidance page. No minors or individuals named; regulator's cautionary position included for balance. Image query: building/objects only.",
+  "created_at": "2026-12-02T12:00:00+10:00",
+  "run": "2026-12-02-1200"
+}
