@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-03-apra-eases-capital-rules-housing-development-loans",
+  "title": "APRA cuts capital rules on housing development and infrastructure loans",
+  "slug": "apra-eases-capital-rules-housing-development-loans",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "apra",
+    "banks",
+    "housing supply",
+    "property development",
+    "customer owned banking association"
+  ],
+  "image_query": [
+    "residential construction site Australia",
+    "apartment building under construction crane",
+    "Sydney skyline construction cranes"
+  ],
+  "excerpt": "APRA will let banks hold less capital against some housing development, infrastructure and business loans from April 2027. Here's what changes.",
+  "content_html": "<p>The banking regulator will let lenders set aside less capital against some housing development, infrastructure and business loans, a change that could free up credit as the country falls behind on its new homes target.</p><h2>What happened</h2><p>The Australian Prudential Regulation Authority (APRA) on Wednesday finalised changes to its credit risk capital framework, which take effect on 1 April 2027. The changes lower the standardised capital requirements for three kinds of lending the regulator considers lower risk: residential land acquisition, development and construction loans, large domestic public infrastructure projects, and high-quality corporate borrowers that do not have a credit rating.</p><p>For housing development, APRA has not altered the risk weights themselves. Eligible residential projects already carry a 100 per cent risk weight, compared with 150 per cent for other development lending. Instead it has widened the group of projects that can qualify for the lower weight.</p><p>The biggest shift is for smaller projects. Loans of $5 million or less will no longer need pre-sales to get the 100 per cent treatment, provided they meet other tests, including a loan-to-valuation ratio of no more than 70 per cent or a cap on debt relative to development costs. Industry outlets reported slightly different figures for that debt cap, so readers should check APRA's updated standard for the exact settings.</p><p>For larger projects, the pre-sales threshold falls from 100 per cent to 50 per cent of total debt, according to mortgage industry publication The Adviser.</p><p>The changes followed consultation that opened in June and drew 15 submissions. APRA has published its response alongside updated prudential standards and guidance.</p><h2>Why it matters</h2><p>Capital is the buffer banks must hold against possible losses. When a type of loan carries a lower risk weight, the lender needs less capital to make it, which can make that lending cheaper or easier to offer. A loan moving from a 150 per cent to a 100 per cent weight counts about a third less towards a bank's risk-weighted assets.</p><p>APRA deputy chair Therese McCarthy Hockey said the new settings better matched the actual risk of these loans while keeping it <em>\"essential that our banks maintain 'unquestionably strong' levels of capital\"</em>. She said lower capital needs could let banks lend more and support growth.</p><p>The timing matters for housing. Governments have committed to 1.2 million new homes under the National Housing Accord by mid-2029, but the National Housing Supply and Affordability Council's April report projected a shortfall of about 220,000 homes.</p><h2>What it means for you</h2><p><strong>Small and mid-sized banks</strong> that use APRA's standard risk weights stand to benefit most. Large banks that calculate capital with their own internal models may also gain where a regulatory floor on those models limits how low their requirements can go.</p><p><strong>Small developers and builders</strong> working on modest residential projects could find it easier to secure funding without first selling a large share of the homes off the plan. Customer Owned Banking Association chief executive Yasser El-Ansary said APRA had accepted that <em>\"the risk was overstated for small-scale housing development\"</em>, and said member banks could back more of these projects.</p><p><strong>Businesses and infrastructure</strong> borrowers that meet APRA's quality criteria may see lenders more willing to compete for their loans.</p><p><strong>Home buyers</strong> will not see a direct change. The reforms deal with the capital banks hold against development, infrastructure and business lending, not the tests lenders use to assess individual home loan applications.</p><h2>What's next</h2><p>Banks have until April 2027 to adjust, and Australian Broker News has advised brokers in development and commercial finance to check how each lender's appetite and pricing will shift before then. APRA said separate reviews of liquidity and market risk capital will continue in 2027, and it will keep refining the capital framework through periodic reviews.</p><p>APRA supervises institutions holding about $10.6 trillion in assets. It first flagged the capital changes in a roadmap letter to industry in March, saying they could lift banks' capacity for this lending and support business investment.</p>",
+  "sources": [
+    {
+      "name": "APRA — APRA announces updates to credit risk capital framework",
+      "url": "https://www.apra.gov.au/news-and-publications/apra-announces-updates-credit-risk-capital-framework"
+    },
+    {
+      "name": "The Adviser — APRA opens door to more competitive residential development lending",
+      "url": "https://www.theadviser.com.au/lender/49346-apra-opens-door-to-more-competitive-residential-development-lending"
+    },
+    {
+      "name": "Australian Broker News — APRA eases bank capital rules for key lending",
+      "url": "https://www.brokernews.com.au/news/breaking-news/apra-eases-bank-capital-rules-for-key-lending-290419.aspx"
+    },
+    {
+      "name": "Customer Owned Banking Association — media release",
+      "url": "https://www.customerownedbanking.asn.au/apra-capital-residential-development-lending/"
+    }
+  ],
+  "editor_notes": "Editor checks (round 1, fixes applied: removed unsourced developer claim, softened motive in lede, replaced unsourced big-four and construction-pressure lines with sourced facts). Primary: APRA release 2 Dec (three exposure classes, 1 April 2027, McCarthy Hockey remarks, output floor, liquidity/market risk work in 2027). 100%/150% risk weights, 15 submissions, June consultation, one-third RWA reduction, Housing Accord 1.2m by mid-2029, NHSAC ~220,000 shortfall: The Adviser. Pre-sales 100%->50% for >$5m single-sourced to The Adviser, attributed. Disagreement: debt-to-development-cost cap for <=$5m loans given as 80% (The Adviser) vs 90% (COBA) — specific figure omitted, readers pointed to APRA standard; 70% LVR agreed by both. $10.6tn and March roadmap: Australian Broker News. Quotes: McCarthy Hockey 9 words, El-Ansary 8 words, attributed; 2 quotes. Headline 71 chars, excerpt 143 chars, explainer format with required sections. Not political. Australian spelling. image_query scenes only.",
+  "created_at": "2026-12-03T12:00:00+10:00",
+  "run": "2026-12-03-1200"
+}

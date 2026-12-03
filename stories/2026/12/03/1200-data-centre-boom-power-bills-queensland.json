@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-03-data-centre-boom-power-bills-queensland",
+  "title": "Data centre boom could add $800 a year to Queensland power bills",
+  "slug": "data-centre-boom-power-bills-queensland",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "data centres",
+    "electricity prices",
+    "queensland",
+    "artificial intelligence",
+    "energy policy"
+  ],
+  "image_query": [
+    "data centre server hall",
+    "electricity transmission towers Queensland",
+    "coal-fired power station Queensland"
+  ],
+  "excerpt": "New modelling says a rush of AI data centres outpacing new energy supply could lift household power bills by hundreds of dollars by 2030.",
+  "content_html": "<p>Queensland families could pay about $800 more a year for electricity by 2030 if demand from data centres grows faster than new energy supply, according to modelling released on Thursday.</p><p>The analysis by Oxford Economics Australia, commissioned by clean energy advocacy group Carbon Zero Initiative, tests a high-demand scenario in which data centres draw an extra 5 gigawatts of power by the end of the decade before enough new wind, solar and storage is built to meet it.</p><h2>Who pays most</h2><p>Under that scenario, Queensland is hit hardest because the modelling assumes much of the new load would locate there to run on the state's coal and gas generators. A typical family of four would pay about $800 more a year, a low-income family of four about $810 more and a person living alone about $390 more. Queensland household electricity spending would rise by a combined $2.7 billion.</p><p>In NSW the increase would be smaller, at roughly $110 a year for a single person and up to $210 for a family of four. A small business using 10,000 kilowatt hours a year could pay about $1,260 more in Queensland and about $320 more in Victoria.</p><p>The report assumes wholesale prices for data centres climb to $168 a megawatt hour, close to double the $98 estimated under lower demand. It leaves out the cost of upgrading poles and wires, and its author described the demand assumption as higher than expected.</p><h2>Industry pushes back</h2><p>Data Centres Australia, the industry body, puts likely additional demand at a lower 3.9 gigawatts by 2030. Chief executive Belinda Dennett said the real issue was <em>\"how we ensure supply keeps pace\"</em>, adding that operators and their customers were already paying for new generation and grid infrastructure.</p><p>The Australian Energy Market Operator expects data centres' share of demand on the network to rise from about 3 per cent to 13 per cent over the next decade.</p><h2>Rules still being written</h2><p>The federal government is developing rules that would require large new data centres to bring enough new renewable and backup supply to cover their own use, a position Energy Minister Chris Bowen has restated. Queensland has signalled it will not support the rules, and the Commonwealth has floated an exemption for states that can show state-owned coal or gas supply would lower bills and steady the grid.</p><p>Grattan Institute energy deputy director Hamish McKenzie said <em>\"data centres must bring their own firmed renewables\"</em> and urged the government to legislate quickly. Carbon Zero Initiative warned a state carve-out could push up prices for consumers nationally.</p><p>State and federal energy ministers are due to meet this month to discuss market reforms.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Power bills could spike if data centre surge outstrips new energy supply",
+      "url": "https://www.abc.net.au/news/2026-12-03/ai-data-centres-household-electric-bills-modelling/107450680"
+    },
+    {
+      "name": "InDaily Queensland (AAP) — Surging cost to Qld households of data centre explosion",
+      "url": "https://www.indailyqld.com.au/news/just-in/2026/12/03/data-centres-electricity-bills-2"
+    },
+    {
+      "name": "ABC News — Business live blog, 3 December",
+      "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
+    }
+  ],
+  "editor_notes": "Editor checks (round 1, passed): Oxford Economics/Carbon Zero Initiative figures ($800 family of four, $810 low-income, $390 single, $2.7bn, NSW $110-$210, small business $1,260 Qld/$320 Vic, $168 vs $98/MWh, 5GW by 2030) checked against ABC; $810 and $2.7bn confirmed by InDaily/AAP. Data Centres Australia 3.9GW (ABC); AEMO 3% to 13% (InDaily/AAP). Policy positions (federal rules, Bowen, Queensland opposition, carve-out) per ABC; federal and Queensland positions both stated. AAP state percentage rises omitted (inconsistent with dollar figures). InDaily '$32 million' Western Downs figure not used. Quotes: Dennett 6 words, McKenzie 7 words, both attributed; 2 quotes. No sentence mirrors source wording. Headline 64 chars, excerpt 137 chars, 443 words, wire. Australian spelling. image_query places/objects only.",
+  "created_at": "2026-12-03T12:00:00+10:00",
+  "run": "2026-12-03-1200"
+}
