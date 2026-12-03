@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-04-november-first-month-above-2c-warming",
+  "title": "November becomes first month on record to pass 2C of global warming",
+  "slug": "november-first-month-above-2c-warming",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "climate change",
+    "copernicus",
+    "el nino",
+    "global temperatures",
+    "paris agreement"
+  ],
+  "image_query": [
+    "Australian outback heat haze",
+    "dry cracked earth drought Australia",
+    "Pacific Ocean from space"
+  ],
+  "excerpt": "Preliminary Copernicus data puts November 2.05C above pre-industrial levels, the first calendar month on record to cross that mark.",
+  "content_html": "<p>The planet's average temperature in November was 2.05C higher than before industrialisation, according to preliminary figures from Europe's Copernicus climate service, making it the first calendar month on record to go beyond 2C.</p><p>The reading comes from the ERA5 dataset, which blends observations from weather stations, satellites and ships with a weather model, and is measured against the 1850 to 1900 average.</p><p>It shatters the previous monthly high of 1.77C, set in December 2023, by 0.27C. Berkeley Earth climate scientist Zeke Hausfather said that was the widest margin by which any monthly record had been beaten in the dataset on that baseline.</p><h2>Half the month above the line</h2><p>Before November, only five individual days had topped 2C, in late 2023 and early 2024. Last month alone recorded 15, Hausfather wrote in his analysis of the data.</p><p>Scientists point to a very strong El Niño sitting on top of long-term warming from greenhouse gases. Sea surface temperatures in the central tropical Pacific have run well above the previous peak, recorded in 2015, and Hausfather has described the event as on track to be the strongest in the instrumental record.</p><p>\"We have an additional boost of El Niño on top of that long-term trend,\" Copernicus scientist Samantha Burgess told the ABC.</p><p>Because global temperatures tend to trail the Pacific by about three months, Hausfather expects one or two more months above 2C. He said 2026 is roughly level with 2024 as the warmest year in the ERA5 record, and that 2027 is almost certain to be warmer still.</p><h2>What it means for the Paris goals</h2><p>A single hot month does not mean the world has broken the Paris Agreement's limits, which are judged on temperatures averaged over decades.</p><p>University of Melbourne climate scientist Andrew King told the ABC a month above 2C was \"not the same as having 10, 20 or 30 years averaging 2C\" above pre-industrial levels. He said the world was now almost certain to pass 1.5C within the next decade or two.</p><p>The figures are preliminary. Other research groups will release their November estimates over the coming weeks, and Hausfather noted that differences between datasets of up to 0.1C mean some may not show the month above 2C.</p><p>Closer to home, the Bureau of Meteorology is forecasting a hotter than usual summer for most of Australia, and a heatwave this week is expected to push temperatures to about 40C in every mainland state.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Global temperatures for November breach 2C benchmark",
+      "url": "https://www.abc.net.au/news/2026-12-03/world-breaches-2c-for-first-time-ever/107455224"
+    },
+    {
+      "name": "The Climate Brink (Zeke Hausfather) — The first month above 2C",
+      "url": "https://www.theclimatebrink.com/p/the-first-month-above-2c"
+    },
+    {
+      "name": "Nature World News — Preliminary Copernicus data show November about 2C above pre-industrial",
+      "url": "https://www.natureworldnews.com/articles/74215/20261203/november-2026-ran-about-2c-above-pre-industrial-levels-preliminary-copernicus-data-show.htm"
+    }
+  ],
+  "editor_notes": "Figures (2.05C, 1850-1900 baseline, ERA5, prior record 1.77C Dec 2023, 15 days above 2C) checked against Hausfather analysis and ABC; 2.05C and >0.25C margin also in Nature World News (AP/Guardian-based). Peak-day figure omitted because sources disagree (2.3C vs 2.12C). Two quotes, both under 20 words, attributed (Burgess, King via ABC). Preliminary status and dataset caveat stated. No people in image_query. Australian spelling checked. AFP analysis page (Manila Times) could not be fetched, so not relied on.",
+  "created_at": "2026-12-04T06:00:00+10:00",
+  "run": "2026-12-04-0600"
+}
