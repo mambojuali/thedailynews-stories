@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-04-five-eyes-ai-encryption-warning",
+  "title": "Australia works with Five Eyes partners as AI sparks encryption alarm",
+  "slug": "five-eyes-ai-encryption-warning",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "cyber security",
+    "encryption",
+    "asd",
+    "five eyes",
+    "artificial intelligence",
+    "post-quantum cryptography"
+  ],
+  "image_query": [
+    "fibre optic cable data centre",
+    "server room network cables",
+    "padlock on keyboard"
+  ],
+  "excerpt": "Anthony Albanese says Australia is working with its Five Eyes allies after warnings that advanced AI could weaken the encryption guarding critical systems.",
+  "content_html": "<p>Australia is working with its Five Eyes intelligence partners on warnings that advanced artificial intelligence could expose weaknesses in the encryption protecting critical infrastructure and government systems, Prime Minister Anthony Albanese confirmed on Friday morning.</p><p>\"We are a Five Eyes country,\" Albanese told reporters, saying Australian agencies were working with counterparts in the United States, the United Kingdom, Canada and New Zealand.</p><p>His comments followed an alert on Thursday from the Australian Signals Directorate (ASD), which urged government agencies, critical infrastructure operators and large companies to move faster on adopting post-quantum cryptography. The agency said frontier AI systems had begun to show they could find flaws in some older forms of asymmetric encryption, so organisations needed to speed up their response.</p><p>The ASD already expects organisations to stop relying on that older encryption by the end of 2030. It has asked them to map where it is used, rank the systems and data it protects, install vendor updates that switch on newer algorithms, and question suppliers about their readiness. An ASD spokesperson declined to comment further.</p><h2>Global warnings</h2><p>The Australian alert echoed moves in the US, where the National Security Agency told operators of national security systems to accelerate their switch to post-quantum standards. The NSA said recent, unspecified discoveries by leading AI companies were a significant threat to systems protecting sensitive information.</p><p>A separate statement from the NSA, the White House Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency said the government's current assessment was that the advances did not pose an immediate and widespread threat. Reuters reported it could not reconcile the two messages.</p><p>Major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft and OpenAI issued near-identical statements backing the US guidance and urging organisations to make the change as soon as possible.</p><p>\"Do not ignore this. Do not underestimate it,\" Cloudflare chief executive Matthew Prince wrote on X. He suggested users assume that systems relying on RSA or elliptic curve cryptography could be affected.</p><h2>What prompted the concern</h2><p>On Monday, Anthropic said its AI models had found a new theoretical method of attacking mathematical problems that underpin encryption. The company and outside cryptographers said it had little practical impact, and little detail about the AI labs' findings has been made public.</p><p>Post-quantum cryptography refers to newer standards designed to withstand code-breaking by future quantum computers. Publicly known quantum machines are still too small and unstable to crack today's encryption.</p><p>The warnings rattled cryptocurrency markets overnight. The ABC reported bitcoin fell almost 12 per cent to about US$55,200, with traders citing fears that AI and quantum advances could threaten the security of digital wallets.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Albanese says Australia working with Five Eyes on AI encryption threat",
+      "url": "https://www.abc.net.au/news/2026-12-03/tech-companies-ai-warning-about-encryption/107459512"
+    },
+    {
+      "name": "Al Jazeera — Tech giants urge shift to post-quantum encryption after US govt warning",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+    },
+    {
+      "name": "Australian Signals Directorate — Acting now on post-quantum cryptography",
+      "url": "https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography"
+    },
+    {
+      "name": "Capital Brief — Cyber agency sets business deadline to prepare for post-quantum world",
+      "url": "https://www.capitalbrief.com/briefing/cyber-agency-sets-business-deadline-to-prepare-for-post-quantum-world-hacks-aa09436f-03a2-47c9-84b5-14ee5aa1b511"
+    },
+    {
+      "name": "ABC News — Markets live, 4 December 2026",
+      "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+    }
+  ],
+  "editor_notes": "Albanese quote (5 words) and Prince quote (8 words) attributed; both in ABC/AP/Reuters copy (updated ABC version syndicated via NZCity). ASD alert content (frontier AI finding weaknesses in asymmetric crypto, recommended steps) from ABC and Sulat summary of the ASD blog; ASD page itself returned an error to the fetcher, so only its broad thrust is used. 2030 deadline corroborated by Capital Brief and ASD planning guide. NSA statements and Reuters' inability to reconcile them from ABC and Al Jazeera. Company list limited to the seven named by both ABC and Al Jazeera (Al Jazeera also lists Oracle; SpaceX listing inconsistent, omitted). Anthropic finding described cautiously because ABC and Al Jazeera describe its target differently. Bitcoin figure attributed to ABC markets blog. Potential conflict note: Anthropic is a named party; coverage kept neutral and limited to its own public statement. No people in image_query. Australian spelling checked.",
+  "created_at": "2026-12-04T12:00:00+10:00",
+  "run": "2026-12-04-1200"
+}
