@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-05-woolworths-data-breach-14-million-records",
+  "title": "Woolworths hack hits up to 14 million records: what shoppers need to know",
+  "slug": "woolworths-data-breach-14-million-records",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "woolworths",
+    "data breach",
+    "everyday rewards",
+    "cyber security",
+    "scams",
+    "oaic"
+  ],
+  "image_query": [
+    "Woolworths supermarket Australia",
+    "supermarket checkout Australia",
+    "loyalty card"
+  ],
+  "excerpt": "Hackers have accessed a Woolworths customer database of up to 14 million records. Here is what was taken, what wasn't and what shoppers should watch for.",
+  "content_html": "<p>Woolworths has warned millions of Australian shoppers to watch for scams after cyber criminals broke into a customer database holding up to 14 million records, including Everyday Rewards details.</p><h2>What happened</h2><p>The supermarket giant told the ASX on Friday afternoon that hackers had gained unauthorised access to a customer database. Staff first noticed unusual activity on its systems on Thursday evening, and the breach was confirmed on Friday morning, the ABC reported.</p><p>The stolen information includes customers' names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers.</p><p>Woolworths says credit card details, bank account information and passwords were not taken. SBS reported the company also ruled out transaction histories and government ID documents. Customers in New Zealand and business customers are not affected.</p><p>Not everyone in the database has necessarily been affected. Woolworths says it is still working out how many people's details were taken.</p><p>The company says the database has been contained and will stay offline while it investigates with help from outside cyber security specialists. It has notified the Australian Cyber Security Centre and the Office of the Australian Information Commissioner (OAIC).</p><p>Chief executive Amanda Bardwell apologised at a press conference on Friday. \"Australians trust us with their personal information every day, and we are deeply sorry that this has occurred,\" she said.</p><p>Bardwell said Woolworths had not received a ransom demand and has a policy of not paying ransoms, according to the ABC.</p><h2>Why it matters</h2><p>A database of this size covers a large share of the population. Ben Scott, a cyber security lecturer at Macquarie University, told SBS the breach could rank among the largest in Australian history.</p><p>Scott warned that details leaked in different breaches can be pieced together to commit identity fraud or make scams more convincing. \"My concern is the cumulative impact of successive data breaches,\" he told SBS.</p><p>It is the latest in a run of incidents for major Australian companies. Rival Coles said less than three weeks ago that it was investigating a cyber incident, though at the time it had found no evidence customer data was taken. Origin Energy has also reported an incident, and Regis Healthcare and Monash IVF disclosed separate breaches on Friday.</p><p>The hack landed on the same day the Federal Court found Woolworths had misled shoppers with its Prices Dropped discount campaign, in a case brought by the ACCC. Penalties will be decided at a later hearing.</p><p>Reuters reported that Woolworths shares fell as much as 2.2 per cent during Friday's session.</p><h2>What it means for you</h2><p><strong>Scam risk:</strong> Woolworths says the main danger is targeted phishing emails, text messages and phone calls pretending to come from Woolworths. Because names, phone numbers and addresses may now be in criminals' hands, messages using your real details should not be taken as proof they are genuine.</p><p><strong>Shopping and points:</strong> The Everyday Rewards app and website have been restricted as a precaution to protect members' details and points balances. Shoppers can still buy in stores and online, scan their Everyday Rewards cards and earn points as normal.</p><p><strong>Your bank and cards:</strong> Woolworths says payment and banking details were not part of the stolen data.</p><p><strong>Being told:</strong> Under Australian privacy law, companies must report eligible data breaches to the OAIC and notify the people affected.</p><h2>What's next</h2><p>Woolworths is still assessing exactly whose data was taken, and the database will remain offline until the investigation ends. The company has not said when full access to the Everyday Rewards app and website will return.</p><p>An analyst told Reuters that if the app stays unavailable through December, shoppers could miss out on offers and some may stop scanning their cards, which could hurt the company more than expected during its busiest trading period.</p>",
+  "sources": [
+    {
+      "name": "ABC News — As it happened: Woolworths boss apologises as Everyday Rewards access limited after hack",
+      "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+    },
+    {
+      "name": "SBS News — Scam warning after Woolworths hack exposes personal information of millions of Australians",
+      "url": "https://www.sbs.com.au/news/article/woolworths-my-rewards-hack-scam/xk1258mn4"
+    },
+    {
+      "name": "Reuters via Insurance Journal — Woolworths says 14 million Australian customers' data exposed in cyber breach",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
+    },
+    {
+      "name": "AAP via Yahoo Finance — Woolworths warns customers to brace for scams",
+      "url": "https://au.finance.yahoo.com/news/woolworths-hit-cyber-attack-hours-050353264.html"
+    },
+    {
+      "name": "The Next Web — Woolworths says hackers accessed a database of 14 million customer records",
+      "url": "https://thenextweb.com/news/woolworths-data-breach-14-million"
+    }
+  ],
+  "editor_notes": "Data types, 'not taken' list, containment, regulators notified, app restriction and ability to earn points checked across ABC, SBS, Reuters, AAP and TNW; all agree. Timeline (unusual activity Thursday evening, confirmed Friday morning, ASX Friday afternoon) from ABC live blog. 'Up to 14 million records / number affected still being assessed' per ABC, AAP, TNW (Reuters' 'customers' framing not used). No ransom demand per ABC and TNW. Share move: sources conflict on close (Reuters: unchanged at $42.00; Yahoo: nearly 1% lower) so only Reuters' intraday low of 2.2% used, attributed. Analyst comment attributed to Reuters (unnamed in source). Two quotes, both under 20 words, attributed (Bardwell, Scott via SBS). 'Largest' claim attributed to Scott, not stated as fact. Categorised Business (ASX-listed retailer, customer impact) to meet 0600 rotation; explainer format because the story is mainly about the impact on shoppers. Earlier Prices Dropped ruling (ledger 4 Dec) mentioned as context only; breach is a separate new development. No primary Woolworths/ASX release could be fetched; relied on multiple wires. No people in image_query. Round 1: headline over 75 chars, one sentence too close to a source and one implied causal link on the share move; all fixed. Headline now under 75 chars, excerpt under 160, Australian spelling checked.",
+  "created_at": "2026-12-05T06:00:00+10:00",
+  "run": "2026-12-05-0600"
+}
