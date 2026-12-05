@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-05-monash-ivf-hack-health-bank-details-stolen",
+  "title": "Monash IVF says hackers copied patients' health and bank details",
+  "slug": "monash-ivf-hack-health-bank-details-stolen",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "monash ivf",
+    "data breach",
+    "cyber security",
+    "oaic",
+    "health data"
+  ],
+  "image_query": [
+    "IVF laboratory",
+    "computer server room",
+    "fertility clinic laboratory equipment"
+  ],
+  "excerpt": "Monash IVF says hackers used social engineering and a website flaw to copy health, Medicare and bank details belonging to some patients.",
+  "content_html": "<p>Cyber criminals have taken sensitive health, treatment and bank details belonging to some Monash IVF patients, the fertility company has told the ASX, after attackers found two separate ways into its systems this week.</p><p>The company said it identified significant unauthorised access to some of its data sets over 1 and 2 December. The attackers got in through a successful social engineering attempt, a technique that manipulates people into giving up access, and also through a weakness in its website.</p><p>For some patients, health and treatment records were accessed and copied. The stolen data may also include names, contact details, dates of birth, Medicare numbers and bank or other financial details, the company said. iTnews reported that other government identifiers may also be involved.</p><p>Monash IVF has not said how many people are affected, describing its investigation with outside cyber and forensic specialists as being at an early stage. According to iTnews, there is no evidence yet that the data has been published online.</p><p>The company said stored embryos, eggs and sperm were not affected, and its clinics, laboratories and day hospitals are operating as usual. Patients do not need to change upcoming appointments or treatment.</p><p>\"We are deeply sorry this has occurred,\" chief executive Victoria Atkinson said.</p><p>Current and former patients are being warned to treat unexpected emails, phone calls or text messages claiming to come from Monash IVF with suspicion, and not to open attachments, click links or share personal details. The company has set up a support line.</p><p>It has notified the Office of the Australian Information Commissioner (OAIC) and the Australian Cyber Security Centre. The ABC reported that the OAIC will investigate the breach, including whether the company did enough to protect its systems.</p><p>Monash IVF shares went into a trading halt on Thursday. When they resumed on Friday they fell 3.3 per cent to 58 cents.</p><p>Cyber security academic Richard Buckland told the ABC the use of two entry points may reflect that medical and financial records are usually kept in different systems. \"Medical data is the crown jewels,\" he said.</p><p>Monash IVF is Australia's second-largest fertility provider, with 23 clinics, about 20,000 treatments a year and roughly 19 per cent of the assisted reproduction market. It also operates in Malaysia, Singapore and Indonesia.</p><p>The breach adds to a difficult period for the company. It disclosed two embryo mix-ups in 2025, was found by the Privacy Commissioner earlier this year to have interfered with website visitors' privacy through tracking tools, and warned last month that earnings would fall, iTnews reported. Rival provider Genea was hit by a cyber attack in 2025.</p><p>The disclosure came on the same day Woolworths revealed a separate attack on one of its customer databases.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Sensitive data including bank details and health records stolen in Monash IVF hack",
+      "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716"
+    },
+    {
+      "name": "iTnews — Monash IVF says social engineering helped hackers copy patient data",
+      "url": "https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868"
+    },
+    {
+      "name": "ABC News — markets and business live blog, 4 December",
+      "url": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+    },
+    {
+      "name": "Bloomberg — Monash IVF says bank, health details accessed in breach",
+      "url": "https://bloomberg.com/news/articles/2026-12-03/pioneer-fertility-firm-monash-ivf-says-bank-health-details-accessed-in-breach"
+    }
+  ],
+  "editor_notes": "Facts from ABC (Terzon, 4 Dec) and iTnews (Saarinen, 4 Dec), which agree on dates (1-2 Dec), two entry routes, data types, OAIC/ACSC notification and embryos unaffected. Minor wording difference: ABC says access was detected 1-2 Dec, iTnews says it occurred 1-2 Dec; written neutrally as 'identified ... over 1 and 2 December'. 'Other government identifiers', no evidence of publication, tracking-pixel finding and earnings warning are iTnews only, attributed. OAIC investigation attributed to ABC. Share price (-3.33% to $0.58) from ABC business live blog; trading halt Thursday from iTnews. Company profile figures from ABC. Two quotes, both under 20 words, attributed (Atkinson; Buckland via ABC). No patients named; embryo mix-up families not named or detailed. No allegation against any person. Not in ledger (Woolworths breach covered 0600 is a separate company, referenced in one line). Headline 65 chars, excerpt under 160, Australian spelling. image_query has no people. Freshness: ASX notice and coverage 4 Dec AEDT, within ~24-30h; NBN apartments fibre story (3 Dec filings) was considered but older.",
+  "created_at": "2026-12-05T12:00:00+10:00",
+  "run": "2026-12-05-1200"
+}
