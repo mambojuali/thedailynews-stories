@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-06-sunday-heat-extreme-fire-danger-cold-change",
+  "title": "Southern heat peaks with extreme fire danger before 15C cold change",
+  "slug": "sunday-heat-extreme-fire-danger-cold-change",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "heatwave",
+    "bushfires",
+    "total fire ban",
+    "south australia",
+    "victoria",
+    "weather"
+  ],
+  "image_query": [
+    "Mallee scrub Victoria",
+    "Murray River Mildura",
+    "fire danger rating sign Australia"
+  ],
+  "excerpt": "South Australia and north-west Victoria face extreme fire danger on Sunday as the heatwave peaks, before a cold change cuts temperatures by up to 15C.",
+  "content_html": "<p>Parts of South Australia and north-west Victoria face extreme fire danger on Sunday as the heatwave gripping the country's south-east reaches its peak, ahead of a cold change pushing up from the Southern Ocean.</p><p>The Country Fire Authority has declared a total fire ban across Victoria's Mallee and Wimmera districts, running from 12.01am to 11.59pm on Sunday. Conditions in both districts are rated extreme, with temperatures forecast in the high 30s to low 40s, winds stronger than 30 km/h and a wind change due in the afternoon.</p><p>It is the first total fire ban of the summer for the Wimmera, while the Mallee has already had two in the past week. CFA chief officer Garry Cook warned that crews would struggle to contain any fire that broke out, and asked people in the two districts to rethink farm work and recreational travel and to make sure their fire plans were current.</p><p>In South Australia, the Country Fire Service said on Friday that extreme fire danger was likely in eight districts: the Riverland, Murraylands, Yorke Peninsula, Mid North, Eastern Eyre Peninsula, Flinders, Upper South East and West Coast. It also flagged likely total fire bans and described Sunday as the first significant weekend of fire weather this season. The whole state entered its fire danger season on 1 December.</p><p>“Under Sunday's forecast conditions, fires can spread rapidly,” CFS deputy state controller Brenton Hastie said.</p><p>According to the ABC's weather forecast, northern South Australia is heading for the mid-40s on Sunday, with Adelaide's suburbs between 35C and 39C. Ouyen in Victoria's north-west could reach 43C and Mildura 42C, while Tibooburra and Ivanhoe in western New South Wales are forecast to hit 43C. Melbourne is expected to sit between 28C and 32C and western Sydney between 35C and 39C.</p><p>The cold change is due in Melbourne on Sunday afternoon or evening and in Adelaide on Sunday evening, before reaching Canberra and Sydney on Monday morning. Daytime maximums across the south-east could drop by as much as 15C within 24 hours, and snow is possible on Tasmania's highlands on Monday.</p><p>The heat has already broken records this week. Sydney Airport reached 41.7C on Friday and Bellambi, north of Wollongong, recorded 39.8C, its hottest December day since its records began in 1997. On Wednesday, Marble Bar in Western Australia's Pilbara reached 47C.</p><p>The interior will get no such relief. The ABC forecast says the heat dome will stay largely in place until at least the middle of the week, with Birdsville in Queensland possibly reaching 47C on Monday and maximums of 40C to 45C across northern South Australia, much of the Northern Territory and inland Western Australia.</p><p>Fire ban and fire danger information is published on the CFS website and the VicEmergency app, and the VicEmergency hotline is 1800 226 226.</p>",
+  "sources": [
+    {
+      "name": "Country Fire Authority — Total Fire Ban for the Mallee and Wimmera",
+      "url": "https://news.cfa.vic.gov.au/total-fire-ban-for-the-mallee-and-wimmera-tomorrow"
+    },
+    {
+      "name": "SA Country Fire Service — media release",
+      "url": "https://www.cfs.sa.gov.au/news-media/media/media-releases/cfs-urges-south-australians-to-prepare-for-significant-fire-weather-on-sunday/"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-05/heatwave-weather-intensifies-across-australia/107463152"
+    }
+  ],
+  "editor_notes": "Run 0600 Sunday. Fact sheet: TFB districts, hours, conditions, Mallee/Wimmera history and Cook's advice from CFA release (5 Dec); SA districts, season start and Hastie quote from CFS release (4 Dec); all temperatures, change timing, records and interior outlook from ABC weather report (5 Dec), attributed. SA total fire bans described only as 'likely' because CFS confirmation was not retrievable. One quote (8 words, attributed). Cook advice paraphrased. No casualties or speculation. Wording original; compared against sources. Headline 67 chars, excerpt <160, Australian spelling, image_query describes landscapes/objects only. Not covered in ledger.",
+  "created_at": "2026-12-06T06:00:00+10:00",
+  "run": "2026-12-06-0600"
+}
