@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-06-wa-ai-smoke-cameras-south-west-trial",
+  "title": "WA trials AI smoke-spotting cameras in south-west forests this summer",
+  "slug": "wa-ai-smoke-cameras-south-west-trial",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "artificial intelligence",
+    "bushfires",
+    "western australia",
+    "pano ai",
+    "dbca"
+  ],
+  "image_query": [
+    "fire lookout tower Western Australia",
+    "jarrah forest Western Australia",
+    "fire lookout tower forest"
+  ],
+  "excerpt": "Four AI-assisted smoke detection cameras are watching forests near Manjimup, Kirup, Collie and Nannup in WA's first trial of the technology.",
+  "content_html": "<p>Western Australia has begun its first trial of artificial intelligence cameras that watch for bushfire smoke, with four units now scanning forests and farmland in the state's south west for the summer fire season, the ABC reported on Sunday.</p><p>The cameras sit about 40 metres up on existing towers near West Manjimup, Kirup, Collie and Nannup. Each one sweeps the surrounding landscape every minute or two and, depending on visibility on the day, can see roughly 16 kilometres from its site.</p><h2>How the system works</h2><p>When the software picks up what looks like smoke, it flags the image to a team that checks it before anyone is called out. Fire officers then receive a text alert, the camera footage and GPS coordinates to guide crews to the spot.</p><p>The Department of Biodiversity, Conservation and Attractions (DBCA) says the round-the-clock watch will cover the overnight hours, a period it describes as a current gap in detection. The cameras will also be tested in haze, low cloud, dust and strong winds.</p><p>The 12-month trial is being run by DBCA and the Forest Products Commission, with support from the federal National Emergency Management Agency's Disaster Ready Fund. The cameras are supplied by US company Pano AI.</p><p>DBCA's tender, which closed in August 2025, sought a supplier to fit cameras, equipment and software on towers in the Southwest and Warren regions so the agency could judge whether the technology is worth keeping. Industry outlet SEN News reported the contract was worth about $286,000.</p><h2>Not a replacement for spotters</h2><p>The cameras will sit alongside, not replace, the department's existing tools. DBCA will keep flying its fire surveillance aircraft and staffing its nine fire towers in the south west.</p><p>Bushfire scientist Lachlan McCaw, who has spent decades studying fires in the region's forests, told the ABC the cameras were &ldquo;another tool in the toolbox for detecting fires.&rdquo; He said they could prove useful in sparsely populated country, but that people on the ground can still tell crews more about how a fire is behaving.</p><h2>Used in other states</h2><p>Similar camera networks already operate in parts of New South Wales, Victoria and South Australia. In April, Pano AI said its cameras in those three states had detected 1,132 unplanned fires over the previous summer, 667 of them in NSW, according to AAP.</p><p>In October the Victorian Government committed $3.8 million over three years, shared with plantation owner Hancock Victorian Plantations and the Green Triangle Fire Alliance, to add 11 cameras to the seven already operating in the state by November 2027. The state said its existing cameras found 40 fires in 2023&ndash;24 and 46 in 2024&ndash;25.</p><p>The WA trial runs as forecasters warn of elevated fire risk across large parts of southern Australia this summer, including in Western Australia.</p>",
+  "sources": [
+    {
+      "name": "ABC News — AI smoke detection cameras rolled out across southern WA in state's first trial",
+      "url": "https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174"
+    },
+    {
+      "name": "SEN News — Pano AI wins smoke detection camera trial in Western Australia",
+      "url": "https://sen.news/pano-ai-wins-smoke-detection-camera-trial/"
+    },
+    {
+      "name": "DBCA tender DBCA440GT2182024 — Smoke detection camera trial (AustralianTenders)",
+      "url": "https://www.australiantenders.com.au/tenders/589747/smoke-detection-camera-trial"
+    },
+    {
+      "name": "AAP — AI cameras spotted more than 1000 bushfires over summer",
+      "url": "https://aapnews.aap.com.au/news/ai-cameras-spotted-more-than-1000-bushfires-over-summer"
+    },
+    {
+      "name": "Premier of Victoria — AI bushfire camera boost ahead of summer fire season",
+      "url": "https://www.premier.vic.gov.au/ai-bushfire-camera-boost-ahead-summer-fire-season"
+    }
+  ],
+  "editor_notes": "Fresh: ABC report posted 12:01pm 6 Dec. Core facts (four cameras, sites, 40 m height, scan every 1-2 min, ~16 km range, SMS/imagery/GPS alerts, human verification, night coverage, 12-month trial, DBCA + FPC, NEMA Disaster Ready Fund, Pano AI, aircraft + nine towers retained) from ABC. Tender details (Southwest and Warren regions, one-year trial, supply of cameras/equipment/software, closing Aug 2025) from DBCA tender listing; $286,000 value from SEN News only, attributed. ABC misnames DBCA; correct name used from tender. ABC says fire spotting towers, tender says communications towers: written as 'existing towers'. National figures (1,132 fires, 667 NSW) from AAP April 2026, attributed; Victorian $3.8m/7+11 cameras/40 and 46 fires from Victorian Government release (26 Oct). Elevated fire risk incl. WA from AAP. One quote (McCaw, 9 words, attributed to ABC). No allegations, no minors. Not in ledger (0600 heat/fire story is weather, separate). Headline 69 chars, excerpt <160, Australian spelling. image_query: towers/forest only, no people. Higher-profile tech candidates (federal AI safety regulator, Meta AI labels) were 4-5 days old.",
+  "created_at": "2026-12-06T12:00:00+10:00",
+  "run": "2026-12-06-1200"
+}
