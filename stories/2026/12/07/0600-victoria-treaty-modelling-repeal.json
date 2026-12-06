@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-07-victoria-treaty-modelling-repeal",
+  "title": "Treaty modelling claims $2.3 billion benefit as Victoria moves to repeal",
+  "slug": "victoria-treaty-modelling-repeal",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "victorian treaty",
+    "jess wilson",
+    "first peoples",
+    "treaty authority",
+    "victoria"
+  ],
+  "image_query": [
+    "Parliament House Melbourne",
+    "Spring Street Melbourne",
+    "Aboriginal flag Melbourne"
+  ],
+  "excerpt": "Modelling for the Treaty Authority puts the Treaty's 10-year benefit at $2.3 billion, as Victoria's new government prepares to scrap it.",
+  "content_html": "<p>Victoria's Treaty with First Peoples would deliver about $2.3 billion in benefits over a decade, according to new modelling released at the weekend, as Premier Jess Wilson's Coalition government pushes ahead with plans to scrap it.</p><p>The analysis was prepared by economics consultancy Mandala for the Treaty Authority, the independent body set up to oversee the agreement. It examined the Treaty's likely effect over 10 years across nine areas, including health, justice, education and fire management.</p><p>Mandala director Jun Tong told the ABC the Treaty would save the state government more than $580 million over that period, with most of the remaining gains flowing to the wider Victorian economy. He described the results as a conservative lower-bound estimate, because benefits that are hard to price were left out.</p><h2>Cost case drives repeal</h2><p>The Coalition campaigned on abolishing the Treaty before winning last month's state election, arguing the move would save taxpayers more than $1 billion over 10 years. The ABC reported that the Parliamentary Budget Office put the saving from scrapping the Treaty at about $1.05 billion over that period, but that estimate did not include the cost of the government's alternative.</p><p>The government plans to replace the Treaty structures with a department called First Nations Victoria, supported by a new advisory body. Its cost has not yet been published.</p><p>\"We said that we will repeal the treaty; we will do so,\" Wilson said, according to AAP. She has promised to make the repeal a priority within her first 100 days. One Nation is expected to hold the balance of power in the upper house and supports the repeal.</p><h2>Reaction</h2><p>Treaty Authority chair Jidah Clark said the debate had been lopsided. \"Victorians have heard a lot about what treaty costs but it's important to balance that against what treaty delivers,\" he said.</p><p>Two economists who reviewed the work for the ABC said its approach was clear and evidence-based, but that some assumptions could be challenged. RMIT University economist David Hayward said a few estimates looked optimistic, while Central Queensland University health economist Chris Doran said the results depended on how quickly community control increased.</p><p>Former Labor deputy premier Gabrielle Williams, whose government signed the Treaty in late 2025, said the new government could remove Aboriginal and Torres Strait Islander flags but could not erase the communities they represent, AAP reported. Wilson took the flags out of her media briefing room after taking office.</p><p>Gellung Warl, the governing body that includes the First Peoples' Assembly, has asked the government to meet and discuss shared goals before it acts.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Victoria's Treaty costs $1.1 billion, but could generate twice that",
+      "url": "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852"
+    },
+    {
+      "name": "AAP via The Nightly — Treaty to be axed despite billion-dollar benefit claims",
+      "url": "https://thenightly.com.au/politics/treaty-to-be-axed-despite-billion-dollar-benefit-claims-c-23258321"
+    },
+    {
+      "name": "NITV (SBS) — Victoria's new Coalition government urged to keep Treaty",
+      "url": "https://www.sbs.com.au/nitv/article/victorias-new-coalition-government-urged-to-keep-treaty/we0v2trmj"
+    },
+    {
+      "name": "National Indigenous Times — Coalition doubles down on Treaty repeal",
+      "url": "https://nit.com.au/30-11-2026/27804/coalition-doubles-down-on-treaty-repeal-despite-calls-to-reconsider"
+    }
+  ],
+  "editor_notes": "Run 0600 Monday. Scout shortlist (scored importance/freshness/sources/not-covered): Vic Treaty modelling vs repeal (17, picked Australia slot); RBA private credit FOI papers (16, picked Business slot); weekend auction clearance rates (13 — dropped, conflicting preliminary figures across Cotality/Domain/aggregators); NSW south coast fatal shark attack (13 — victim sensitivity, ABC source not fetchable); Bellarine charter boat capsize (12); Mal Meninga drink-driving charge (11); US F-16 down near Hormuz (10, older than 24h). Facts checked: Mandala/Treaty Authority modelling, $2.3bn/10 yrs, >$580m govt savings, nine areas, Tong 'conservative lower bound' — ABC (Kate Ashton) and AAP (Ben McKay). Cost figures differ between sources: AAP cites PBO cost of $948m over a decade; ABC cites PBO saving from scrapping of $1.05bn excluding replacement cost — story uses ABC figure, attributed, plus Coalition's 'more than $1 billion' claim (also in SBS). 100-day pledge and One Nation balance of power — NITV and NIT; One Nation support for repeal — AAP. First Nations Victoria department + advisory body — ABC and NITV. Hayward/Doran reviews — ABC, paraphrased. Williams flags remark paraphrased from AAP. Two quotes only: Wilson (11 words, via AAP), Clark (19 words, in both ABC and AAP). Balance: government case (cost, replacement model, mandate) and Labor opposition/Treaty supporters both presented. No minors/victims/legal risk. All wording original. Headline 72 chars, excerpt 136, 427 words (wire 350–500), Australian spelling. image_query: buildings/objects only, no people.",
+  "created_at": "2026-12-07T06:00:00+10:00",
+  "run": "2026-12-07-0600"
+}
