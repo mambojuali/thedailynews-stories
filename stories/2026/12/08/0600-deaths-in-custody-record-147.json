@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-08-deaths-in-custody-record-147",
+  "title": "Deaths in custody hit record 147 as Indigenous toll reaches 39",
+  "slug": "deaths-in-custody-record-147",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "deaths in custody",
+    "australian institute of criminology",
+    "first nations",
+    "prisons",
+    "nsw"
+  ],
+  "image_query": [
+    "Australian prison fence",
+    "prison gate razor wire",
+    "Long Bay Correctional Centre"
+  ],
+  "excerpt": "A record 147 people died in prison or police custody in 2025-26, including 39 First Nations people, new national figures show.",
+  "content_html": "<p>A record 147 people died in prison or police custody across Australia in 2025-26, including 39 Aboriginal and Torres Strait Islander people, according to new Australian Institute of Criminology (AIC) figures released on Monday evening.</p><p>The total is the highest since national monitoring of custodial deaths began in 1979-80, and the AIC said it represented a rise of about 30 per cent on the previous year. The number of First Nations deaths is also the highest on record.</p><p>Deaths in prisons drove most of the increase. The ABC reported that 112 people died in prison custody nationally, up from 90 a year earlier, with New South Wales recording 42 prison deaths.</p><h2>Rates remain below 1990s peak</h2><p>The AIC said the overall death rate in custody was still well below levels seen in the late 1990s, and that the death rate among Indigenous prisoners had not risen since the previous year. Over the past two decades, deaths from natural causes have overtaken self-inflicted deaths as the most common category for both Indigenous and non-Indigenous prisoners.</p><p>According to AAP, the median age at death in prison custody was 52, falling to 41 for Indigenous prisoners. Both the ABC and AAP reported that close to 40 per cent of the Indigenous prisoners who died had not yet been sentenced.</p><p>First Nations people make up a far larger share of the prison population than of the wider community, which the AIC links to the number of Indigenous deaths.</p><p>&ldquo;Every death in custody is deeply concerning,&rdquo; AIC deputy director Rick Brown said in a statement. He said the changing pattern of deaths was creating new challenges for health care and prevention in custody.</p><h2>Reaction</h2><p>Nerita Waight, chair of the National Aboriginal and Torres Strait Islander Legal Services, described the figures as &ldquo;devastating but tragically unsurprising&rdquo;, the ABC reported. She blamed tough-on-crime laws for swelling prison numbers.</p><p>Independent senator Lidia Thorpe called the toll an ongoing crisis and urged the creation of a dedicated unit within the Australian Human Rights Commission to put the 1991 Royal Commission into Aboriginal Deaths in Custody's recommendations into effect.</p><p>Minister for Indigenous Australians Malarndirri McCarthy said the federal government remained committed to its Closing the Gap targets on incarceration and had funded programs to reduce it, but that every level of government needed to do more.</p><p>Corrective Services NSW said each death in its custody was thoroughly investigated, and pointed to a $4.8 million team that helps connect inmates with their families, along with cultural and peer support programs.</p><h2>Background</h2><p>The AIC's National Deaths in Custody Program was set up in 1992 in response to the royal commission and tracks deaths in prisons, police custody and youth detention. The findings come as a national inquiry into racism targeting First Nations people prepares to release its report.</p><p><em>If this story has raised concerns for you, support is available from 13YARN on 13 92 76 or Lifeline on 13 11 14.</em></p>",
+  "sources": [
+    {
+      "name": "Australian Institute of Criminology — Deaths in custody reach record high",
+      "url": "https://www.aic.gov.au/media-centre/news/deaths-custody-reach-record-high"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-deaths-in-custody-on-record/107469606"
+    },
+    {
+      "name": "AAP",
+      "url": "https://aapnews.aap.com.au/news/racism-claims-as-deaths-in-custody-spike-to-record-high"
+    }
+  ],
+  "editor_notes": "Run 0600 Tuesday, Australia slot. News hook: AIC release Mon 7 Dec 7pm AEST (<24h). Not in ledger last 3 days. Facts: 147 deaths 2025-26, record since 1979-80, ~30% rise, 39 First Nations deaths, rate well below late-1990s, Indigenous prisoner death rate not up, natural causes overtaking self-inflicted, program est. 1992 — AIC release (via National Tribune mirror; AIC site fetch failed) + ABC + AAP. 112 prison deaths up from 90 and NSW 42 — ABC only, attributed. Median age 52/41 — AAP only, attributed. ~40% unsentenced — ABC + AAP. DISCREPANCY: AAP says total up 22 (19.5%); AIC and ABC say ~30% rise — story uses AIC figure attributed to AIC and omits AAP's number. Quotes: Brown 6 words (AIC, AAP); Waight 4 words (ABC) — 2 quotes, attributed. Thorpe, McCarthy, Corrective Services NSW paraphrased. Defamation/suppression: no individual deaths, names or cases; no minors. Self-harm handled briefly with no method detail; support lines added (13YARN 13 92 76, Lifeline 13 11 14). Balance: federal minister response included alongside independent senator and legal services body; not a party-political story. Headline 62 chars, excerpt 126 chars, 489 words (wire 350-500). Australian spelling checked. image_query: prison scenes/building, no people. Original wording; no source sentences mirrored. Round 1 fix: removed unsourced 'sentencing and bail' detail from Waight paraphrase.",
+  "created_at": "2026-12-08T06:00:00+10:00",
+  "run": "2026-12-08-0600"
+}

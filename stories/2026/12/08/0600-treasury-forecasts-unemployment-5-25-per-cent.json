@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-08-treasury-forecasts-unemployment-5-25-per-cent",
+  "title": "Treasury tips unemployment to hit 5.25 per cent as growth slows",
+  "slug": "treasury-forecasts-unemployment-5-25-per-cent",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "treasury",
+    "jim chalmers",
+    "unemployment",
+    "myefo",
+    "economy",
+    "rba"
+  ],
+  "image_query": [
+    "Treasury building Canberra",
+    "Parliament House Canberra",
+    "Centrelink office"
+  ],
+  "excerpt": "Treasury has cut its growth forecasts and now expects unemployment to peak at 5.25 per cent in 2028. Here's what it means for you.",
+  "content_html": "<p>Treasury now expects the unemployment rate to climb to 5.25 per cent by mid-2028 and economic growth to slow more sharply than forecast in May, setting a gloomy backdrop for Friday's mid-year budget update.</p><h2>What happened</h2><p>Treasurer Jim Chalmers released revised economic forecasts on Monday, ahead of the Mid-Year Economic and Fiscal Outlook due on Friday. Every major forecast was downgraded from the May budget.</p><ul><li><strong>Growth:</strong> real GDP is now tipped to grow 1.5 per cent in 2026-27 (down from 1.75 per cent) and 1.75 per cent in 2027-28 (down from 2.25 per cent).</li><li><strong>Jobs:</strong> unemployment is forecast to reach about 5 per cent by the June quarter of 2027 and peak at 5.25 per cent a year later. The May budget had it at 4.5 per cent.</li><li><strong>Spending:</strong> household consumption is expected to grow 1.25 per cent in 2026-27 and 1.75 per cent in 2027-28, down from 1.75 and 2.5 per cent.</li><li><strong>Employment growth:</strong> expected to slow to 1.25 per cent a year in the years to the June quarters of 2027 and 2028.</li></ul><p>The ABC reported that a 5.25 per cent jobless rate would equate to more than 100,000 extra people out of work, and that Treasury, like the Reserve Bank, has not forecast a recession.</p><p>Chalmers said the government was &ldquo;focused on the human impact of slower growth and higher unemployment&rdquo;, The Conversation reported.</p><h2>Why it matters</h2><p>The downgrades follow five interest rate rises from the Reserve Bank this year, which have taken the cash rate to 4.85 per cent. Higher borrowing costs are designed to cool demand and bring down inflation, but they also weigh on hiring and household budgets.</p><p>Price pressures are expected to linger. The ABC reported that Treasury sees inflation staying above 3 per cent throughout 2027, only returning to the Reserve Bank's target band late that year.</p><p>The weaker outlook also shapes the federal budget. Lower growth and higher unemployment typically mean less tax revenue and more spending on income support. Chalmers has flagged about 100 savings measures in the mid-year update, six of them worth more than $1 billion each, and the government has promised the package will deliver net savings over the four-year forward estimates.</p><p>The government has played down the prospect of new cost-of-living help, citing the risk of adding to inflation. Prime Minister Anthony Albanese has said fuel subsidies will not be revisited.</p><p>The Coalition has pushed for deeper spending restraint. Shadow treasurer Tim Wilson wants the government to deliver net savings in each of the four years, not just across the period as a whole, the ABC reported.</p><h2>What it means for you</h2><p><strong>Households:</strong> slower growth in consumption reflects the squeeze many families already feel from higher mortgage repayments and prices. A separate Deloitte Access Economics forecast released on Monday tipped retail sales growth to slow from 2.5 per cent in 2026 to 1.3 per cent in 2027, with discretionary spending weakest.</p><p><strong>Workers and job seekers:</strong> a rising unemployment rate usually means fewer vacancies and more competition for roles, and can slow wage growth.</p><p><strong>Borrowers:</strong> a softer jobs market is one of the signals the Reserve Bank watches when deciding whether rates need to stay high. Reserve Bank governor Michele Bullock has said spending cuts could help ease inflation if aimed at parts of the economy under capacity pressure, the ABC reported.</p><p><strong>Small business:</strong> weaker consumer demand and tighter government spending may hit retailers and firms that rely on public contracts, depending on which savings measures are confirmed on Friday.</p><h2>What's next</h2><p>The Reserve Bank announces its final rate decision of the year on Tuesday afternoon, with economists widely expecting the cash rate to be left unchanged. Chalmers will then hand down the full mid-year budget update on Friday, including the size of the deficit and details of the savings measures.</p>",
+  "sources": [
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/treasury-forecasts-high-unemployment-and-weaker-households/107470994"
+    },
+    {
+      "name": "The Conversation (via MENAFN) — Michelle Grattan",
+      "url": "https://menafn.com/1112073786/Treasury-Forecasts-Unemployment-To-Peak-At-525-In-Mid-2028-In-Gloomy-Updated-Numbers"
+    },
+    {
+      "name": "Michael West Media (AAP) — Deloitte retail forecast",
+      "url": "https://michaelwest.com.au/bad-to-worse-shoppers-to-pare-back-christmas-spend"
+    }
+  ],
+  "editor_notes": "Run 0600 Tuesday, Business slot. News hook: Treasury updated forecasts released Mon 7 Dec (within 48h for explainer). Not in ledger last 3 days (6 Dec RBA preview and Albanese story did not cover forecasts). Facts: GDP 1.5%/1.75% (from 1.75%/2.25%), consumption 1.25%/1.75% (from 1.75%/2.5%), unemployment ~5% June qtr 2027 peaking 5.25% June qtr 2028 — ABC + The Conversation (Grattan) agree. Employment growth 1.25% — The Conversation. May budget unemployment 4.5%, >100,000 jobs, no recession forecast, inflation >3% through 2027, Wilson position, Albanese fuel subsidies, Bullock comment — ABC, attributed where single-source. ~100 savings measures, six >$1bn — ABC + AAP (Michael West). Cash rate 4.85% after five hikes, RBA hold expected Tuesday — AAP + The Conversation. Deloitte retail forecast — AAP. Quote: Chalmers 11 words, attributed via The Conversation (1 quote). Balance: government (Chalmers, Albanese) and opposition (Wilson) both represented. No financial advice; 'what it means' section general and conditional. Headline 63 chars, excerpt 130 chars, 634 words (explainer 600-800). Australian spelling checked. image_query: buildings, no people. Original wording. Round 1 fixes: release day corrected to Monday; Bullock given full title on first reference; added attributed inflation line to reach word range. Primary Treasury release not located; two independent outlets used.",
+  "created_at": "2026-12-08T06:00:00+10:00",
+  "run": "2026-12-08-0600"
+}
