@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-07-woolworths-data-advertised-dark-web",
+  "title": "Data of 10.3 million Woolworths customers advertised on dark web",
+  "slug": "woolworths-data-advertised-dark-web",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "woolworths",
+    "data breach",
+    "cyber security",
+    "dark web",
+    "everyday rewards"
+  ],
+  "image_query": [
+    "Woolworths supermarket Australia",
+    "computer server room",
+    "laptop keyboard"
+  ],
+  "excerpt": "A seller on a hacking forum is asking up to US$200,000 for what it claims are records of 10.3 million Woolworths customers.",
+  "content_html": "<p>A seller on a cybercrime forum is offering what it claims is the personal information of 10.3 million Woolworths customers, three days after the supermarket chain revealed its customer database had been breached.</p><p>The listing, posted early on Monday under the name KrimCo, asks between US$100,000 and US$200,000 for the full set of records, the ABC reported. Cyber Daily, which also viewed the post, said it appeared on a Russian hacking forum and that the seller claimed the break-in happened on 4 December.</p><p>Woolworths told the ASX on Friday afternoon that a database holding about 14 million member and customer records had been accessed. It has not said how many records were taken and has not confirmed the 10.3 million figure. According to the ABC, the company was unaware of the listing until the broadcaster sought comment.</p><p>Cyber Daily reported the seller said the 10.3 million figure counts records containing both an email address and a phone number. The seller also claimed Woolworths pet insurance customers were affected, which the company has not confirmed.</p><h2>What was taken</h2><p>Woolworths has said the exposed details include full names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers. It says credit card data, bank details and passwords were not affected. The database has been taken offline while investigations continue, and the company says it is working with government agencies and outside specialists.</p><p>Evan Vougdis, a cyber forensics specialist at Sydney firm NSB Cyber, told the ABC that only Woolworths or a buyer could verify the data for certain. Taken at face value, he said, &ldquo;it does appear to be a legitimate sale of the Woolworths data&rdquo;.</p><p>Vougdis said the post followed the usual pattern for such sales, with a back story, a list of files, a data sample and a price, and that the seller had made sales before. He said the most likely buyers were other criminals planning broad scam campaigns aimed at Australians.</p><p>Christiaan Beek of security firm Rapid7 told Cyber Daily that the absence of passwords and card numbers does not make the records harmless, because scammers could use a person's name and birthday to sound convincing on the phone.</p><h2>One of the largest breaches</h2><p>If the seller's figure is accurate, the incident would rank among the biggest data breaches in Australian history, alongside Latitude Financial in 2023 (about 14 million records), MediSecure in 2024 (12.9 million) and Optus in 2022 (about 10 million), the ABC noted.</p><p>Office of the Australian Information Commissioner figures show breaches affecting more than one million people rose from four to 11 in the first half of 2026 compared with the previous six months, Insurance Business reported.</p><p>Woolworths chief executive Amanda Bardwell apologised to customers at a media conference on Friday. &ldquo;We are deeply sorry that this has occurred,&rdquo; she told reporters.</p><p>Woolworths had not publicly responded to the dark web listing by late Monday morning.</p>",
+  "sources": [
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+    },
+    {
+      "name": "Cyber Daily",
+      "url": "https://www.cyberdaily.au/security/14540-exclusive-woolworths-customer-data-already-for-sale-on-a-russian-hacking-forum-10m-aussies-allegedly-impacted"
+    },
+    {
+      "name": "Insurance Business Australia",
+      "url": "https://www.insurancebusinessmag.com/au/news/cyber/hackers-advertise-10-3-million-woolworths-records-on-dark-web-600035.aspx"
+    },
+    {
+      "name": "ABC News — markets live blog",
+      "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+    }
+  ],
+  "editor_notes": "Material new development on Woolworths breach covered 5 Dec (data now listed for sale). Facts checked against ABC, Cyber Daily and Insurance Business; 10.3m figure attributed to seller and flagged as unconfirmed by Woolworths; pet insurance claim attributed and flagged unconfirmed. Two quotes, both under 20 words and attributed (Vougdis via ABC/Insurance Business; Bardwell via ABC). Seller is an anonymous alias, no named individual accused. No sentences mirror sources. Headline 64 chars, excerpt under 160, Australian spelling. image_query describes places/objects only.",
+  "created_at": "2026-12-07T12:00:00+10:00",
+  "run": "2026-12-07-1200"
+}
