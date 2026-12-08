@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-08-sydney-accountant-charged-alleged-spying-china",
+  "title": "Sydney accountant charged over alleged spying for Chinese intelligence",
+  "slug": "sydney-accountant-charged-alleged-spying-china",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "foreign interference",
+    "afp",
+    "asio",
+    "china",
+    "hong kong",
+    "sydney"
+  ],
+  "image_query": [
+    "Australian Federal Police headquarters Canberra",
+    "Edmund Barton Building Canberra",
+    "Sydney central business district skyline"
+  ],
+  "excerpt": "A 40-year-old Sydney man faces two foreign interference charges over alleged dossiers on activists, religious leaders and officials.",
+  "content_html": "<p>A 40-year-old Sydney accountant has been charged with two foreign interference offences after federal police alleged he gathered information on pro-democracy activists, religious figures and Australian officials for China's main spy agency.</p><p>The man, an Australian citizen who was born in China and first came to Australia to study, was arrested in Sydney on Tuesday, the ABC reported.</p><p>He faces one count of intentional foreign interference, which carries a maximum penalty of 20 years in jail, and one count of knowingly supporting a foreign intelligence agency, which carries up to 15 years.</p><h2>What police allege</h2><p>The Australian Federal Police (AFP) alleges the man made contact with China's Ministry of State Security on his own initiative.</p><p>Police allege he then put together files on pro-Hong Kong democracy campaigners, senior religious leaders, Australian office holders and other officials, largely using publicly available material.</p><p>He is also accused of paying a private investigator to find personal details of a Hong Kong democracy activist living in Australia. AFP Deputy Commissioner for National Security Investigations Hilda Sirec said there was no suggestion the investigator had acted improperly.</p><p>Sirec said the man was the only person identified in the investigation so far. She declined to discuss his motives or finances.</p><p>\"There is no information to suggest there is any threat to those individuals,\" Sirec said, according to The Nightly.</p><h2>How the case unfolded</h2><p>The Counter Foreign Interference Taskforce began investigating in August 2025 after a referral from the domestic spy agency, ASIO.</p><p>Officers carried out search warrants in May and September this year, according to the ABC, and the man later travelled to China before coming back to Australia.</p><p>The Nightly reported that Australian Border Force officers took his phone during a baggage check when he returned from China on Sunday. It also reported he was due to face a Sydney court on Wednesday.</p><p>The AFP said it would not give further details because the matter is going before the courts. None of the allegations has been tested in court.</p><h2>Context</h2><p>The arrest is the latest in a series of foreign interference prosecutions in Australia. In August, a 27-year-old Russian-Australian dual citizen was charged with foreign interference in a separate case.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Man to be charged after allegedly hiring private eye as part of Chinese spy plot",
+      "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820"
+    },
+    {
+      "name": "ABC News — Federal politics live, 8 December 2026",
+      "url": "https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796"
+    },
+    {
+      "name": "Al Jazeera — Australian police arrest citizen accused of spying for China",
+      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china"
+    },
+    {
+      "name": "The Nightly — Sydney accountant who allegedly spied for China to appear before court",
+      "url": "https://thenightly.com.au/politics/australia/a-40-year-old-sydney-accountant-who-allegedly-spied-for-china-to-appear-before-court-c-23268085"
+    }
+  ],
+  "editor_notes": "Facts checked against ABC (article + live blog), Al Jazeera and The Nightly. Accused deliberately NOT named (The Nightly names him; no court appearance yet, so we avoid any non-publication-order risk); all conduct framed as alleged/accused, with note that allegations are untested. Charges and maximum penalties (20 and 15 years) confirmed by ABC live blog (AFP figures) and The Nightly. MSS contact, private investigator and dossier targets confirmed by ABC and Al Jazeera/The Nightly. Investigation start Aug 2025 after ASIO referral: ABC, Al Jazeera, The Nightly. Single-source items attributed: search warrants May/Sept (ABC), ABF phone seizure and Wednesday court date (The Nightly). Arrest location conflicts (CBD vs police station) so given only as Sydney. One quote (13 words, Sirec, via The Nightly; similar wording in ABC live blog). Not a party-political story; government reaction (Murray Watt) left out to avoid one-sided political framing. Russian-Australian August case from Al Jazeera. Wire format, Australian spelling, headline 69 chars, excerpt under 160. image_query is places/buildings only.",
+  "created_at": "2026-12-08T17:00:00+10:00",
+  "run": "2026-12-08-1700"
+}
