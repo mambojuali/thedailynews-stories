@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-10-woolworths-online-shutdown-second-cyber-incident",
+  "title": "Woolworths shuts online shopping after second cyber incident",
+  "slug": "woolworths-online-shutdown-second-cyber-incident",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "woolworths",
+    "cyber security",
+    "amanda bardwell",
+    "online shopping",
+    "scams"
+  ],
+  "image_query": [
+    "Woolworths supermarket Australia",
+    "supermarket checkout Australia",
+    "home delivery van Australia"
+  ],
+  "excerpt": "Woolworths has taken its online stores offline and is refunding orders after finding new suspicious activity. Here's what shoppers need to know.",
+  "content_html": "<p>Woolworths has switched off online shopping and home delivery across its supermarkets, Big W and Milkrun after detecting fresh suspicious activity in its computer systems, days after it revealed that hackers had accessed data belonging to about 14 million customers and members.</p><h2>What happened</h2><p>On Tuesday, 8 December, the grocer said its security teams had found signs of potential unauthorised activity in additional systems. It isolated those systems and took its online retail operations offline as a precaution.</p><p>Home delivery and Direct to Boot pick-up were suspended, and orders already placed online are being refunded automatically. Online ordering through Big W, BWS and Dan Murphy's was also affected.</p><p>Chief executive Amanda Bardwell fronted the media on Wednesday afternoon and apologised to customers. \"I want to personally apologise to everyone affected,\" she told reporters, according to the ABC. She said the shutdown was a hard decision made to guard customers and the business against further criminal activity, and that the matter was now the subject of a criminal investigation.</p><p>Bardwell could not say when online services would return, describing the investigation as being in its very early stages. Woolworths says it is working with the Australian Signals Directorate, the National Office of Cyber Security and outside cyber experts.</p><p>The ABC reported that some internal systems, including parts of distribution centre operations, had moved to manual processes, and that Bardwell had warned of possible delivery delays to distribution centres. Trucks were still leaving those centres and stores had stock on their shelves.</p><h2>Why it matters</h2><p>Woolworths is Australia's largest grocer, and the outage comes on top of the data theft it disclosed late last week. The stolen information reportedly includes names, email addresses, phone numbers, home addresses, dates of birth and Everyday Rewards card numbers, according to SBS. Woolworths has said financial details, passwords, passports and driver's licences were not affected, and Bardwell has ruled out paying a ransom.</p><p>The company has not said whether this week's activity is part of the original intrusion or a separate attack. Some security analysts quoted by the ABC believe it is more likely a continuation of the first breach.</p><p>Investors reacted quickly. Woolworths shares fell 2.5 per cent to $40.68 on Tuesday and closed down another 3.6 per cent on Wednesday, while rival Coles rose 1.4 per cent. RBC Capital Markets analyst Michael Toner has estimated the outage could cost more than $4 million a day in sales, depending on how many shoppers switch to stores.</p><p>The incident is one of a string of serious cyber attacks on well-known Australian organisations in recent weeks, including Australia Post, which disclosed this week that data on more than five million customers had been exposed.</p><h2>What it means for you</h2><p><strong>Shopping:</strong> Stores in Australia and New Zealand remain open, and checkouts, card and cash payments are working. Customers can still scan their Everyday Rewards cards in store to earn points, and Bardwell said rewards balances are protected.</p><p><strong>Online orders:</strong> Any online or delivery order that cannot be filled is being refunded automatically. Woolworths says it is offering extra help to older Australians, people with disability, regional and remote customers, and anyone unable to get to a store. Customers with urgent needs are being directed to its customer care team.</p><p><strong>Scams:</strong> The bigger personal risk is from the data already stolen. Security experts warn that names, addresses and birth dates give criminals what they need to craft convincing scam messages. \"All those attacks can now be far more targeted,\" Justin Allen, head of Asia Pacific security operations at Huntress, told SBS.</p><ul><li>Treat unexpected calls, texts and emails that mention Woolworths or Everyday Rewards with suspicion, and do not click links in them.</li><li>Change your Woolworths password, and any other account that uses the same password.</li><li>Contact Woolworths through its official app, website or phone number rather than details supplied in a message.</li></ul><p>Cyber Security Minister Tony Burke has also asked shoppers not to take their frustration out on store staff.</p><h2>What's next</h2><p>Woolworths has promised further updates as its investigation continues but has given no date for restoring online shopping. Analysts at JP Morgan have suggested early expectations for how long the outage lasts are likely to be too optimistic, according to the ABC.</p><p>Bardwell says she is speaking with authorities every day, including Burke, while the criminal investigation runs its course. Shoppers should watch for official notices from Woolworths about what information of theirs may have been taken.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Woolworths CEO Amanda Bardwell apologises over cyber incidents",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740"
+    },
+    {
+      "name": "ABC News — Online orders refunded as Woolworths cyberattack forces it offline for second day",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406"
+    },
+    {
+      "name": "ABC News — Woolworths has no timeframe for restoration of services (markets blog)",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+    },
+    {
+      "name": "Reuters (via KFGO) — Woolworths says online services remain offline after cyberattack",
+      "url": "https://kfgo.com/2026/12/08/australias-woolworths-says-online-services-remain-offline-after-cyberattack/"
+    },
+    {
+      "name": "SBS News — Woolworths' second cyber strike triggers warnings of targeted attacks",
+      "url": "https://www.sbs.com.au/news/article/woolworths-second-cyber-strike-triggers-warnings-of-far-more-targeted-personal-attacks/nxwafg8lz"
+    }
+  ],
+  "editor_notes": "Material new development since 5 Dec and 7 Dec Woolworths stories: online shutdown (8 Dec), CEO apology and criminal investigation (9 Dec). Facts checked against ABC (x3), Reuters and SBS. 14 million figure from Reuters; stolen data fields attributed to SBS; JP Morgan view attributed to ABC (single source). Share moves: 8 Dec close $40.68, -2.5% (ABC markets blog); 9 Dec close -3.6% (ABC). Two quotes, both under 20 words and attributed (Bardwell via ABC, Allen via SBS). No suggestion any named person committed wrongdoing. Wording original. Headline 59 chars, excerpt under 160. Australian spelling. image_query names no person.",
+  "created_at": "2026-12-10T06:00:00+10:00",
+  "run": "2026-12-10-0600"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-10-us-fed-raises-rates-signals-more-hikes",
+  "title": "US Federal Reserve lifts rates again and signals more hikes in 2027",
+  "slug": "us-fed-raises-rates-signals-more-hikes",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "federal reserve",
+    "interest rates",
+    "kevin warsh",
+    "inflation",
+    "united states",
+    "donald trump"
+  ],
+  "image_query": [
+    "Marriner S. Eccles Federal Reserve Board Building",
+    "Federal Reserve Washington DC"
+  ],
+  "excerpt": "The US central bank has raised its key rate to a range of 4 to 4.25 per cent and pencilled in at least two more increases next year.",
+  "content_html": "<p>The US Federal Reserve has raised its benchmark interest rate by a quarter of a percentage point to a range of 4 to 4.25 per cent, its second increase this year, and signalled that further rises are likely in 2027 as inflation stays stubbornly high.</p><p>The decision, announced in Washington on Wednesday afternoon local time (early Thursday morning AEST), was backed by all 12 voting members of the Federal Open Market Committee. At its previous meeting in October, the committee held rates steady with two members dissenting.</p><p>In its statement the committee said inflation remained elevated. The Fed's preferred measure of underlying prices, which strips out food and energy, rose to 3.3 per cent in October, the highest in three years, according to the Associated Press.</p><p>The central bank's updated projections show policymakers expect the key rate to end next year around 4.6 per cent, implying at least two more quarter-point rises. Eight officials pencilled in three or more increases, nine expected two, and one projected two cuts, the AP reported.</p><p>Fed chair Kevin Warsh said the hike was designed to bring prices back under control. \"Today's policy action will help support a timely return of inflation to the committee's 2% goal,\" he told reporters, according to Yahoo Finance. Officials now see core inflation at 2.7 per cent by the end of 2027, higher than their previous estimate of 2.3 per cent.</p><p>The move came despite public pressure from President Donald Trump, who has argued that rates are too high. An aide emailed Fed governors with a message from the president before the meeting, and Trump later posted the text online. \"These Numbers are not sustainable for the United States,\" the message said, according to Yahoo Finance.</p><p>The first rate rise of 2026 came in September and was the Fed's first increase since July 2023. Several officials had warned in speeches last month that price pressures were spreading beyond one-off shocks such as tariffs and higher petrol prices.</p><p>US shares slipped after the announcement, with the S&amp;P 500 and the Dow Jones index each trading more than half a per cent lower in afternoon trade.</p><p>The decision caps a week of central bank moves across the region. The Reserve Bank of Australia left its cash rate unchanged at 4.85 per cent on Tuesday, while New Zealand's Reserve Bank lifted its official rate to 3 per cent on Wednesday.</p>",
+  "sources": [
+    {
+      "name": "Associated Press (via BNN Bloomberg) — US Federal Reserve lifts key interest rate, signals more hikes to come",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/us-federal-reserve-lifts-key-interest-rate-by-a-quarter-point-and-signals-more-hikes-to-come-despite-trumps-pressure/"
+    },
+    {
+      "name": "Yahoo Finance — Fed meeting live updates",
+      "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    },
+    {
+      "name": "Yahoo Finance — Fed hikes interest rates for the second time in 2026",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-hikes-interest-rates-second-190734441.html"
+    },
+    {
+      "name": "Fox Business — Fed hikes interest rates amid stubborn inflation",
+      "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+    },
+    {
+      "name": "ABC News — markets blog, 8 December (RBA decision)",
+      "url": "https://www.abc.net.au/news/2026-12-08/rba-interest-rates-asx-markets-live-updates/107469304"
+    },
+    {
+      "name": "ABC News — markets blog, 9 December (RBNZ decision)",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+    }
+  ],
+  "editor_notes": "Rate range 4–4.25%, 12-0 vote, second hike of 2026 (first in September, first since July 2023) confirmed by Yahoo Finance, Fox Business and AP. Dot-plot breakdown and core PCE 3.3% from AP. Median 4.6% end-2027 in AP and Yahoo. Core PCE 2027 projection 2.7% (from 2.3%) from Yahoo live blog only — attributed implicitly via projections; consistent with AP description. October dissent (Cook, Hammack) per Yahoo statement comparison; names omitted. Market moves described loosely as intraday since closing figures were not available. Fed primary statement page could not be fetched this run. Two quotes, both under 20 words, attributed. Trump pressure presented factually; no opinion. RBA hold (4.85%, 8 Dec) and RBNZ to 3% from ABC. Headline 66 chars, excerpt under 160, Australian spelling. image_query is a building, no person.",
+  "created_at": "2026-12-10T06:00:00+10:00",
+  "run": "2026-12-10-0600"
+}
