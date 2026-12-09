@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-09-australia-post-data-breach-five-million",
+  "title": "Australia Post hack exposes data of five million customers and staff",
+  "slug": "australia-post-data-breach-five-million",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "australia post",
+    "data breach",
+    "cyber security",
+    "oaic",
+    "scams"
+  ],
+  "image_query": [
+    "Australia Post delivery van",
+    "Australia Post post box",
+    "Australia Post parcel locker"
+  ],
+  "excerpt": "Names, addresses and contact details of about five million Australia Post customers, plus records of 335,000 staff, were exposed in a cyber attack.",
+  "content_html": "<p>Australia Post says personal details belonging to about five million customers and 335,000 current and former employees were taken in a cyber attack it detected on Friday 4 December, making it the latest major Australian organisation to be hit in a run of breaches.</p><p>The government-owned postal service disclosed the incident late on Tuesday night. It said the intrusion had been contained and that its operations, products and services had not been disrupted.</p><h2>What was taken</h2><p>For customers, the exposed records relate to people who sent or received items and include names, addresses and contact details such as email addresses, according to Australia Post and the ABC. SBS News reported that phone numbers and delivery instructions were also involved.</p><p>The staff records go further. An email sent to an affected employee, reported by the ABC, listed dates of birth, gender, personal and work email addresses, home addresses, phone numbers and emergency contacts. In some cases salary details and the names of superannuation funds were also exposed.</p><p>Australia Post said no banking or credit card details were involved, and no identity documents such as tax file numbers, passports or driver&rsquo;s licences. It has not said how the attackers got in or which systems were affected.</p><p>The organisation has notified the Office of the Australian Information Commissioner and other agencies, apologised, and begun contacting affected customers and staff.</p><h2>Scam warning</h2><p>Australia Post urged people to be extra careful with emails, texts and calls, because criminals can use stolen details to make scams look genuine. It advised against clicking unexpected links or handing over passwords, and said any request claiming to come from Australia Post or a bank should be checked through an official phone number or channel.</p><p>One security industry executive told The Record the employee data was especially useful for impersonation, because it could help an attacker pose as a staff member when contacting a help desk or payroll team.</p><h2>Government response</h2><p>Attorney-General Michelle Rowland told ABC News Breakfast on Wednesday that &ldquo;the propensity of these attacks is ongoing and it&rsquo;s a global problem&rdquo;. She urged businesses to strengthen their defences and said the government was considering laws to penalise executives who fail to tell customers they have been affected by an attack.</p><p>Indigenous Australians Minister Malarndirri McCarthy told Radio National the government was aware of the Australia Post breach and monitoring the situation.</p><h2>A string of breaches</h2><p>The disclosure came on the same day Woolworths revealed a second cyber incident in less than a week, which took online shopping offline for its supermarkets, Big W and other brands while stores stayed open. Woolworths had earlier said customer data linked to its Everyday Rewards program had been exposed.</p><p>Dan Murphy&rsquo;s, Coles, Flight Centre and Sea Life Melbourne Aquarium have also reported significant data breaches in recent weeks, according to SBS News.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Australia Post hack exposes data of 5 million Australians",
+      "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+    },
+    {
+      "name": "SBS News — Could you be affected by the Australia Post cyber attack?",
+      "url": "https://www.sbs.com.au/news/article/australia-post-cyber-attack-data-breach-what-to-know/z1y3j1qj8"
+    },
+    {
+      "name": "The Record — Australian postal service hack impacts 5 million",
+      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
+    },
+    {
+      "name": "ABC News — Federal politics live blog, 9 December",
+      "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+    },
+    {
+      "name": "ABC News — Markets live, 9 December",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-australia-post-data-breach-asx-markets-live-updates/107477420"
+    }
+  ],
+  "editor_notes": "Run 1200 Wed 9 Dec, Technology slot (wire). Fresh: disclosed late Tue 8 Dec; not in ledger (7 Dec Woolworths dark-web story is a different breach). Facts: 5m customers, 335,000 staff, detected 4 Dec, contained, ops unaffected, no bank/card/ID docs, OAIC notified, apology - ABC + The Record + SBS. Staff data fields - ABC (staff email). Customer phone/delivery instructions - SBS only, attributed. Impersonation risk - The Record (attributed). Rowland quote (11 words, attributed) + legislation consideration - ABC politics blog. McCarthy - SBS (paraphrased). Woolworths second incident - ABC + SBS; other breaches - SBS (attributed). Omitted: news24 figure of 388,000 staff records (single source, conflicts with ABC/Record 335,000); ABC markets-blog headline on CEO saying no ransom paid and a government investigation (details could not be retrieved/verified). Balance: no opposition comment found; story carries only factual government statements, no partisan claims. Quotes: 1. Headline 68 chars, excerpt 147, ~470 words, Australian spelling. image_query objects/places only. Original wording. Round 1 fixes: attributed impersonation claim to a single source.",
+  "created_at": "2026-12-09T12:00:00+10:00",
+  "run": "2026-12-09-1200"
+}
