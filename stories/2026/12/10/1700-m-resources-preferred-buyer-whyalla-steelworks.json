@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-10-m-resources-preferred-buyer-whyalla-steelworks",
+  "title": "Coal miner M Resources named preferred buyer of Whyalla steelworks",
+  "slug": "m-resources-preferred-buyer-whyalla-steelworks",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "whyalla steelworks",
+    "m resources",
+    "bluescope",
+    "south australia",
+    "anthony albanese",
+    "manufacturing"
+  ],
+  "image_query": [
+    "Whyalla steelworks",
+    "Whyalla South Australia",
+    "steel mill blast furnace"
+  ],
+  "excerpt": "Brisbane-based M Resources has been chosen ahead of Jindal Steel to buy the Whyalla steelworks, but BlueScope can still make a last offer.",
+  "content_html": "<p>Brisbane-based coal company M Resources has been named the preferred bidder for the Whyalla steelworks in South Australia, almost two years after the state government forced the plant into administration.</p><p>Prime Minister Anthony Albanese and South Australian Premier Peter Malinauskas confirmed the choice at the steelworks on Thursday, alongside M Resources founder and president Matt Latimore. The administrator, KordaMentha, announced the decision the same day.</p><p>The sale covers the integrated operation, including the steelworks, its iron ore mine and port. M Resources beat Indian group Jindal Steel, the other remaining bidder, after about 70 parties lodged expressions of interest.</p><h2>BlueScope still has a say</h2><p>The decision is not final. BlueScope Steel holds a right of last offer under an earlier agreement, and Albanese said that process would now begin. Malinauskas said it was up to BlueScope whether it took up the option.</p><p>Malinauskas said the aim was to finish the deal by the end of February, while Latimore said he expected completion in the first quarter of next year.</p><p>Taking over the site unlocks a $1.9 billion package of infrastructure upgrades funded by the federal and state governments, part of a $2.4 billion rescue fund set up when administrators took control, according to AAP. Albanese said most of the money was in the form of loans and that the goal was a fully commercial business.</p><p>“If we don't have this facility then the whole nation becomes vulnerable,” Albanese said.</p><h2>Jobs and background</h2><p>The South Australian government placed the steelworks into administration in February 2025, taking it from Sanjeev Gupta's GFG Alliance. The site's blast furnace has since been permanently shut, costing hundreds of jobs, and the plant now employs more than 1,000 people.</p><p>Latimore said he could not guarantee there would be no job losses or pay cuts. “I'm not here to make empty promises or be a knight in shining armour,” he told workers.</p><p>He described M Resources as fully Australian-owned and said it wanted to expand from its raw materials businesses in New South Wales and Queensland into South Australia.</p><h2>Reaction</h2><p>The Australian Workers' Union welcomed the decision, describing steelmaking as a sovereign capability.</p><p>The federal Coalition called the outcome welcome but long overdue in a statement reported by news.com.au. Liberal frontbencher Andrew Hastie blamed high energy costs, regulation and the government's economic management for pressure on Australian industry.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Albanese confirms M Resources as Whyalla steelworks preferred bidder",
+      "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214"
+    },
+    {
+      "name": "AAP via Yahoo News Australia — Years-long steelworks chaos over as coal miner wins bid",
+      "url": "https://au.news.yahoo.com/years-long-steelworks-chaos-over-011315200.html"
+    },
+    {
+      "name": "Prime Minister's press conference, Whyalla (transcript via National Tribune)",
+      "url": "https://www.nationaltribune.com.au/australian-prime-minister-press-conference-whyalla"
+    },
+    {
+      "name": "news.com.au via Yahoo Finance — Coal billionaire to take over steelworks",
+      "url": "https://au.finance.yahoo.com/news/christmas-news-1000-workers-011924709.html"
+    }
+  ],
+  "editor_notes": "Preferred bidder, Jindal runner-up, ~70 EOIs: ABC, AAP, transcript. Integrated operation (steelworks, mine, port), BlueScope ROLO commencing, Feb target (Malinauskas), Q1 completion (Latimore), loans and 'fully commercial': PM transcript. KordaMentha announcement and $1.9bn of $2.4bn package from AAP, attributed (journalist also cited $1.9bn in transcript, PM did not dispute). Administration Feb 2025: AAP and news.com.au; GFG/Gupta: ABC. 'More than 1,000' workers: news.com.au; blast furnace job losses differ (AAP 500, journalist 600) so written as 'hundreds'. AWU and Coalition/Hastie reaction from news.com.au only, attributed; Coalition reaction gives political balance. Two quotes, both under 20 words, attributed (Albanese per ABC and news.com.au; Latimore per ABC). AAP-only claims on market share and unpaid bills omitted. Headline 66 chars, excerpt under 160, ~460 words, Australian spelling. image_query place/object, no person.",
+  "created_at": "2026-12-10T17:00:00+10:00",
+  "run": "2026-12-10-1700"
+}
