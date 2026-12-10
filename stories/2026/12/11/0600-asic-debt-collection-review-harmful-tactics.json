@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-11-asic-debt-collection-review-harmful-tactics",
+  "title": "ASIC finds debt collectors hounded vulnerable borrowers",
+  "slug": "asic-debt-collection-review-harmful-tactics",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "asic",
+    "debt collection",
+    "consumer credit",
+    "hardship",
+    "credit corp"
+  ],
+  "image_query": [
+    "Australian Securities and Investments Commission office",
+    "telephone call centre",
+    "bills and envelopes on table"
+  ],
+  "excerpt": "ASIC says some lenders and debt buyers used excessive contact and pressure on people in hardship, and is weighing enforcement action.",
+  "content_html": "<p>Some lenders and debt buyers have pressured struggling borrowers with relentless calls, contacted their employers and neighbours, and chased debts they could not prove were owed, according to a review by the Australian Securities and Investments Commission that warns enforcement action could follow.</p><h2>What happened</h2><p>On Thursday, ASIC published Report 850, a year-long review of debt collection by 11 credit licensees. Six were lenders: American Express Australia, Bank of Queensland, Latitude Personal Finance, MoneyMe, National Australia Bank and Pepper Money. Five were debt buyers: Betterway Financial Solutions, Complete Credit Solutions, Credit Corp, Ledger Acquisitions Australia and Pioneer Credit.</p><p>Five of the lenders passed about 500,000 consumer accounts to collectors in the 12 months to 30 November 2025, and the debt buyers held about 1.2 million accounts at that date. ASIC examined 62 case files in detail and commissioned interviews with 25 people who had been pursued for debts.</p><p>Among the examples it found:</p><ul><li>one lender tried to reach a borrower more than 40 times in a single month, mostly through automated calls</li><li>a homeless, unemployed borrower relying on Centrelink agreed to pay several hundred dollars a month</li><li>a borrower who reported hardship repeatedly over 18 months had it recognised only twice</li><li>a debt buyer kept contacting people connected to a borrower even though it already had the borrower's details</li><li>a borrower's debt kept growing despite thousands of dollars in repayments</li><li>a borrower waited more than three months for a copy of their credit contract</li></ul><p>The regulator also found some collectors pursued debts without the paperwork to back up the debt or the amount claimed. It stressed the case studies show the kinds of conduct it found, not how widespread they are.</p><p>\"We were quite frankly disturbed by some of the practices that we saw,\" ASIC chair Sarah Court said, according to Yahoo Finance.</p><h2>Why it matters</h2><p>Collection practices matter most when household budgets are tight, and Court has warned cost-of-living pressure could expose more people to aggressive tactics in 2027, Credit and Collection News reported, citing local media.</p><p>The review also highlights what happens when a loan is sold. Court said that once a debt changes hands, the new owner has a strong incentive to recover it, and that banks should take responsibility for the collectors they use and the debts they sell.</p><p>ASIC said it is considering licence conditions, suspending or cancelling licences, infringement notices and civil proceedings, and will send findings letters where appropriate. It did not name any firm as the subject of a specific action. Several participants told the regulator they were improving their practices.</p><p>The Australian Collectors and Debt Buyers Association said recovering debts is an essential part of a working economy and the issues ASIC raised deserve careful consideration, Yahoo Finance reported. The association noted the review was not designed to measure how common the conduct was.</p><h2>What it means for you</h2><p><strong>Households:</strong> A debt can be owed and still be collected unfairly. Collectors must not harass you, contact you at unreasonable times or more often than needed, mislead you, or take advantage of illness, disability or age. They should not discuss your debt with others without permission, although they may contact third parties to track down your details.</p><p>You have the same rights whether the debt is still with the original lender or has been sold. \"Consumers have the same rights, regardless of whether a debt has been outsourced or sold,\" Court said in ASIC's statement.</p><p>If you are in difficulty, ask for hardship assistance and request copies of your contract and statements. Complaints go first to the lender or collector, then to the Australian Financial Complaints Authority if not resolved. Free financial counselling is available through the National Debt Helpline on 1800 007 007, and Mob Strong Debt Help on 1800 808 488 for Aboriginal and Torres Strait Islander people.</p><p><strong>Investors:</strong> The review covers listed debt buyers Credit Corp and Pioneer Credit, and listed lenders including NAB, Bank of Queensland, MoneyMe and Pepper Money. ASIC has not announced action against any of them.</p><h2>What's next</h2><p>ASIC expects lenders and debt buyers to check their own practices against the risks in the report, alongside its earlier work on financial hardship and its debt collection guideline, Regulatory Guide 96. Any enforcement would be announced separately.</p>",
+  "sources": [
+    {
+      "name": "ASIC — 26-315MR Harmful debt collection practices are hitting vulnerable Australians (Report 850)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-315mr-harmful-debt-collection-practices-are-hitting-vulnerable-australians"
+    },
+    {
+      "name": "Yahoo Finance Australia — ASIC calls out debt collection tactics",
+      "url": "https://au.finance.yahoo.com/news/homeless-woman-on-centrelink-hounded-as-asic-calls-out-debt-collection-tactics-quite-frankly-disturbed-232259706.html"
+    },
+    {
+      "name": "Credit and Collection News — Disturbing debt collection tactics see Australians pursued at work",
+      "url": "https://www.creditandcollectionnews.com/disturbing-debt-collection-tactics-see-australians-pursued-at-work-and-threatened-with-homelessness/"
+    }
+  ],
+  "editor_notes": "Released 10 Dec (within 48h explainer window); not in ledger. Scope, firm list, account numbers, 62 case files, 25 interviews, case studies, enforcement options and consumer rights checked against ASIC 26-315MR (primary). Case studies kept generic (not tied to named firms) as ASIC's release does; ASIC's caveat on prevalence included; text states no firm named for specific action. Industry association response via Yahoo Finance. 2027 warning and 'banks take responsibility' points attributed to Credit and Collection News (citing local media). Two quotes, both under 20 words and attributed (Court via Yahoo 13 words; Court via ASIC 13 words). Borrower named in media coverage deliberately not named (vulnerable person). No financial advice; investor note factual only. Wording original. Australian spelling. image_query names no person.",
+  "created_at": "2026-12-11T06:00:00+10:00",
+  "run": "2026-12-11-0600"
+}

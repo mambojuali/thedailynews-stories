@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-11-stranded-aged-care-patients-near-4000",
+  "title": "Nearly 4,000 older Australians stuck in hospital as ministers meet",
+  "slug": "stranded-aged-care-patients-near-4000",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "aged care",
+    "hospitals",
+    "bed block",
+    "health ministers",
+    "queensland"
+  ],
+  "image_query": [
+    "hospital ward beds Australia",
+    "public hospital Australia exterior",
+    "Adelaide city skyline"
+  ],
+  "excerpt": "Almost 3,900 older patients cleared for discharge are stuck in public hospitals with nowhere to go, as health ministers meet in Adelaide.",
+  "content_html": "<p>Nearly 3,900 older Australians who have been cleared to leave hospital are still occupying public hospital beds because there is no aged care place for them to go to, as state and territory health ministers prepare to meet in Adelaide on Friday to demand federal action.</p><p>The figure of about 3,894 stranded patients was reported by the ABC on Friday. Queensland accounts for the largest share, with more than 1,300 patients in that position.</p><p>The number has climbed steadily through 2026. Data presented to health ministers in February put the national total at 3,137, according to AAP. By the time ministers met again in September, the states and territories said it had passed 3,600, with Queensland, New South Wales and South Australia recording the most cases.</p><p>Health authorities say patients who stay in hospital longer than they need to can lose independence and are more exposed to infection, while the beds they occupy are unavailable for surgery and emergency admissions.</p><h2>States and Canberra trade blame</h2><p>Queensland Health Minister Tim Nicholls said his state was at the centre of the problem. \"Enough is enough. The Commonwealth needs to step up,\" he told the ABC.</p><p>New South Wales Health Minister Ryan Park called it one of the biggest public health problems facing state hospital systems, and Western Australian Health Minister Meredith Hammat said the number of beds taken up by stranded patients kept growing despite added hospital capacity.</p><p>The Commonwealth funds and regulates aged care, while the states run public hospitals. A federal government spokesperson told the ABC the states also needed to do more, pointing to $220 billion in Commonwealth hospital funding over five years. The spokesperson said state hospital bed numbers had grown by just over 8 per cent since 2019-20, which barely matched population growth, and that the government was working with the states in good faith.</p><p>Federal Health Minister Mark Butler has previously said demand for aged care is surging as the first baby boomers turn 80, AAP reported earlier this year.</p><h2>Emergency doctors warn of worse to come</h2><p>Australasian College for Emergency Medicine president Peter Allely said the situation had become harder since the COVID-19 pandemic and warned it \"could get a heck of a lot worse\" without urgent action. He urged governments to stop blaming each other and agree on measurable targets.</p><p>The college has projected a 411 per cent rise in emergency department presentations by people aged 85 and over by 2050.</p><p>Ministers are also expected to discuss the future of the national mental health agreement, which was extended for one year after a Productivity Commission review and is due to expire in June.</p>",
+  "sources": [
+    {
+      "name": "ABC News — 4,000 aged care patients stranded as doctors warn of struggle to stay afloat",
+      "url": "https://www.abc.net.au/news/2026-12-11/aged-care-patients-stranded-in-australian-hospitals/107486706"
+    },
+    {
+      "name": "NSW Government — Over 3,600 patients stranded in hospital waiting for aged care (4 September 2026)",
+      "url": "https://www.nsw.gov.au/ministerial-releases/over-3600-patients-stranded-hospital-waiting-for-aged-care"
+    },
+    {
+      "name": "AAP — Thousands stranded in hospital amid aged care crisis",
+      "url": "https://aapnews.aap.com.au/news/thousands-stranded-in-hospital-amid-aged-care-crisis"
+    }
+  ],
+  "editor_notes": "Current national figure (about 3,894), Queensland 1,300+, ministers' Adelaide meeting on 11 Dec, Nicholls/Park/Hammat comments, federal spokesperson response, ACEM figures and Allely comments all from ABC (11 Dec) and attributed to the ABC as the single source for the new figure. Trend figures: 3,137 in February (AAP, data presented to ministers) and 3,600+ in September (NSW Government joint states release, 4 Sept 2026). ABC's '60 per cent rise' comparison omitted because its 2025 baseline (2,400) conflicts with the states' release (2,700+ mid-2025). Butler baby-boomer comment attributed to AAP (earlier this year). Federal and state positions given equal weight; no opposition comment available in sources. Two quotes, both under 20 words and attributed (Nicholls 9 words; Allely 8-word fragment). No individuals' health details. Wording original. Australian spelling. image_query names no person.",
+  "created_at": "2026-12-11T06:00:00+10:00",
+  "run": "2026-12-11-0600"
+}
