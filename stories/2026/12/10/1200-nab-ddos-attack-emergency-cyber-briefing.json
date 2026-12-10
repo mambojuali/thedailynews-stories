@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-10-nab-ddos-attack-emergency-cyber-briefing",
+  "title": "NAB blames DDoS attack for outage as regulators call cyber briefing",
+  "slug": "nab-ddos-attack-emergency-cyber-briefing",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "nab",
+    "cyber security",
+    "asd",
+    "asic",
+    "apra",
+    "post-quantum cryptography"
+  ],
+  "image_query": [
+    "computer server room data centre",
+    "online banking login screen",
+    "network cables switch"
+  ],
+  "excerpt": "Banks and payments firms were called to an emergency briefing with the Australian Signals Directorate after an attack took down NAB's online banking.",
+  "content_html": "<p>Regulators have called hundreds of financial firms into an emergency cyber security briefing with the Australian Signals Directorate on Thursday, a day after a denial-of-service attack knocked out National Australia Bank's internet and app banking for several hours.</p><p>The video roundtable, convened by the Australian Securities and Investments Commission (ASIC) and the Australian Prudential Regulation Authority (APRA), was set for Thursday afternoon. ASIC said it was using its regulatory network to put firms in direct contact with the signals agency so they received consistent and timely advice.</p><p>The meeting follows a run of attacks on major Australian organisations this month, including Woolworths, Australia Post, aged care operator Estia Health and Melbourne's Cabrini Health.</p><h2>NAB knocked offline</h2><p>NAB customers began having trouble logging in on Wednesday afternoon, and the bank's website was showing an outage notice from about 4.45pm AEDT. The disruption lasted roughly five hours, according to Mortgage Professional Australia, and NAB said on Thursday morning the problem had been resolved.</p><p>The bank blamed a distributed denial-of-service (DDoS) attack, in which attackers swamp a service with junk traffic so genuine users cannot get through. “This is not a cyber hack to steal data or information,” NAB said, adding there was no evidence customer accounts or data had been compromised.</p><p>The ABC reported that two other big four banks had fended off similar attacks earlier on Wednesday without any visible disruption. Nobody has claimed responsibility for the NAB attack.</p><h2>Encryption on the agenda</h2><p>The regulators said the briefing would also cover the signals directorate's call for organisations to speed up their move to post-quantum cryptography, a newer form of encryption designed to resist code-breaking by future quantum computers. ASIC said rapid progress in artificial intelligence and quantum technology was raising cyber risk.</p><p>Organisations should “act now to ensure they have strong cyber fundamentals and a refined post-quantum transition plan”, an ASIC spokesman told the Australian Financial Review. APRA said it expected the institutions it supervises to understand and actively manage their cryptographic risks.</p><h2>Political response</h2><p>Prime Minister Anthony Albanese said there was no sign at this stage that a foreign state was behind the recent attacks, but agencies were not ruling anything out. He also criticised Australia Post, which is government-owned, after learning of its data breach through the media.</p><p>Home Affairs Minister Tony Burke said artificial intelligence was allowing attackers to find weaknesses far faster than before, and urged businesses to keep systems up to date, replace old technology that cannot be patched, and train staff to avoid malicious links, the ABC reported.</p><p>Nationals leader Matt Canavan said attacks were probably unavoidable in the current climate. He called for better public warnings, more resilient systems, and questioned how much identity information was being moved online.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Cyber attack behind NAB online banking outage as two other major banks fend off attacks",
+      "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+    },
+    {
+      "name": "ABC News — Australia cyber attacks live updates, 10 December",
+      "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+    },
+    {
+      "name": "ABC News — Markets live, 10 December",
+      "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+    },
+    {
+      "name": "NCA NewsWire (via Yahoo Finance) — Extraordinary meeting after NAB attack",
+      "url": "https://au.finance.yahoo.com/news/nab-online-banking-hit-outage-065135951.html"
+    },
+    {
+      "name": "Mortgage Professional Australia — Banks called into emergency meeting as cyberattacks wreak havoc",
+      "url": "https://www.mpamag.com/au/news/general/banks-called-into-emergency-meeting-as-cyberattacks-wreak-havoc/600558"
+    }
+  ],
+  "editor_notes": "New development since 4 Dec Five Eyes/ASD encryption story and 10 Dec 0600 Woolworths story: NAB DDoS outage (9 Dec) and ASIC/APRA/ASD emergency roundtable (10 Dec). Facts checked against ABC (x3), NCA NewsWire via Yahoo and Mortgage Professional Australia (citing AFR). Outage start ~4.45pm AEDT (ABC, NCA); ~five hours attributed to MPA; resolution Thursday morning (NCA). Two other big four banks fending off attacks is ABC reporting. Two quotes, both under 20 words, attributed: NAB statement (ABC), ASIC spokesman via AFR. Political balance: Albanese and Burke (government) and Nationals leader Canavan, all via ABC. No attacker named; no claim of state involvement. Wording original. Headline 67 chars, excerpt 149 chars, 455-ish words, Australian spelling. image_query names no person.",
+  "created_at": "2026-12-10T12:00:00+10:00",
+  "run": "2026-12-10-1200"
+}
