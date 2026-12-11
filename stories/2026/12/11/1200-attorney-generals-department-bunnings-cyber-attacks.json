@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-11-attorney-generals-department-bunnings-cyber-attacks",
+  "title": "Attorney-General's Department and Bunnings hit as cyber wave spreads",
+  "slug": "attorney-generals-department-bunnings-cyber-attacks",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "cyber security",
+    "data breach",
+    "attorney-general's department",
+    "bunnings",
+    "australian signals directorate",
+    "anthony albanese"
+  ],
+  "image_query": [
+    "Robert Garran Offices Canberra",
+    "data centre server racks",
+    "computer network cables"
+  ],
+  "excerpt": "A federal department and Bunnings have confirmed data breaches as Anthony Albanese activates the national cyber crisis response.",
+  "content_html": "<p>The federal Attorney-General's Department and hardware chain Bunnings have become the latest organisations to confirm data breaches, as Prime Minister Anthony Albanese activated the national crisis arrangements for cyber incidents on Friday.</p><p>The department said on Friday morning that an unauthorised party had gained access to its Family Dispute Resolution Register, a public-facing list holding details of about 2,500 registered practitioners who help separating couples settle disputes outside court.</p><p>Information that may have been viewed includes practitioners' full names, including any pseudonyms, as well as gender, email addresses, phone numbers, home addresses and dates of birth. The department said it had found no evidence that identity documents were accessed, and that client and financial records are not kept on the register.</p><p>It said the incident had been contained, the weakness had been fixed and it was contacting a small group of affected people. It urged practitioners to be wary of unexpected calls, emails and text messages.</p><h2>Bunnings and others</h2><p>Bunnings disclosed on Thursday evening that a third party had accessed about 70,000 customer and supplier records containing names, email addresses and some phone numbers. The retailer said card details, dates of birth, transaction histories and passwords were not taken and that no services were disrupted.</p><p>\"We are sincerely sorry this has happened, and for any concern it causes,\" Bunnings managing director Mike Schneider said.</p><p>The Queensland government also said on Thursday evening that a malicious actor may have obtained information from its justice department. The breaches follow attacks on Woolworths, NAB and Australia Post earlier this week. Woolworths' websites and apps remained offline on Friday, although its stores were trading.</p><h2>Government response</h2><p>Speaking in Sydney, Albanese said he had convened the National Coordination Mechanism, which is run by the National Cyber Security Coordinator, and that the National Security Committee of cabinet was monitoring the situation, the ABC reported. He asked businesses to report unusual activity to the Australian Cyber Security Centre and said artificial intelligence was a major factor behind the rise in attacks, though not the cause of all of them.</p><p>Australian Signals Directorate director-general Abigail Bradshaw said the country faced a period of rapidly escalating threats. She said the agency was working with its Five Eyes partners and asked companies to share technical evidence of intrusions to help identify those responsible.</p><p>No group has been publicly identified as being behind the attacks. Treasurer Jim Chalmers told ABC radio the incidents involved a mix of state and non-state actors and that attacks were likely to become more automated, aggressive and frequent.</p><p>Deputy Opposition Leader Jane Hume called for a coordinated national response and said the government was \"behind the eight-ball\". Opposition Leader Angus Taylor said on Thursday that companies needed to notify authorities faster.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Cyber attacks live: Albanese speaks as Attorney-General's Department targeted",
+      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+    },
+    {
+      "name": "SBS News — Attorney-General's Department hit by cyber attack",
+      "url": "https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0"
+    },
+    {
+      "name": "Inside Retail — Bunnings latest retailer to be hacked, with 70,000 affected",
+      "url": "https://insideretail.com.au/sectors/bunnings-latest-retailer-to-be-hacked-with-70000-affected-202612"
+    },
+    {
+      "name": "The Brief (via The Guardian) — Australian cyber-attacks reach at least 15 companies",
+      "url": "https://www.thebrief.news/en/standard/article/52561/woolworths-website-stays-offline-as-australian-cyber-attacks-reach-at-least-15-companies"
+    },
+    {
+      "name": "The Nightly — Major companies urged to put security first amid cyber attack crisis",
+      "url": "https://thenightly.com.au/australia/australias-major-companies-urged-to-put-security-first-amid-cyber-attack-crisis--c-23280832"
+    }
+  ],
+  "editor_notes": "Material new development on ledger topics (Woolworths 10 Dec, NAB 10 Dec, Australia Post 9 Dec): AGD and Bunnings breaches plus PM activating National Coordination Mechanism, all 10-11 Dec. AGD facts (2,500 practitioners, data fields, no ID docs, contained) checked against SBS and ABC. Bunnings figures (70,000; data fields; Thursday evening disclosure) checked against Inside Retail and ABC. Queensland justice department via The Brief/Guardian and B&T headline. Albanese remarks single-outlet (ABC live blog) so attributed to ABC. Bradshaw paraphrased. Chalmers via ABC and The Brief. Unconfirmed 'single digits affected' claim and ABC-only Adina/OFX/JCU items left out. Two quotes, attributed, under 20 words (Schneider 13, Hume 3). Balance: Hume and Taylor responses included. No attribution of attackers stated. Australian spelling. image_query names no person.",
+  "created_at": "2026-12-11T12:00:00+10:00",
+  "run": "2026-12-11-1200"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-11-asx-slides-wall-street-rout-ai-fears",
+  "title": "ASX slides 1.7 per cent as Wall Street rout and AI fears hit miners",
+  "slug": "asx-slides-wall-street-rout-ai-fears",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "asx 200",
+    "wall street",
+    "gold",
+    "australian dollar",
+    "bhp",
+    "ingenia communities"
+  ],
+  "image_query": [
+    "Australian Securities Exchange Sydney",
+    "Bridge Street Sydney",
+    "stock market ticker board"
+  ],
+  "excerpt": "Australian shares fell sharply on Friday after a heavy US sell-off driven by AI funding worries and bets on more Fed rate rises.",
+  "content_html": "<p>Australian shares fell sharply at the open on Friday, with miners, gold producers and the big banks leading a broad retreat after Wall Street suffered one of its worst days in months on worries about funding for artificial intelligence projects and the prospect of further US rate rises.</p><h2>What happened</h2><p>The S&amp;P/ASX 200 lost 149.9 points, or 1.7 per cent, to 8,946.6 in early trade, according to The Sydney Morning Herald. Ten of the 11 sectors were lower, with only utilities in positive territory. By about 10.15am AEDT, just 24 stocks in the index were higher, Market Index reported, among them defensive names such as Telstra, Woolworths and Transurban.</p><p>Resources stocks bore the brunt. BHP dropped more than 3 per cent, Rio Tinto fell 2.9 per cent and Fortescue 2.5 per cent. Gold miners Northern Star and Evolution Mining were down by about 4 to 4.5 per cent as the bullion price slid more than 3 per cent overnight to around US$3,700 an ounce.</p><p>The four major banks lost between 1.3 and 1.7 per cent, the Herald reported. Technology stocks including NEXTDC, WiseTech and Xero also fell.</p><p>The biggest single fall came from Ingenia Communities, which dropped more than 20 per cent to $3.47 after suitor AVID Property Group said it would not put forward a binding takeover offer before a court hearing next Tuesday on Ingenia's planned deal with Peet.</p><h2>Why it matters</h2><p>Overnight in New York, the S&amp;P 500 fell 2.9 per cent, the Nasdaq 3 per cent and the Dow Jones Industrial Average 3.1 per cent, a loss of 1,586 points. Chipmaker Nvidia shed 5.5 per cent, while AMD and Intel each lost about 7 per cent.</p><p>Two forces drove the selling. The first was renewed anxiety about how the AI building boom will be paid for, after data centre developer Nscale paused construction of a West Virginia site while it looks for financing. The second was the US Federal Reserve's decision this week to raise its benchmark rate by a quarter of a percentage point to a range of 4 to 4.25 per cent, with officials pointing to two more increases next year. US consumer prices rose 3.7 per cent in the year to November.</p><p>Capital.com analyst Kyle Rodda described the US session as a bloodbath and suggested investors may be fleeing to cash over fears of a funding squeeze across the AI sector. \"The sell-off in Bitcoin may be a harbinger of other things to come,\" he said. Bitcoin fell more than 5 per cent to about US$47,300.</p><p>Treasury's mid-year budget update, released this week, had already flagged growing sharemarket risks, pointing to how heavily recent gains have been concentrated in a handful of large US technology companies, the ABC reported.</p><h2>What it means for you</h2><p>Most Australians hold shares indirectly through superannuation, so a sharp fall in local and global markets will show up in balances, particularly in growth and high-growth options. Falls over a single day or week are common and do not by themselves indicate longer-term performance.</p><p>The Australian dollar slid to about 65 US cents as the greenback posted its biggest one-day rise since May 2025. A weaker dollar makes overseas travel and imported goods more expensive, while lifting the value of Australian exports priced in US dollars.</p><p>For borrowers, the Reserve Bank left the cash rate on hold this week. Higher US rates and a softer local currency are among the factors the central bank weighs when setting policy.</p><h2>What's next</h2><p>Investors will watch whether the US selling continues into next week and how markets price the Fed's next meeting in January. Locally, Ingenia shareholders face Tuesday's court hearing on the Peet scheme, while the series of cyber attacks on Australian companies remains a concern for affected businesses.</p>",
+  "sources": [
+    {
+      "name": "The Sydney Morning Herald (via Kiosk) — ASX tumbles after Wall Street plunge; $A slumps",
+      "url": "https://kiosknews.app/article/cba5fd2416096d2a"
+    },
+    {
+      "name": "Market Index — ASX 200 Live Today, Friday 11 December",
+      "url": "https://www.marketindex.com.au/news/asx-200-live-today-friday-11th-december"
+    },
+    {
+      "name": "ABC News — Markets live updates, Friday 11 December",
+      "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+    },
+    {
+      "name": "Ingenia Communities ASX announcement (via Kalkine Media) — AVID notice",
+      "url": "https://kalkinemedia.com/au/news/announcements/ingenia-communities-receives-avid-notice-withdrawing-560-per-security-binding-offer-commitment"
+    },
+    {
+      "name": "Finimize — Ingenia's AVID bid fades",
+      "url": "https://finimize.com/content/ingenias-avid-bid-fades-as-discovery-tables-au109-billion-offer"
+    }
+  ],
+  "editor_notes": "Intraday story (written ~11.45am AEST); index level and opening fall from SMH, cross-checked with Market Index (138-point fall flagged pre-open) and Daily Guardian/Reuters wire headline (-1.7%). Stock moves checked across SMH and Market Index; where they differed (BHP -3.5/-3.8, Evolution -4.4/-4.5) rounded conservatively. Bank figures single-source so attributed to the Herald. Ingenia -20.8% to $3.47 from Market Index; AVID not bidding before 15 Dec court date via Market Index and Finimize, Peet second court date 15 Dec via ASX announcement. Wall Street figures SMH and Market Index agree (ABC early figures were futures-time, not used). Nscale pause, Fed hike to 4.00-4.25% and two more hikes, CPI 3.7% via SMH and Market Index. Gold ~US$3,700 consistent with ABC (3,712) and MI (3,683). AUD ~65c via SMH (65.04) and ABC (65.12). Treasury MYEFO warning attributed to ABC (MYEFO itself covered 8 Dec; mentioned as context only). Fed hike covered 10 Dec; this story is the market reaction. One quote (Rodda, 14 words, attributed). No advice or forecasts as fact. Australian spelling. image_query names no person.",
+  "created_at": "2026-12-11T12:00:00+10:00",
+  "run": "2026-12-11-1200"
+}
