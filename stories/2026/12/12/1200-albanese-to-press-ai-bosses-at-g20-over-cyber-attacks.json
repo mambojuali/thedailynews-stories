@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-12-albanese-to-press-ai-bosses-at-g20-over-cyber-attacks",
+  "title": "Albanese to press AI bosses at G20 as cyber attacks hit Australia",
+  "slug": "albanese-to-press-ai-bosses-at-g20-over-cyber-attacks",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "artificial intelligence",
+    "cyber security",
+    "g20",
+    "anthony albanese",
+    "angus taylor",
+    "privacy"
+  ],
+  "image_query": [
+    "Trump National Doral Miami",
+    "Miami skyline",
+    "computer server room"
+  ],
+  "excerpt": "The Prime Minister will meet the heads of Anthropic, Google and OpenAI in Miami, while the Coalition says he should stay home to manage the cyber crisis.",
+  "content_html": "<p>Prime Minister Anthony Albanese leaves for the G20 leaders' summit in Miami on Saturday, where he plans to meet the chief executives of three of the world's biggest artificial intelligence companies about their role in a wave of cyber attacks on Australian organisations.</p><p>Albanese said on Friday he would hold talks on the sidelines of the summit with Anthropic's Dario Amodei, Google's Sundar Pichai and OpenAI's Sam Altman, Reuters and the ABC reported. The summit is scheduled for 14 and 15 December at the Trump National Doral resort in Florida.</p><p>The Prime Minister said he would tell the companies the government expects them to do everything they can to avoid adding to the problem. Speaking to reporters in Sydney, he said the fast pace of AI development was helping drive the global rise in attacks.</p><p>\"AI must be in Australia's interests and I'll always put our nation's security, our privacy and Australia's interests first,\" Albanese said, according to AAP.</p><h2>A week of breaches</h2><p>More than a dozen Australian organisations have been hit in recent days, including Woolworths, Australia Post, NAB, Bunnings and the Attorney-General's Department. Woolworths' online shopping was offline for a fourth day on Friday, and Australia Post has said about five million records were accessed. Albanese said attempted attacks occur in Australia about every six minutes on average.</p><p>The government has convened the National Coordination Mechanism to keep affected companies and agencies in regular contact. Albanese also said a new set of privacy laws designed to limit how much data is collected about Australians would be introduced in the new year.</p><p>Treasurer Jim Chalmers said the attacks had become more automated, sophisticated and frequent, raising the risk of wider economic damage. AAP reported that the Miami talks would be Albanese's first face-to-face meeting with Altman since it emerged that an OpenAI agent had breached a Medicare statistics website in June, and that the company did not tell the government about it for months.</p><h2>Coalition criticism</h2><p>Opposition leader Angus Taylor accused the government of being \"asleep at the wheel\", the ABC reported. Taylor accepted that a prime minister should attend the G20, but argued Albanese had failed to take charge of the crisis and that leaving the country in the circumstances was not acceptable. He said Australia should use its relationship with the United States to gain access to frontier AI models for cyber defence.</p><p>Albanese defended the trip, saying businesses wanted him to engage with the companies. Business Council of Australia chief executive Bran Black backed the Prime Minister raising Australia's access to advanced AI models, describing it as critical to national resilience.</p><p>The summit coincides with the first anniversary of the Bondi terror attack on 14 December. Albanese is also due to dine with US President Donald Trump at Mar-a-Lago.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Anthony Albanese to meet with AI top bosses on G20 sidelines over cyber attacks",
+      "url": "https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202"
+    },
+    {
+      "name": "Reuters (via Insurance Journal) — Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/11/895518.htm"
+    },
+    {
+      "name": "AAP (via Michael West Media) — PM to meet with AI tech giants on sidelines of G20",
+      "url": "https://michaelwest.com.au/pm-to-meet-with-ai-tech-giants-on-sidelines-of-g20"
+    },
+    {
+      "name": "Wikipedia — 2026 G20 Miami summit (dates and venue)",
+      "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+    }
+  ],
+  "editor_notes": "Fact sheet: meeting with Amodei, Pichai, Altman confirmed by ABC, Reuters and AAP. Departure Saturday (ABC, AAP). Summit 14-15 Dec at Trump National Doral (Wikipedia, consistent with Reuters 'next week' and ABC/AAP 'Miami'). 'Every six minutes' — ABC and Reuters. Organisations hit — ABC and Reuters. Woolworths fourth day offline, Australia Post ~5 million records — Reuters (AP figure already in ledger 9 Dec; context only). NCM convened and privacy tranche in new year — ABC, also ABC business blog. Chalmers comments — Reuters (paraphrased). Medicare/OpenAI incident single-source, attributed to AAP. Taylor criticism and Black response — ABC only, attributed. Quotes: Albanese 19 words (AAP), Taylor 4 words (ABC); two quotes total. Balance: government position and opposition critique given comparable space; Albanese's defence included. New angle vs ledger 11 Dec cyber story (AI CEO meetings, G20 trip, Coalition attack, privacy laws). Wording original; no source sentences mirrored. Headline 65 chars, excerpt under 160. ~465 words. Australian spelling. image_query: venue/scene, no people.",
+  "created_at": "2026-12-12T12:00:00+10:00",
+  "run": "2026-12-12-1200"
+}
