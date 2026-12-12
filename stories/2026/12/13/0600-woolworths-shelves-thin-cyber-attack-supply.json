@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-13-woolworths-shelves-thin-cyber-attack-supply",
+  "title": "Woolworths shelves thin out as cyber attack hits its supply chain",
+  "slug": "woolworths-shelves-thin-cyber-attack-supply",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "woolworths",
+    "cyber security",
+    "supermarkets",
+    "everyday rewards",
+    "pork"
+  ],
+  "image_query": [
+    "supermarket empty shelves",
+    "supermarket produce section Australia",
+    "distribution centre warehouse Australia"
+  ],
+  "excerpt": "Gaps are appearing on Woolworths shelves as the cyber attack slows its warehouses, while Everyday Rewards points can be used in store again.",
+  "content_html": "<p>Shoppers in several states are finding gaps on Woolworths shelves as the cyber attack on the supermarket giant spreads from its website into its warehouses and ordering systems, with pork farmers told to cut deliveries sharply less than two weeks before Christmas.</p><h2>What happened</h2><p>Woolworths shut its website and app and suspended online orders on Tuesday after detecting a further cyber incident on top of an earlier attack. Online shopping was still unavailable on Saturday, and the company has given no date for its return.</p><p>The disruption has since reached the systems Woolworths uses to order and track stock. On Friday the company said some stores in Queensland, South Australia and the Northern Territory had temporary supply gaps. By Saturday, fruit, vegetables and meat were among the products in short supply, with Victoria also hit hard, according to the ABC.</p><p>The ABC reported that the company's national distribution centre at Mulgrave in Melbourne was affected and that, according to internal documents it had seen, Melbourne's fresh food and liquor centres were running more slowly than usual. It said returning to full supply-chain capacity could take several days.</p><p>Woolworths says all of its more than 1,000 stores remain open. A spokesperson said more than 2,000 truckloads were delivered on Friday and a similar number was expected on Saturday. \"If a shelf looks thin at times, additional stock is already on the way,\" the spokesperson said.</p><h2>Why it matters</h2><p>Woolworths is Australia's largest supermarket chain, and the problems have arrived in the busiest shopping weeks of the year. The effects are now reaching suppliers. According to the ABC, Woolworths asked pork producers to cut pig deliveries by about half, and industry body Australian Pork Limited emailed members on Friday about how to cope with extra animals on farms. The organisation said putting down healthy pigs would be an absolute last resort.</p><p>The attack is one of a string of cyber incidents that have hit Australian businesses and government agencies in recent weeks. Woolworths says it is working with the Australian Signals Directorate and the National Office of Cyber Security.</p><p>Chief executive Amanda Bardwell said on Wednesday that \"there is no timeframe yet for online services to be restored\".</p><h2>What it means for you</h2><p><strong>Shoppers:</strong> In-store shopping is working as normal, with payment by card or cash at staffed and self-serve checkouts. Some fresh lines may be patchy for a few days, depending on where you live. Online orders cannot be placed, and Woolworths says most refunds for undelivered online orders have been processed. Woolworths, BIG W, Dan Murphy's and BWS gift cards cannot be bought or redeemed for now.</p><p><strong>Everyday Rewards members:</strong> From Saturday, Rewards dollars, including Bank for Christmas savings, can again be spent in store at Woolworths, Woolworths Metro, BIG W and BWS, with a minimum spend of $10. Points earned between 3pm on Tuesday and 6am on Saturday (AEDT) are not yet showing in balances and will be added once systems are back, the company says. Everyday Extra members who have not used their December 10 per cent discount can use it in store on one shop of up to $500. The Rewards app and website remain offline, and Qantas Points conversions are on hold. In an email to members, Woolworths apologised for discounts being unavailable during the holiday season.</p><p><strong>Farmers and suppliers:</strong> Pork producers face extra costs to house and feed animals they cannot sell on schedule. Suppliers of fresh produce have reported orders being disrupted during the pre-Christmas peak.</p><p><strong>Investors:</strong> The company has not given an estimate of the financial cost of the attack or the lost online sales.</p><h2>What's next</h2><p>Woolworths says stock is flowing to stores seven days a week, including to regional areas, and expects supply to improve in the coming days. The key milestones for customers are the return of online shopping and the Everyday Rewards app, and the crediting of missing points. The company has not given a date for any of them.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Woolworths hit by supply shortages as pork deliveries slashed, Everyday Rewards points return",
+      "url": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
+    },
+    {
+      "name": "ABC News — Cyber attacks live blog, 11 December (Woolworths supply gaps)",
+      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+    },
+    {
+      "name": "iTWire — Woolworths issues new statement as Rewards dollars return to the checkout",
+      "url": "https://itwire.com/business-it-news/security/woolworths-has-issued-a-new-statement-as-rewards-dollars-return-to-the-checkout-and-the-app-stays-dark"
+    },
+    {
+      "name": "Woolworths Group — An update on our online services",
+      "url": "https://www.woolworthsgroup.com.au/au/en/media/latest-news.html"
+    }
+  ],
+  "editor_notes": "Material new development since 10 Dec ledger item (online shutdown): in-store shortages, supply-chain impact, pork cut, Rewards partly restored Sat 12 Dec. Within 48h explainer window. Online shutdown Tue 8 Dec, Rewards window 3pm Tue-6am Sat, $10 minimum, Extra/$500 details, Qantas Points on hold, 2,000+ loads Fri/Sat and spokesperson quote: iTWire (Woolworths email/statement) and ABC 12 Dec. Qld/SA/NT gaps: Woolworths via ABC 11 Dec blog. Victoria, fruit/veg/meat, Mulgrave and Melbourne DCs (internal documents), several days to full capacity: ABC 12 Dec only, attributed to ABC. Pork 50% cut and APL email: ABC only, attributed; euthanasia mentioned only as APL's 'last resort' line. Stores open, payments, refunds, gift cards, ASD/NOCS: Woolworths Group update. Bardwell quote (Wed presser, via iTWire citing ABC), 10 words. Spokesperson quote 14 words. Two quotes, both attributed, under 20 words. Political comment (Albanese, Burke) left out to keep story non-partisan. No financial advice; investor line factual. Wording original. Australian spelling. image_query names no person.",
+  "created_at": "2026-12-13T06:00:00+10:00",
+  "run": "2026-12-13-0600"
+}

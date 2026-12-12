@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-13-serbia-explosives-factory-blasts-kill-11",
+  "title": "Blasts at Serbian explosives factory kill 11 and injure more than 1,600",
+  "slug": "serbia-explosives-factory-blasts-kill-11",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "serbia",
+    "belgrade",
+    "explosion",
+    "prva iskra",
+    "defence industry"
+  ],
+  "image_query": [
+    "Obrenovac Serbia",
+    "Belgrade skyline",
+    "industrial fire smoke"
+  ],
+  "excerpt": "A chain of explosions at a defence factory near Belgrade has killed 11 people and forced the evacuation of the town of Baric.",
+  "content_html": "<p>A series of powerful explosions tore through an explosives factory in the town of Baric, south-west of the Serbian capital Belgrade, early on Saturday, killing 11 people and leaving more than 1,600 seeking medical treatment, Serbian officials said.</p><p>The blasts began at about 3.30am local time at the Prva Iskra defence plant, roughly 25 to 30 kilometres from central Belgrade in the Obrenovac municipality. Several smaller detonations followed the first, and local seismologists registered a tremor.</p><p>By Saturday evening, Luka Causic, who heads the Interior Ministry's emergency management sector, said 11 deaths had been confirmed and 1,642 people had sought help, according to Euronews. Prime Minister Djuro Macut later put the number of people treated for injuries at 1,772. Officials said the figures could still change. At least one of those killed was a firefighter.</p><p>Macut declared three days of national mourning, Euronews reported.</p><h2>Town evacuated</h2><p>Authorities ordered all residents of Baric, a town of about 6,000 people, to leave, warning that fire could reach another section of the factory where more explosives were held. Belgrade city manager Miroslav Cuckovic said the fire had already spread to a neighbouring factory and several homes. Residents were also told not to drink tap water.</p><p>\"There is almost no house that is not damaged,\" Causic told public broadcaster RTS.</p><p>Belgrade's public transport operator sent about 20 buses to move firefighters into the area and carry injured people to hospital, and hospitals across the capital called in extra staff.</p><h2>Cause under investigation</h2><p>Officials have not said what caused the explosions. The factory's general manager, Stanoje Biocanin, told RTS the first detonation appeared to occur in an area where large amounts of explosives were stored, setting off a chain reaction.</p><p>The prosecutor's office for organised crime is investigating alongside police and the military. Human error, a technical fault and possible sabotage are all being examined. Defence Minister Bratislav Gasic promised a full investigation, saying \"no potential explanation will be excluded\".</p><h2>Reaction</h2><p>Aleksandar Cupic, the speaker of Serbia's parliament and acting head of state, visited the area and urged people to let emergency teams do their work. European Commission President Ursula von der Leyen said she was deeply affected by the disaster and that the European Union stood with Serbia.</p><p>Prva Iskra was founded in 1938. Serbia's defence industry sells weapons and ammunition to countries including European Union members, the United States and Israel. Belgrade says it does not export directly to either side in the war in Ukraine.</p>",
+  "sources": [
+    {
+      "name": "Euronews — At least eleven killed, more than 1,700 injured in Serbian factory blast",
+      "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+    },
+    {
+      "name": "Radio Free Europe/Radio Liberty — 11 killed, hundreds injured as powerful blasts rip through Serbian explosives factory",
+      "url": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html"
+    },
+    {
+      "name": "CBS News (with AP) — Huge blast at explosives factory in Serbia",
+      "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    },
+    {
+      "name": "ABC News (US) — Blast at Serbian explosives factory",
+      "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+    },
+    {
+      "name": "ABC7 / Associated Press — Prva Iskra Baric factory explosion near Belgrade",
+      "url": "https://abc7.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
+    }
+  ],
+  "editor_notes": "Blast early Sat 12 Dec local (~3.30am per CBS/AP; ~3.40am RTS per RFE/RL); within 24h; not in ledger. 11 confirmed dead and 1,642 sought help per Causic in Euronews (updated 17:52 CET); 11 dead also in CBS, RFE/RL, Al Jazeera, RTE headlines. 1,772 per PM Macut (Euronews). Firefighter death: ABC News US and ABC7/AP. Three days' mourning single-source, attributed to Euronews. Evacuation of ~6,000 town: CBS, ABC7/AP, Euronews. Fire spread and 20 buses: RFE/RL (Cuckovic). Water warning: ABC News US, ABC7/AP. Biocanin cause account: CBS and ABC7/AP. Investigation by organised crime prosecutor: ABC7/AP; Gasic lines: Euronews. Distance given as range (RFE/RL 25km, CBS ~30km). Earlier dated hospital/children figures left out as superseded. Two quotes, attributed, under 20 words: Causic (9 words, RFE/RL) and Gasic (5 words, Euronews). Von der Leyen paraphrased. No graphic detail, no speculation on toll; figures attributed and marked as changeable. Wording original. Australian spelling. image_query names no person. Round 2: Gasic line reworded so only the investigation pledge is attributed to him (Euronews attributes the list of possible causes to authorities generally).",
+  "created_at": "2026-12-13T06:00:00+10:00",
+  "run": "2026-12-13-0600"
+}
