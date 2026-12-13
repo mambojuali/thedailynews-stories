@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-13-germany-rallies-against-afd-state-government",
+  "title": "Tens of thousands rally in Germany against first AfD state government",
+  "slug": "germany-rallies-against-afd-state-government",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "germany",
+    "afd",
+    "saxony-anhalt",
+    "protests",
+    "friedrich merz"
+  ],
+  "image_query": [
+    "Brandenburg Gate Berlin",
+    "Landtag of Saxony-Anhalt Magdeburg",
+    "street demonstration Hamburg"
+  ],
+  "excerpt": "Protesters marched in more than 40 German cities on Saturday after the far-right AfD took control of Saxony-Anhalt, with organisers urging a party ban.",
+  "content_html": "<p>Tens of thousands of people marched in more than 40 German cities on Saturday to protest against the far-right Alternative for Germany (AfD) taking charge of a state government for the first time since World War II.</p><p>The campaign group Campact, which helped organise the rallies, put national turnout at about 130,000. Police figures were lower in some places: more than 20,000 in Hamburg and about 8,000 at the peak of the Berlin rally at the Brandenburg Gate, where Campact estimated 30,000.</p><p>Crowds also gathered in Munich, Düsseldorf, Leipzig, Stuttgart, Dortmund and Magdeburg, the capital of Saxony-Anhalt, German news agency dpa reported. Police described the protests as largely peaceful. In Hamburg, firecrackers and other objects were thrown at officers by a group of about 100 people, some masked, who stayed on after a separate youth rally; police took their details and ordered them to leave, dpa said.</p><h2>Calls for a ban</h2><p>The rallies followed Tuesday's vote in the Saxony-Anhalt state parliament that made AfD candidate Ulrich Siegmund, 36, the state's premier, three months after his party won the September state election.</p><p>The organisers' central demand is for the federal government to move to ban the AfD. “After the taboo break in Saxony-Anhalt, we stand together against the normalisation of the AfD,” Campact said, according to Al Jazeera. In Munich, a rally of 5,000 to 6,000 people backed an initiative that wants Germany's Federal Constitutional Court to examine a ban.</p><p>Chancellor Friedrich Merz has been sceptical about seeking a ban. He is waiting for a court ruling on the AfD's challenge to the domestic intelligence service's classification of its Saxony-Anhalt branch as right-wing extremist, AFP reported. Merz called for calm after Siegmund's election, according to dpa.</p><h2>The AfD's position</h2><p>The AfD rejects the extremist label. Party co-leader Alice Weidel hailed Siegmund's election on social media as “a historic moment”, and the party sees the win as a step towards national power at the 2029 federal election. Reports of Saturday's rallies did not include a response from the party.</p><p>Siegmund governs with an all-AfD cabinet and no majority in the state parliament. He has pledged a drive to deport more migrants, citizen patrols to support police, changes to how schools teach the Nazi era and an end to funding for public broadcasters, according to AFP and Al Jazeera.</p><p>Saxony-Anhalt, in Germany's east, has about two million residents. A national poll earlier this week put the AfD on 28 per cent, ahead of Merz's conservative bloc on 21 per cent, Reuters reported.</p>",
+  "sources": [
+    {
+      "name": "Al Jazeera — Tens of thousands rally against far-right AfD across Germany",
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany"
+    },
+    {
+      "name": "Asharq Al-Awsat (AFP) — Germans hold mass protests against far right",
+      "url": "https://english.aawsat.com/world/5352022-germans-hold-mass-protests-against-far-right"
+    },
+    {
+      "name": "dpa via Yahoo News — Tens of thousands protest in Germany against first AfD state premier",
+      "url": "https://www.yahoo.com/news/world/articles/tens-thousands-protest-germany-against-203325599.html"
+    },
+    {
+      "name": "Reuters via Business Day — Germany's Merz: AfD state win a rupture but democracy strong",
+      "url": "https://www.businessday.co.za/world/international-companies/2026-12-08-germanys-merz-afd-state-win-a-rupture-but-democracy-strong/"
+    },
+    {
+      "name": "Al Jazeera — Germany's AfD to lead first far-right state government since World War II",
+      "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+    }
+  ],
+  "created_at": "2026-12-13T12:00:00+10:00",
+  "run": "2026-12-13-1200",
+  "editor_notes": "Scout 1200: World slot. Rallies Sat 12 Dec (Europe), within 24h. Material new development since 9 Dec 1700 Siegmund story (nationwide protests, ban campaign). 130,000/40+ cities: Campact via AFP, Al Jazeera, dpa. Hamburg: AFP 'more than 20,000', dpa ~25,000 police - used 'more than 20,000'. Berlin 8,000 police / 30,000 Campact: dpa (AFP 8,000). Other cities, Munich 'Pruf' rally, Hamburg incident, Merz calm: dpa, attributed. Merz ban scepticism and court case: AFP and Al Jazeera. Siegmund pledges: AFP ('remigration offensive') and Al Jazeera ('deportation offensive') differ in wording - paraphrased as drive to deport more migrants. Balance: AfD rejection of extremist label, Weidel 'historic moment', 2029 ambition, poll 28/21 (Reuters) carried from sourced 9 Dec story (Reuters/Al Jazeera). No AfD response to rallies reported - stated. Two quotes (Campact 15 words via Al Jazeera; Weidel 3 words). Protester names omitted. Round 1 fixes: Hamburg incident reworded to match dpa's passive account; Weidel line no longer attributed to Reuters specifically. Headline 69 chars, excerpt 151, wording original, Australian spelling, image_query names no person."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-13-commbank-outage-technical-not-cyber",
+  "title": "CommBank says Saturday app outage was technical, not a cyber attack",
+  "slug": "commbank-outage-technical-not-cyber",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "commonwealth bank",
+    "banking outage",
+    "netbank",
+    "cyber security",
+    "nab"
+  ],
+  "image_query": [
+    "Commonwealth Bank branch",
+    "Commonwealth Bank Place Sydney",
+    "mobile banking smartphone"
+  ],
+  "excerpt": "Commonwealth Bank customers were locked out of the app and NetBank on Saturday evening, but the bank says the fault was not a cyber incident.",
+  "content_html": "<p>Commonwealth Bank customers were locked out of the CommBank app and NetBank for part of Saturday evening, with the bank later saying the fault was a technical problem and not a cyber attack.</p><p>Customers began reporting trouble logging in on Saturday, 12 December. Outage tracking site Downdetector had logged more than 3,000 reports by about 6pm, NCA NewsWire reported. Some people trying to sign in were shown an error message telling them something had gone wrong and asking them to try again later.</p><p>In a service update at 6.30pm AEDT, the bank said the app and NetBank were intermittently unavailable for some customers and that it was working urgently on a fix. Card payments, online payments and ATMs kept working, it said.</p><p>At 7.45pm AEDT the bank declared the problem resolved. “This was a technical issue and was not related to a cyber incident,” the bank said in its update. Earlier in the evening, a spokesperson had said there was no sign the disruption was linked to a cyber incident, according to the ABC.</p><h2>Some customers must re-register</h2><p>CBA says customers who still cannot log in need to re-register their device through the app. That requires their client number, their password and a NetCode, a one-time code the bank sends by text message.</p><p>The bank has not said what caused the fault or how many customers were affected.</p><h2>A tense week for online services</h2><p>The outage came days after a wave of digital disruption hit Australian businesses. On Wednesday, a distributed denial-of-service attack, which floods systems with traffic, disrupted NAB's internet banking and mobile app. There was no evidence that customer accounts or data had been compromised, according to Reuters.</p><p>Woolworths, Australia Post and Bunnings are among the companies that have reported cyber incidents since early December. Woolworths shut its online shopping and loyalty services on 8 December after detecting further intrusions into its systems, while Australia Post has said the personal details of nearly five million customers were exposed, according to Reuters.</p><h2>Not the first fault</h2><p>Saturday's disruption is not the bank's first in recent memory. In October 2025, CBA fixed a separate fault that had affected payments, online access and ATMs, the ABC reported at the time.</p><p>In the message shown to customers during Saturday's outage, the bank said it was experiencing technical difficulties and directed people to call it on 13 2221, NCA NewsWire reported.</p>",
+  "sources": [
+    {
+      "name": "Commonwealth Bank — Service updates (12 December 2026, 7.45pm)",
+      "url": "https://www.commbank.com.au/support/service-updates.html"
+    },
+    {
+      "name": "ABC News — Commonwealth Bank says an issue with its internet banking is resolved, not a cyber incident",
+      "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"
+    },
+    {
+      "name": "NCA NewsWire via Yahoo News Australia — Major Aus bank hit by outage",
+      "url": "https://au.news.yahoo.com/major-aus-bank-hit-outage-073038672.html"
+    },
+    {
+      "name": "ABC News — Commonwealth Bank fixes 'issue' affecting payments, online access and ATMs (October 2025)",
+      "url": "https://www.abc.net.au/news/2025-10-02/commonwealth-bank-commbank-outage-app-payments-atms/105844224"
+    },
+    {
+      "name": "Reuters via Business Reporter — Factbox: Australian cyber breaches mount in 2026",
+      "url": "https://www.business-reporter.co.uk/news/factbox-australian-cyber-breaches-mount-15769"
+    }
+  ],
+  "created_at": "2026-12-13T12:00:00+10:00",
+  "run": "2026-12-13-1200",
+  "editor_notes": "Scout 1200: Technology slot. Outage Sat 12 Dec evening, within 24h; not in ledger (NAB DDoS 9 Dec covered separately, used only as context). Times (6.30pm update, 7.45pm resolved, AEDT) and quote: CBA service-updates page and ABC 12 Dec. Card/ATM/online payments working: CBA, ABC, NCA NewsWire. Downdetector 3,000+ by ~6pm and error-message wording/13 2221: NCA NewsWire only, attributed. Spokesperson 'no indication' line: ABC, attributed. Re-registration steps: CBA page. Cause and customer numbers not disclosed (stated). NAB DDoS, Woolworths 8 Dec shutdown, Australia Post ~5m customers, Bunnings: Reuters factbox, attributed. Oct 2025 outage: ABC archive. One quote (13 words), attributed. Round 1 fixes: cut unsourced social-media sentence and interpretive line about the bank's motive; NAB 'no evidence' line attributed to Reuters rather than NAB. Headline 67 chars, excerpt 141, wording original, Australian spelling, image_query names no person."
+}
