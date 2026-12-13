@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-13-middlesbrough-top-championship-wolves-held",
+  "title": "Middlesbrough go top of the Championship as Millwall hold Wolves",
+  "slug": "middlesbrough-top-championship-wolves-held",
+  "format": "wire",
+  "category": "Sports",
+  "tags": [
+    "efl championship",
+    "middlesbrough",
+    "wolverhampton wanderers",
+    "stoke city",
+    "promotion race"
+  ],
+  "image_query": [
+    "Deepdale stadium Preston",
+    "Molineux Stadium Wolverhampton",
+    "Riverside Stadium Middlesbrough"
+  ],
+  "excerpt": "Boro won 3-1 at Preston to reclaim first place, while Wolves drew 1-1 with Millwall and Stoke beat West Brom to sit a point off the lead.",
+  "content_html": "<p>Middlesbrough have returned to the top of the EFL Championship after a 3-1 win at Preston North End on Saturday, UK time, as leaders Wolverhampton Wanderers were held to a 1-1 draw by Millwall at Molineux.</p><p>The results leave the two clubs level on 42 points after 21 matches each, with Middlesbrough in front on goals. Stoke City are a point further back in third after beating West Bromwich Albion 1-0.</p><h2>Boro cope without top scorer</h2><p>Kim Hellberg's side played at Deepdale without leading scorer Will Lankshear, who was injured in midweek and is expected to be out for the rest of December.</p><p>Leo Castledine put the visitors ahead midway through the first half, finishing at the far post from a Callum Brittain pass. Amario Cozier-Duberry, a 21-year-old on loan from Brighton and Hove Albion, doubled the lead early in the second half with a low shot into the corner.</p><p>Thierry Small pulled one back for Preston just before the hour, but substitute Ashley Phillips sealed the points late in the game after being set up by Cozier-Duberry.</p><p>Hellberg singled out the on-loan winger after the match. “He is a top person and top player to work with,” he said.</p><p>Preston manager Graham Alexander said the loss was his side's third match in seven days. Preston remain at the bottom of the table.</p><h2>Wolves stretch unbeaten run but slip to second</h2><p>At Molineux, Fer Lopez gave Wolves the lead in the 56th minute with a first-time strike from the edge of the area, his eighth league goal of the season.</p><p>The advantage lasted two minutes. Mark Sykes headed in from Millwall's first corner of the afternoon to level the scores, and the home side could not find a winner despite having the better of the chances.</p><p>The draw stretched the Wolves unbeaten run to 12 matches, but it was the third game in a week they had failed to win. Head coach Cesar Peixoto was unhappy with the officiating, while Millwall manager Alex Neil was pleased with his side's discipline.</p><p>“It was a really hard fought point,” Neil said.</p><h2>Stoke end West Brom's run</h2><p>Ethan Galbraith scored the only goal at the bet365 Stadium after 15 minutes, turning in a low cross from Luca Bombino. The win was Stoke's fifth home victory in a row and ended West Brom's 11-match unbeaten streak.</p><p>Stoke began the day fourth, a point behind Albion, and now sit third, two points clear of them.</p><p>Stoke manager Mark Robins praised his players' resilience, while West Brom head coach James Morrison said his side had failed to make the most of their set pieces.</p>",
+  "sources": [
+    {
+      "name": "Sky Sports — Wolves 1-1 Millwall report",
+      "url": "https://www.skysports.com/football/news/13616481/wolverhampton-wanderers-1-1-millwall-wolves-lose-top-spot-after-lions-hit-back-for-a-point"
+    },
+    {
+      "name": "Sky Sports — Stoke City 1-0 West Brom report",
+      "url": "https://www.skysports.com/football/news/13616465/stoke-city-1-0-west-brom-ethan-galbraith-nets-winner-for-potters"
+    },
+    {
+      "name": "Lancashire Evening Post — Preston v Middlesbrough",
+      "url": "https://www.lep.co.uk/sport/football/preston-north-end/north-end-v-middlesbrough-9502012"
+    },
+    {
+      "name": "Yorkshire Post — Hellberg after win at Preston",
+      "url": "https://www.yorkshirepost.co.uk/sport/football/middlesbrough-fc-kim-hellberg-preston-north-end-9502303"
+    },
+    {
+      "name": "Six Towns Daily — Stoke end West Brom's unbeaten run",
+      "url": "https://www.sixtownsdaily.co.uk/stoke/galbraith-strikes-as-stoke-city-end-west-broms-11-game-unbeaten-run-and-climb-back-to-third"
+    },
+    {
+      "name": "Sky Sports — Championship table",
+      "url": "https://www.skysports.com/championship-table"
+    }
+  ],
+  "editor_notes": "Scores and scorers checked across Sky Sports, LEP, Yorkshire Post, dave.sport and Six Towns Daily. Points derived from Sky table snapshot plus results and consistent with Sky reports (Boro top on goals, level with Wolves; Stoke a point behind). Phillips goal minute differs between sources (80/85) so given as 'late'. LEP spelling 'Cozier-Duxbury' treated as typo; Yorkshire Post and dave.sport use Cozier-Duberry. Single-sourced results elsewhere (Cardiff, QPR) cut. Two quotes, both under 20 words, attributed. No betting odds. Image query venues only. Headline 63 chars, excerpt under 160, Australian spelling.",
+  "created_at": "2026-12-13T17:00:00+10:00",
+  "run": "2026-12-13-1700"
+}
