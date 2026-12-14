@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-14-monash-ivf-data-leaked-origin-afg-breaches",
+  "title": "Monash IVF patient data leaked as Origin and AFG report new breaches",
+  "slug": "monash-ivf-data-leaked-origin-afg-breaches",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "cyber security",
+    "monash ivf",
+    "origin energy",
+    "afg",
+    "data breach"
+  ],
+  "image_query": [
+    "computer server room",
+    "data centre servers",
+    "network cables server rack"
+  ],
+  "excerpt": "Stolen Monash IVF patient records have been posted online, while Origin's 1Bill unit and mortgage group AFG pulled systems offline.",
+  "content_html": "<p>Fertility provider Monash IVF says data stolen from its systems has been published online by cyber criminals, as Origin Energy and mortgage aggregator Australian Finance Group (AFG) became the latest companies to take systems offline in the run of attacks on Australian businesses.</p><p>Monash IVF told the ASX on Monday that it had secured an interim injunction from the NSW Supreme Court banning anyone from accessing, publishing, sharing or promoting the leaked material. People who know about the orders and still circulate the data could face contempt of court proceedings, the company said.</p><p>According to SmartCompany, the information was released after Monash IVF refused to pay a ransom, and reportedly includes names, contact details, dates of birth, Medicare numbers, bank details and fertility treatment records. The attackers have claimed more than 18,000 people are affected, a figure the company has not confirmed.</p><p>Chief executive Dr Victoria Atkinson apologised to patients and described the release as a serious breach of their privacy. The company said its clinics, laboratories and day hospitals were operating normally and that stored eggs, sperm, embryos and ovarian tissue had not been affected. It has asked media outlets and online platforms not to access or link to the data.</p><h2>Origin and AFG take systems offline</h2><p>Origin said on Monday that its bill management subsidiary 1Bill had found unauthorised access to its customer systems during security testing. 1Bill's systems were shut down as a precaution, and Origin has notified the Australian Cyber Security Centre and will engage the privacy commissioner. The company said it was still working out how far the access reached and whether customer information was involved.</p><p>AFG said it detected suspicious activity on its BrokerEngine loan software on Saturday 12 December and closed the platform, which is expected to stay down for the rest of the week. Its early investigation has found no sign that personal information of brokers or their clients was taken, although it cautioned this could change. AFG said it did not expect a material financial impact.</p><p>The outage reaches beyond AFG's own network. Managing director David Bailey told the company's annual meeting last month that BrokerEngine had more than 4,400 users, close to a fifth of them brokers with rival aggregators, according to The Adviser. AFG is using other loan application processes while the platform is restored.</p><h2>A widening wave</h2><p>The incidents follow attacks over the past week on Woolworths, Bunnings and David Jones, and a denial-of-service attack that disrupted National Australia Bank's digital banking. Prime Minister Anthony Albanese said after meeting artificial intelligence company chiefs at the G20 summit in Miami on Sunday that he had sought closer cooperation between the firms and Australia's security agencies, Reuters reported.</p>",
+  "sources": [
+    {
+      "name": "SmartCompany — Live update on cybersecurity incidents, 14 December",
+      "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+    },
+    {
+      "name": "ABC News — Markets live, 14 December",
+      "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+    },
+    {
+      "name": "Kalkine Media — Monash IVF ASX announcement on Supreme Court injunction",
+      "url": "https://kalkinemedia.com/au/news/announcements/monash-ivf-group-secures-supreme-court-injunction-following-online-publication-of-stolen-patient-data"
+    },
+    {
+      "name": "Insurance Business — Woolworths cyber loss and related breaches",
+      "url": "https://www.insurancebusinessmag.com/nz/news/cyber/woolworths-cyber-loss-hits-a180-million-as-insurers-notified-600917.aspx"
+    },
+    {
+      "name": "The Adviser — AFG CRM to remain offline this week",
+      "url": "https://www.theadviser.com.au/aggregator/49399-afg-crm-to-remain-offline-this-week-after-major-cyber-incident"
+    },
+    {
+      "name": "Reuters via Arab News — Albanese urges human control of AI",
+      "url": "https://www.arabnews.com/world/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-3016375"
+    }
+  ],
+  "editor_notes": "Technology wire, 1200 slot. New developments 14 Dec (Monash IVF leak + injunction ASX release; Origin 1Bill and AFG BrokerEngine disclosures) — not in ledger; distinct from 11-13 Dec cyber stories. Monash IVF injunction, contempt warning, operations and request to media: Kalkine summary of ASX release, Insurance Business, ABC live blog. Ransom refusal, data types and 18,000 claim attributed to SmartCompany/attackers and flagged unconfirmed. Atkinson's quote differs between sources ('significant violation' vs 'profoundly disturbing') so paraphrased, no direct quotes. Injunction timing differs between sources (Friday vs Monday) so not dated. Origin: SmartCompany + ABC (+ Matrix/Daily Mail, not cited). AFG: The Adviser + SmartCompany; 4,400 users attributed to The Adviser. NAB DDoS, Bunnings, David Jones and Albanese G20 meeting: Reuters, The Adviser, Inside Retail. No leaked data described beyond categories; no patients named. No quotes. Australian spelling. Headline 68 chars. Image query: objects only.",
+  "created_at": "2026-12-14T12:00:00+10:00",
+  "run": "2026-12-14-1200"
+}

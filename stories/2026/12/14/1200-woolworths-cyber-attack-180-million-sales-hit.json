@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-14-woolworths-cyber-attack-180-million-sales-hit",
+  "title": "Cyber attack wipes $180 million from Woolworths sales in six days",
+  "slug": "woolworths-cyber-attack-180-million-sales-hit",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "woolworths",
+    "cyber security",
+    "supermarkets",
+    "asx",
+    "retail"
+  ],
+  "image_query": [
+    "Woolworths supermarket Australia",
+    "supermarket shelves Australia",
+    "grocery distribution centre"
+  ],
+  "excerpt": "Woolworths says the cyber attack has cost about $180 million in sales so far, with online shopping still shut and no restoration date.",
+  "content_html": "<p>Woolworths has put the first dollar figure on the cyber attack that has disrupted its supermarkets in the lead-up to Christmas, telling the ASX on Monday the incident has cost about $180 million in sales so far and warning the bill will keep rising until its systems are back.</p><h2>What happened</h2><p>In a market update, Woolworths said group sales between 8 and 13 December were around $180 million lower than they otherwise would have been. Its Australian food business, which includes the supermarkets, accounted for about $140 million of that.</p><p>Online shopping remains closed in Australia and New Zealand, and the company said it could not yet say when it would reopen. Distribution centres and stores in both countries have been disrupted since 8 December, although stores are trading and stock is moving through the supply chain. Shortages are worst in south-east Queensland, Adelaide and metropolitan Melbourne.</p><p>There was some relief for shoppers: customers can again redeem Everyday Rewards dollars and gift cards in stores, a service that resumed on Sunday. Woolworths said it holds cyber insurance and has notified its insurers, but it did not disclose the size of the cover.</p><p>Chief executive Amanda Bardwell apologised to customers, staff and suppliers for the disruption during the busiest trading weeks of the year, and said the company was working hard to restore the systems it had taken offline after the attacks.</p><h2>Why it matters</h2><p>Woolworths is the country's largest grocer, so outages at its warehouses flow quickly to shelves in hundreds of suburbs and regional towns. The timing is especially costly. The weeks before Christmas are the most important of the year for supermarkets, and every day that online ordering stays shut pushes more shoppers toward rivals.</p><p>The company has not given an earnings estimate. JP Morgan analyst Bryan Raymond has estimated the hit to earnings at up to $18 million a week, which he described as a conservative figure, the ABC reported. Woolworths shares fell 6.6 per cent over the five trading days to Friday.</p><p>The attack is one of a string to hit Australian businesses in recent days. Bunnings, David Jones and Australia Post have also been targeted, and on Monday Origin Energy's 1Bill unit and mortgage aggregator AFG disclosed incidents of their own. New South Wales, Queensland and Western Australia have used special powers to relax limits on overnight deliveries to distribution centres so stock can move faster, according to Inside Retail.</p><h2>What it means for you</h2><p><strong>Households:</strong> Expect gaps on some shelves, particularly in south-east Queensland, Adelaide and Melbourne, and plan Christmas shopping with the knowledge that home delivery and click and collect are not available. Rewards points can be used again at the checkout. Scammers often exploit high-profile breaches, so be wary of calls, texts or emails claiming to be from Woolworths, and never hand over passwords or banking details.</p><p><strong>Investors:</strong> Woolworths has flagged further impacts on sales and earnings but has not quantified them, and has not said how much its insurance will cover. Both will be key questions when the company next updates the market.</p><p><strong>Suppliers and small business:</strong> Growers and food producers who sell through Woolworths face disrupted orders, and the company says it is shifting where it sources some key products while its systems are down.</p><h2>What's next</h2><p>Woolworths said a further hit to sales and earnings is expected until its online operations and other systems are fully restored, and it has not set a date for that. Investigations into the attacks are continuing, and the company has said it will keep the market informed. In New Zealand, Woolworths managing director Sally Copland said the company had been in touch with government agencies there but could not say more while a criminal investigation was under way, according to RNZ as cited by Insurance Business.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Markets live, 14 December",
+      "url": "https://www.abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+    },
+    {
+      "name": "Inside Retail — Cyberattack costs Woolworths $180m",
+      "url": "https://insideretail.com.au/business/cyberattack-costs-woolworths-180m-but-everyday-rewards-resume-202612"
+    },
+    {
+      "name": "Insurance Business — Woolworths cyber loss hits A$180 million",
+      "url": "https://www.insurancebusinessmag.com/nz/news/cyber/woolworths-cyber-loss-hits-a180-million-as-insurers-notified-600917.aspx"
+    },
+    {
+      "name": "SmartCompany — Live update on cybersecurity incidents, 14 December",
+      "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+    }
+  ],
+  "editor_notes": "Business explainer, 1200 slot. Material new development vs 13 Dec 0600 Woolworths supply-chain story: first quantified sales hit in 14 Dec ASX update. $180m group / $140m Australian food, 8-13 Dec, ecommerce closed AU+NZ, no timeline, further impact expected, insurers notified, worst-affected regions: ABC, Insurance Business, SmartCompany, Inside Retail agree. Copland/RNZ via Insurance Business. Rewards/gift cards resumed Sunday: Inside Retail + SmartCompany. State special powers on delivery hours: Inside Retail only, attributed. JP Morgan $18m/week estimate and 6.6% five-day share fall: ABC, attributed. Unconfirmed 14m-customer figure and dark-web sale claims omitted (single-source/unverified). Bardwell paraphrased; no direct quotes. Consumer tips are general safety, not financial advice. Australian spelling. Headline 64 chars. Image query: places/objects only.",
+  "created_at": "2026-12-14T12:00:00+10:00",
+  "run": "2026-12-14-1200"
+}
