@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-15-gansu-earthquake-kills-62",
+  "title": "Earthquake in north-west China kills 62 as rescuers battle the cold",
+  "slug": "gansu-earthquake-kills-62",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "china",
+    "gansu",
+    "earthquake",
+    "ningxia",
+    "natural disasters"
+  ],
+  "image_query": [
+    "Gansu province mountain village winter",
+    "Loess Plateau Gansu",
+    "earthquake damaged building rubble snow"
+  ],
+  "excerpt": "A magnitude 5.8 quake in China's Gansu province has killed 62 people and injured more than 120, with rescuers working in sub-zero temperatures.",
+  "content_html": "<p>At least 62 people have died after a shallow earthquake hit Huining County in China's north-western Gansu province early on Monday, Chinese state media reported.</p><p>The quake struck at 5.13am local time (8.13am AEDT) at a depth of about 10 kilometres. The China Earthquake Networks Centre measured it at magnitude 5.8, while the US Geological Survey put it at 5.4.</p><p>Xinhua said on Monday evening that 60 of the dead were in Gansu and two were in Xiji County, in the neighbouring Ningxia Hui Autonomous Region. Gansu authorities reported 124 people injured, 12 of them seriously. All but one of the injured had been admitted to hospital, and Xinhua said one patient was being moved to a larger provincial-level hospital for treatment.</p><p>Gansu was also sending more than 2,900 relief items to the worst-hit areas, the agency said.</p><h2>Rescue in freezing conditions</h2><p>Footage shown by state broadcaster CCTV showed whole buildings reduced to rubble, partly covered by snow. Earlier in the day, CCTV said crews were looking for 41 people thought to be trapped. It was not clear how many had since been found.</p><p>The temperature in the area was about minus 3 degrees at midday, according to The Associated Press. Gansu has sent more than 1,000 rescue workers, and Xinhua said a national team of more than 900, with 202 vehicles and 26 search dogs, was also heading to the region.</p><p>Crews were also working to clear roads to villages cut off by collapsed buildings and landslides, the ABC reported.</p><p>China's Ministry of Emergency Management and the State Council's earthquake relief headquarters lifted their response from level three to level two, the second-highest tier, and sent a work team to the area. Winter tents, stoves and heavy coats were being trucked to Gansu and Ningxia, according to Xinhua.</p><h2>Xi orders all-out search</h2><p>President Xi Jinping, who is in Miami for the G20 summit, told authorities to carry out a thorough search and to keep casualties as low as possible, CCTV reported. He said people affected by the disaster must be &ldquo;kept warm in the cold weather&rdquo;.</p><h2>Second deadly winter quake in three years</h2><p>Monday's disaster comes almost exactly three years after a December 2023 earthquake in Gansu and neighbouring Qinghai province killed more than 120 people, according to The Associated Press.</p>",
+  "sources": [
+    {
+      "name": "Xinhua — Death toll rises to 62 after 5.8-magnitude quake in northwest China",
+      "url": "https://english.news.cn/20261214/de4912a55af64d4f95aeef61be1bbcd8/c.html"
+    },
+    {
+      "name": "ABC News — Magnitude-5.8 earthquake kills dozens in north-west China",
+      "url": "https://www.abc.net.au/news/2026-12-14/earthquake-in-china-kills-more-than-30-people/107497062"
+    },
+    {
+      "name": "The Associated Press (via Yahoo News) — Earthquake in northwestern China kills dozens",
+      "url": "https://www.yahoo.com/news/world/articles/earthquake-northwestern-china-kills-more-031751350.html"
+    },
+    {
+      "name": "The Associated Press (via ABC News US) — Strong earthquake in northwest China",
+      "url": "https://abcnews.com/US/wireStory/strong-earthquake-northwest-china-killed-37-injured-88-138895296"
+    }
+  ],
+  "editor_notes": "Editor round 1: removed unsourced lines on Gansu building materials and 2023 tent numbers; replaced with AP-sourced 2023 toll. Round 2: cut an unsourced line comparing 2023 conditions; added Xinhua hospital and relief-item details. Pass. Facts checked against Xinhua (62 dead: 60 Gansu, 2 Ningxia; 124 injured in Gansu, 12 serious; response raised to Level II), AP (USGS 5.4, minus 3C, 41 believed trapped per CCTV earlier, relief supplies, 2023 quake toll) and ABC (time, depth, rescue deployment, roads blocked). Toll is the official Xinhua figure as of about 5.20pm local time 14 December; earlier reports of 37 and 61 superseded. One quote (Xi via CCTV, 6 words), attributed. No mirrored sentences. No victims named. Headline 67 chars, excerpt under 160, 350-500 words, Australian spelling. image_query: places/scenes only.",
+  "created_at": "2026-12-15T06:00:00+10:00",
+  "run": "2026-12-15-0600"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-15-apa-raises-1-2-billion-gas-turbines",
+  "title": "APA taps investors for $1.2 billion to lock in scarce gas turbines",
+  "slug": "apa-raises-1-2-billion-gas-turbines",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "apa group",
+    "gas",
+    "energy transition",
+    "equity raising",
+    "asx"
+  ],
+  "image_query": [
+    "gas turbine power station Australia",
+    "gas fired power station",
+    "natural gas pipeline Australia"
+  ],
+  "excerpt": "Pipeline owner APA is raising $1.2 billion to buy eight gas turbines and fund a $6 billion power generation pipeline. Here's what it means.",
+  "content_html": "<p>Gas pipeline owner APA Group is asking investors for $1.2 billion to pay for eight gas turbines and a larger push into building power stations, as Australia hunts for backup generation to replace retiring coal plants.</p><h2>What happened</h2><p>APA paused trading in its securities on Monday while it sought about $1.1 billion from institutional investors in a fully underwritten placement. New securities are being offered at $10.60, a 7.8 per cent discount to Friday's closing price of $11.50. The placement adds about 103.8 million securities, roughly 7.8 per cent of those already on issue.</p><p>A further $100 million is being sought from retail holders through a security purchase plan, which is not underwritten.</p><p>The company has turned an earlier reservation with Omterra, the business formerly known as Siemens Energy, into a firm supply deal for eight turbines with about 450 megawatts of combined capacity. They are due to arrive in 2028 and 2029, and APA still owes $684 million on them before delivery.</p><p>APA also cancelled a separate turbine reservation with another supplier, taking a $67 million write-off that it will leave out of its underlying earnings for the 2027 financial year.</p><h2>Why it matters</h2><p>Gas turbines are in short supply worldwide. Chief executive Adam Watson told AAP the machines are heavily oversubscribed and that rival developers are stuck on waiting lists. He said the deal cuts about three years off a typical wait of around five years.</p><p>The Australian Energy Market Operator expects the country to need 14 gigawatts of flexible gas-fired generation by 2050 to back up wind and solar as coal stations close. &ldquo;Time is getting away from us,&rdquo; Watson told AAP.</p><p>APA says its pipeline of potential projects has grown to about $6 billion, from about $3.5 billion, and the raise is sized to fund all of it. That includes 12 possible generation sites across Queensland, New South Wales, Victoria, South Australia and Western Australia. Likely customers include energy retailers, miners on remote grids and, increasingly, data centres. One potential customer has signed an agreement covering solar, wind, batteries and gas, though APA said this is not a binding commitment to buy power.</p><p>The company is targeting returns of at least 1.5 percentage points above its after-tax cost of capital on the new projects. S&amp;P Global Ratings analyst Jimmy Ly told AAP the plans &ldquo;will not materially increase its existing business risk&rdquo;, but said long-term contracts with financially strong customers would be key.</p><h2>What it means for you</h2><p><strong>Existing APA investors:</strong> the placement will dilute holders who do not take part. Eligible holders on the register at 7pm AEDT on 11 December can apply for up to $30,000 of new securities under the purchase plan, with no brokerage. The price will be the lower of the placement price minus the upcoming interim distribution, or a 2 per cent discount to the five-day volume-weighted average price before the offer closes. Plan securities will not receive the interim distribution, while placement securities will. APA may scale back applications if demand passes $100 million.</p><p><strong>Households and businesses:</strong> the market operator has said Australia will need a lot more flexible gas generation to keep supply reliable as coal stations close. APA is betting it can build part of that, under long-term contracts with retailers and large energy users.</p><p>APA reconfirmed its earnings and distribution guidance for the 2027 financial year. This is not financial advice; investors should read the offer booklet before deciding.</p><h2>What's next</h2><p>APA expected to confirm the result of the placement and resume trading on Tuesday, with new securities issued on 18 December. The purchase plan opens on 21 December and closes at 5pm AEDT on 22 January. Securities trade without the interim distribution from 30 December.</p>",
+  "sources": [
+    {
+      "name": "APA Group — ASX and media release: $1.2 billion equity raise",
+      "url": "https://www.apa.com.au/news/asx-and-media-releases/apa-advances-contracted-power-generation-growth-strategy-procures-long-lead-turbines-and-launches-12-billion-equity-raise"
+    },
+    {
+      "name": "AAP — Gas pipeline group raising funds to fast-track turbines",
+      "url": "https://aapnews.aap.com.au/news/gas-pipeline-group-raising-funds-to-fast-track-turbines"
+    },
+    {
+      "name": "ShareCafe — APA Group advances power generation strategy with $1.2 billion equity raise",
+      "url": "https://www.sharecafe.com.au/2026/12/14/apa-group-advances-power-generation-strategy-with-1-2-billion-equity-raise/"
+    }
+  ],
+  "editor_notes": "Editor round 1: removed unsourced claim about power bills; household line now attributed to AEMO via AAP. Round 2: pass. Numbers checked against APA's ASX release (placement ~$1.1b at $10.60, 7.8% discount to $11.50, ~103.8m securities; SPP ~$100m, $30,000 cap, price formula; 8 Omterra OGT-800 turbines ~450MW, delivery 2028-29, $684m outstanding; $67m write-off; pipeline ~$3.5b to ~$6b; 12 sites; 150bp above post-tax WACC; FY27 guidance reconfirmed; timetable). Sources disagree on prior pipeline: AAP says $4.5b, APA release says ~$3.5b; used primary source. AEMO 14GW and wait-time claims attributed to AAP/Watson. Two quotes (Watson 6 words, S&P's Ly 8 words), both attributed to AAP. Placement result not yet announced at time of writing; framed as expected. No advice given; disclaimer included. Headline 66 chars, excerpt under 160, 600-800 words, Australian spelling. image_query: objects/places only.",
+  "created_at": "2026-12-15T06:00:00+10:00",
+  "run": "2026-12-15-0600"
+}
