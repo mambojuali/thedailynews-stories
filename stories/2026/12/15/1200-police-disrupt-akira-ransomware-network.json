@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-15-police-disrupt-akira-ransomware-network",
+  "title": "Police take down Akira ransomware network blamed for 12,000 attacks",
+  "slug": "police-disrupt-akira-ransomware-network",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "cyber security",
+    "ransomware",
+    "akira",
+    "europol",
+    "fbi"
+  ],
+  "image_query": [
+    "computer server room",
+    "data centre servers",
+    "network cables server rack"
+  ],
+  "excerpt": "Police in 12 countries have seized more than 300 servers used by the Akira ransomware gang, which is linked to about 12,000 victims.",
+  "content_html": "<p>Police and prosecutors from 12 countries have dismantled much of the infrastructure behind Akira, one of the world's most prolific ransomware gangs, seizing or disrupting more than 300 servers and web domains and arresting a suspect in Romania.</p><p>The action took place on 9 December and was announced on Monday by Europol, the UK's National Crime Agency and the US Justice Department, which named it Operation Dystopia. Investigators also made forensic copies of more than 750 servers and seized over €3 million in cryptocurrency and cash.</p><p>The man arrested in Romania is suspected of supplying so-called bulletproof hosting, a service that keeps criminal websites online despite complaints, to Akira and other cyber crime groups. US news site The Record reported he is a Ukrainian national. He has not been publicly named.</p><h2>A gang with thousands of victims</h2><p>Akira first appeared in 2023. Europol says it has been tied to roughly 12,000 businesses and institutions and has extorted an estimated €355 million worldwide, about €224 million of it since September 2025. The FBI estimates US victims alone have paid close to US$400 million.</p><p>The group steals data, locks victims' systems and then demands payment to restore access and keep the files private. The National Crime Agency said some companies had collapsed under the pressure. Europol said fewer than one in five victims had reported attacks to police.</p><p>Countries taking part included the United States, United Kingdom, Japan, Singapore, Germany, France, the Netherlands and Switzerland. Australia was not among the partners listed by the US Justice Department. British police used new powers for the first time to force service providers to suspend internet addresses the gang relied on, Reuters reported.</p><p>US Assistant Attorney-General Tysen Duva said &ldquo;neither sophisticated technology nor foreign borders will shield them from disruption and accountability.&rdquo;</p><h2>Other arrests</h2><p>In a separate operation, German police took down leak sites used by the Chaos ransomware group, while Ukrainian police searched 70 locations and arrested four people, according to security publication Help Net Security.</p><p>Closer to home, New Zealand Police said a suspected operator of the KAZU group had been arrested in Morocco. KAZU claimed responsibility for a December 2025 attack on ManageMyHealth, a patient portal used in Australia and New Zealand, which affected about 100,000 current and former patients.</p><h2>Australian context</h2><p>The takedown comes as Australia deals with an unusually intense run of cyber incidents. More than 25 Australian organisations, including Woolworths, Australia Post and Bunnings, confirmed incidents in the first 10 days of December, according to technology site techAU. Authorities have not publicly linked those incidents to Akira.</p>",
+  "sources": [
+    {
+      "name": "US Department of Justice — US and foreign partners disrupt one of the world's largest ransomware networks",
+      "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+    },
+    {
+      "name": "Reuters via WHTC — International police operation disrupts Akira ransomware network",
+      "url": "https://whtc.com/2026/12/14/international-police-operation-disrupts-akira-ransomware-network-uk-police-say/"
+    },
+    {
+      "name": "The Record — International law enforcement takes down Akira ransomware gang",
+      "url": "https://therecord.media/akira-ransomware-takedown"
+    },
+    {
+      "name": "Help Net Security — Police disrupt over 300 servers and domains used by Akira",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/"
+    },
+    {
+      "name": "The Hacker News — Police seize over 300 servers and domains in Akira takedown",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    },
+    {
+      "name": "techAU — Australia's worst cyber month on record",
+      "url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/"
+    },
+    {
+      "name": "iTnews — Morocco arrests suspected KAZU operator over ManageMyHealth breach",
+      "url": "https://www.itnews.com.au/"
+    }
+  ],
+  "editor_notes": "Technology wire, 1200 slot. Announced Mon 14 Dec (Europe/US); new topic, not in ledger (ledger cyber stories cover Australian breaches, not Akira). Op date 9 Dec, 300+ servers/domains, 750+ imaged, EUR3m+ seized, one Romania arrest (bulletproof hosting): DOJ, Reuters, Help Net, Hacker News, The Record. Ukrainian nationality attributed to The Record only. 12,000 victims and EUR355m/EUR224m: Europol via Help Net, Hacker News, Reuters. US$400m: DOJ/FBI + The Record. Partner list from DOJ release; Australia not listed (stated as fact from DOJ list). UK new powers attributed to Reuters. Chaos/Ukraine arrests attributed to Help Net (single source). KAZU/ManageMyHealth: Help Net + iTnews; 100,000 patients from Help Net. Australian wave figure attributed to techAU; explicitly no Akira link claimed. Suspect unnamed, described as suspected only. One quote (Duva, 13 words) appears in DOJ release and Reuters, attributed. Euro figures not converted to AUD to avoid rate error. No sentences mirror sources. Headline 67 chars, excerpt <160. Australian spelling. Image query objects only.",
+  "created_at": "2026-12-15T12:00:00+10:00",
+  "run": "2026-12-15-1200"
+}

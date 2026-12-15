@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-15-australian-dollar-below-65-us-cents",
+  "title": "Australian dollar slides below 65 US cents to lowest in over a year",
+  "slug": "australian-dollar-below-65-us-cents",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "australian dollar",
+    "rba",
+    "us federal reserve",
+    "interest rates",
+    "currency"
+  ],
+  "image_query": [
+    "Australian dollar banknotes",
+    "Reserve Bank of Australia building Sydney",
+    "currency exchange board"
+  ],
+  "excerpt": "The Aussie dollar has dropped below 65 US cents, its lowest in more than a year, as rate gaps and global jitters lift the greenback.",
+  "content_html": "<p>The Australian dollar has fallen below 65 US cents to its lowest level in more than a year, dragged lower by a strengthening US dollar, nervous global markets and a growing view that Australia's interest rate rises are over while America's continue.</p><h2>What happened</h2><p>The currency lost about 1 per cent overnight to trade near 64.6 US cents on Tuesday morning, according to ABC News and NewsWire. That is its weakest level in more than a year. NewsWire reported the dollar had dropped 4.76 per cent over the past month, from 67.78 US cents, and also weakened against the Chinese yuan, the British pound and the Canadian dollar.</p><p>The fall came as the US dollar climbed about 0.5 per cent against a basket of major currencies to a cyclical high, helped by hawkish remarks from St Louis Federal Reserve president Alberto Musalem, the ABC reported. Wall Street also slipped, with the S&amp;P 500 down about 0.55 per cent, and ASX 200 futures pointed to a weaker local open.</p><h2>Why it matters</h2><p>Currencies tend to follow the path of interest rates. On 8 December the Reserve Bank left the cash rate unchanged at 4.85 per cent, a unanimous decision after five increases this year took it to an 18-year high. Governor Michele Bullock said the outlook for rates was unclear, and some economists now expect the next move to be a cut. ANZ's Adam Boyton has pencilled in a reduction in June 2027, while HSBC's Paul Bloxham expects one in the third quarter of that year, the ABC reported.</p><p>The US Federal Reserve, by contrast, lifted its target range by a quarter of a percentage point to 4 to 4.25 per cent on 9 December, its second rise this year. Commonwealth Bank's Kirstina Clifton said markets were pricing roughly an 80 per cent chance of another US increase in January, according to the ABC. That shift in expectations draws investors toward US dollar assets.</p><p>NewsWire pointed to other pressures too: softer expectations for Chinese demand, weaker sentiment about commodities and global growth, and firmer rate outlooks in the UK and Canada. Capital.com senior financial market analyst Kyle Rodda said &ldquo;the warning sirens in global markets continue to sound.&rdquo; He argued that investors were seeking safety and liquidity.</p><h2>What it means for you</h2><ul><li><strong>Households:</strong> A weaker dollar raises the local cost of imported goods over time. Oil is priced in US dollars, so fuel can also become dearer if the currency stays low.</li><li><strong>Travellers:</strong> Holidays in the United States and other countries whose currencies have held up cost more in Australian dollar terms, including flights and accommodation priced abroad.</li><li><strong>Exporters:</strong> Miners, farmers and education providers earn more Australian dollars for each US dollar of sales, and their products become cheaper for overseas buyers.</li><li><strong>Investors:</strong> Australians holding US shares or funds see the value of those holdings rise in local terms when the Australian dollar falls, unless the exposure is currency hedged.</li></ul><p>A lower dollar can also add to inflation through import prices, an issue for a Reserve Bank that expects inflation to stay above 3 per cent for most of 2027 before returning to the top of its 2 to 3 per cent target band late that year.</p><h2>What's next</h2><p>Traders will watch a speech by New York Federal Reserve president John Williams and US producer price data due at 11.30pm AEDT on Tuesday, the ABC reported. NAB's Rodrigo Catril said results from US software company Oracle, due after the US close, would be the next test of confidence in spending on artificial intelligence.</p><p>At home, attention turns to jobs and inflation figures ahead of the Reserve Bank's first meeting of 2027, which concludes on 9 February.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Markets live updates, 15 December",
+      "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+    },
+    {
+      "name": "Yahoo Finance Australia (NewsWire) — Aussie dollar slumps on global 'warning siren'",
+      "url": "https://au.finance.yahoo.com/news/aussie-dollar-slumps-global-warning-231502231.html"
+    },
+    {
+      "name": "Reserve Bank of Australia — Monetary policy decision, 8 December 2026",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+    },
+    {
+      "name": "ABC News — Reserve Bank leaves cash rate on hold at 4.85pc",
+      "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
+    },
+    {
+      "name": "Al Jazeera — US Federal Reserve raises interest rates in final meeting of the year",
+      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+    },
+    {
+      "name": "IBTimes Australia — Aussie dollar near one-year low after RBA hold",
+      "url": "https://www.ibtimes.com.au/australian-dollar-near-one-year-low-rba-holds-rates-1880139"
+    }
+  ],
+  "editor_notes": "Business explainer, 1200 slot. Fresh: AUD drop overnight 14-15 Dec; ledger has no AUD/RBA story in last 3 days. Level: ABC 64.58 / NewsWire 64.60 -> 'near 64.6'; 'weakest in more than a year' both sources. 4.76%/67.78 and yuan/pound/CAD attributed to NewsWire. USD +0.5%, Musalem, S&P -0.55%, futures lower, Clifton 80% January pricing, Williams speech, PPI 11.30pm Sydney time, Oracle (Catril): ABC live blog (attributed). RBA hold 4.85% unanimous 8 Dec: RBA release + ABC; five hikes/18-year high, Bullock 'unclear' (paraphrased), Boyton/Bloxham forecasts, 9 Feb meeting: ABC. Inflation outlook (above 3% most of 2027, top of band late 2027): RBA release. Fed +25bp to 4-4.25% on 9 Dec, second hike this year: Al Jazeera (consistent with Fox Business/Yahoo headlines). Household/exporter effects: standard mechanics, supported by IBTimes; general, not advice. One quote (Rodda, 9 words) attributed. Economists' forecasts attributed, not stated as fact. No financial advice. Headline 68 chars, excerpt <160. Australian spelling.",
+  "created_at": "2026-12-15T12:00:00+10:00",
+  "run": "2026-12-15-1200"
+}
