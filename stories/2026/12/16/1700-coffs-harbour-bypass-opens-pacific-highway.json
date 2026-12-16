@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-16-coffs-harbour-bypass-opens-pacific-highway",
+  "title": "Coffs Harbour bypass opens, finishing Pacific Highway upgrade",
+  "slug": "coffs-harbour-bypass-opens-pacific-highway",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "coffs harbour",
+    "pacific highway",
+    "infrastructure",
+    "roads",
+    "new south wales"
+  ],
+  "image_query": [
+    "Pacific Highway New South Wales",
+    "Coffs Harbour",
+    "motorway tunnel Australia"
+  ],
+  "excerpt": "The $2.2 billion Coffs Harbour bypass opens overnight, completing three decades of work to duplicate the Pacific Highway from Sydney to Brisbane.",
+  "content_html": "<p>The $2.2 billion Coffs Harbour bypass on the NSW North Coast opens to traffic overnight, completing a decades-long program to rebuild and duplicate the Pacific Highway between Sydney and Brisbane.</p><p>The 14-kilometre road was due to open late on Wednesday night or in the early hours of Thursday, 17 December, according to the federal and NSW governments.</p><h2>What drivers get</h2><p>The bypass carries the highway around the city rather than through it. It includes three tunnels, 21 bridges and three interchanges, and lets motorists skip up to 12 sets of traffic lights.</p><p>The governments say the route will save drivers up to 12 minutes. They expect about 20,000 vehicles a day to use it, taking roughly 12,500 off local streets and the Coffs Harbour city centre.</p><p>NSW senator Tim Ayres said motorists could now drive from Sydney to the Queensland border without stopping at a single traffic light.</p><p>The Commonwealth contributed $1.76 billion and the NSW government $440 million. More than 600 people worked on the project, which also included 75,000 new trees, 16 crossings for wildlife and eight kilometres of noise walls.</p><p>The old highway between the Englands Road roundabout and Korora will be renamed Solitary Islands Way. The North Coast Times reported that some work on the project will continue into 2027.</p><h2>Thirty years in the making</h2><p>The push to upgrade the highway gained pace in 1995, when then prime minister Paul Keating agreed a $1.5 billion package with the premiers of NSW and Queensland. Earlier sections included the Kempsey bypass, the Sapphire to Woolgoolga upgrade and the Tintenbar to Ewingsdale stretch, which runs through the 434-metre St Helena Tunnel.</p><p>NSW Roads Minister Jenny Aitchison called the opening a historic moment for the east coast of Australia.</p><p>Federal Infrastructure Minister Catherine King credited Labor governments for much of the planning and delivery. She described the opening as “the culmination of decades of work”.</p><p>Construction on the bypass began under the former NSW Coalition government, the North Coast Times reported. Coffs Harbour state MP Gurmesh Singh welcomed the road, saying it would ease congestion and open up opportunities for the region.</p><p>“This new road also gives long-suffering motorists a quicker, smoother and safer trip,” Singh said.</p>",
+  "sources": [
+    {
+      "name": "Transport for NSW / federal and NSW ministers — joint media release (via MediaRelease)",
+      "url": "https://mediarelease.co/au/mr03848-sydney-to-brisbane-historic-coffs-harbour-bypass-16122026.html"
+    },
+    {
+      "name": "North Coast Times — Coffs Harbour Bypass opens in time for Christmas",
+      "url": "https://nctimes.com.au/2026/12/16/coffs-harbour-bypass-opens-in-time-for-christmas/"
+    },
+    {
+      "name": "The Echo — Coffs Harbour bypass to open tomorrow",
+      "url": "https://www.echo.net.au/2026/12/coffs-harbour-bypass-to-open-tomorrow/"
+    },
+    {
+      "name": "ABC News — No traffic lights between Victoria and Queensland with bypass set to open",
+      "url": "https://www.abc.net.au/news/2026-12-16/last-pacific-highway-bypass-opens-coffs-harbour/107498588"
+    }
+  ],
+  "editor_notes": "1700 Australia slot. Not in ledger. Primary source: joint King/Aitchison release (TfNSW copy). 14 km, $2.2bn, $1.76bn/$440m, three tunnels, 21 bridges, three interchanges, up to 12 min, up to 12 sets of lights, 20,000/12,500 vehicles, 600+ workers, 75,000 trees, 16 fauna connections, 8 km noise walls, Solitary Islands Way, 1995 Keating $1.5bn package: release and The Echo match (funding split also matches; 1.76+0.44=2.2). Opening timing: release/Echo say early hours Thu 17 Dec; NC Times says Wednesday night — wording covers both. Work into 2027 and Coalition starting construction: NC Times, attributed. ABC headline confirms opening and Pacific Highway completion (body not fetched — not relied on for figures). Ayres claim paraphrased, attributed. Balance: Labor minister's credit claim (quote 6 words) paired with Coalition-start note and local MP Singh (quote 12 words). Two quotes total. No safety/crime claims. Headline 60 chars. image_query places/objects only. Tintenbar–Ewingsdale/St Helena 434 m and Aitchison paraphrase: release and The Echo.",
+  "created_at": "2026-12-16T17:00:00+10:00",
+  "run": "2026-12-16-1700"
+}
