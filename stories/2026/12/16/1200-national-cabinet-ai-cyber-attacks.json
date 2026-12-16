@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-16-national-cabinet-ai-cyber-attacks",
+  "title": "Albanese calls national cabinet on AI and cyber attacks after G20",
+  "slug": "national-cabinet-ai-cyber-attacks",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "cyber security",
+    "artificial intelligence",
+    "national cabinet",
+    "g20",
+    "anthony albanese",
+    "privacy"
+  ],
+  "image_query": [
+    "Parliament House Canberra",
+    "server room data centre",
+    "computer network cables"
+  ],
+  "excerpt": "State and territory leaders will meet next week on AI and a wave of cyber attacks that has hit more than 20 companies and several state agencies.",
+  "content_html": "<p>Prime Minister Anthony Albanese will bring state and territory leaders together at a national cabinet meeting next week to deal with artificial intelligence and a run of cyber attacks on Australian businesses and public agencies.</p><p>Albanese announced the meeting in Miami on Wednesday, Australian time, after the G20 leaders' summit, where he also met heads of major AI companies. He is due back in Australia on Thursday.</p><p>More than 20 companies have disclosed breaches over the past fortnight, among them Woolworths, Australia Post, NAB, Bunnings and David Jones, with personal details of millions of Australians exposed. A later wave late on Monday reached NSW Police, Legal Aid NSW and TAFE, and NIB's travel business has also reported an attack. Government departments in several states have been affected.</p><p>Woolworths' online shopping and Everyday Rewards services remain down, and stores in Sydney, Melbourne, south-east Queensland and South Australia have been left with gaps on the shelves.</p><h2>Guardrails, not an off switch</h2><p>Albanese said leaders would look at how AI could form part of the defence against attacks, as well as the rules the technology needs. Asked about calls to simply halt AI, he said: \"That isn't going to happen.\"</p><p>He said Australia wanted its own standards first, alongside international rules, and that the United States and China were leading the world in developing the technology. The government has said it will legislate AI standards next year.</p><p>The G20 was split on the issue. US President Donald Trump told leaders his country rejected any global scheme to restrict or over-regulate advanced AI, and suggested Washington and Beijing should decide on guardrails. The United Kingdom and several European leaders pushed for greater oversight.</p><p>Finance Minister Katy Gallagher said government and industry would hold talks in the new year on limiting how much customer data companies collect and keep, pointing to the voluntary Digital ID system as a way to cut the repeated handing over of passports and licences. The next round of privacy reforms, also due in the new year, is set to restrict data collection and require unneeded records to be deleted.</p><p>Australian Signals Directorate director-general Abigail Bradshaw said last week that attacks were occurring roughly every six minutes, with AI speeding them up.</p><h2>Opposition response</h2><p>The Coalition has called for a nationally coordinated response. Deputy Opposition Leader Jane Hume said Australia needed to build sovereign capability to handle the threat.</p><p>Nationals leader Matt Canavan said digital systems for identity, banking and government services must be made more resilient, and argued for protecting the use of cash through the Coalition's Cash is King Bill. \"Not all countries necessarily mean well, so we have to defend ourselves,\" he said.</p><p>It is not yet known whether the incidents are linked, and the government has not set a firm date for the meeting.</p>",
+  "sources": [
+    {
+      "name": "The Guardian Australia — Albanese calls national cabinet meeting amid cyber-attack crisis",
+      "url": "https://kiosknews.app/article/7e967407ec081d4e"
+    },
+    {
+      "name": "Yahoo News Australia / NCA NewsWire — Albanese to convene nation's leaders on cyber hacks",
+      "url": "https://au.news.yahoo.com/albanese-convene-nation-leaders-cyber-225804872.html"
+    },
+    {
+      "name": "ABC News — PM to convene AI, cyber attacks national cabinet",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/pm-to-convene-ai-cyber-attacks-national-cabinet-/107504774"
+    },
+    {
+      "name": "SBS News — Trump rejects global AI regulation as divisions emerge at G20 summit",
+      "url": "https://www.sbs.com.au/news/article/trump-g20-ai-regulation-ukraine-russia-war/39r7aim96"
+    },
+    {
+      "name": "ABC News — Cyber attacks live blog, 11 December 2026",
+      "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+    }
+  ],
+  "editor_notes": "Fact sheet: national cabinet 'next week' on AI and cyber attacks, announced in Miami Wednesday AEDT after G20, PM back Thursday (Guardian, ABC; Yahoo says on his return Thursday — story uses 'next week', no firm date). 20+ companies in two weeks incl. Woolworths, Australia Post, NAB, Bunnings, David Jones; NSW Police, Legal Aid NSW, TAFE late Monday (Yahoo); NIB travel, several state departments (Guardian). Woolworths outages and regions (Guardian, Yahoo). 'That isn't going to happen' (Guardian and Yahoo, 5 words, attributed). Australian standards first, US/China ahead (Guardian, Yahoo); AI standards legislation next year (Yahoo via ABC Dec 11 coverage). Trump position paraphrased, UK/Europe oversight (SBS). Gallagher data-collection talks and Digital ID (Guardian via MLQ summary). Privacy tranche new year (ABC 11 Dec). Bradshaw six minutes (ABC 11 Dec). Hume sovereign capability, national coordination (ABC 11 Dec, paraphrased). Canavan quote 15 words and Cash is King Bill (Yahoo/NCA NewsWire). Dropped Angus Taylor criticism: only found in a single foreign outlet. Balance: government and Coalition each given two paragraphs. Two quotes total, both attributed and under 20 words. No defamation risk; no attribution of attacks claimed. Not a repeat: Woolworths sales hit (14 Dec) and breaches (14 Dec) covered; new development is national cabinet and G20 AI split. Headline under 75 chars, excerpt under 160, Australian spelling. image_query names places/objects only.",
+  "created_at": "2026-12-16T11:55:00+10:00",
+  "run": "2026-12-16-1200"
+}
