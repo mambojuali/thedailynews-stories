@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-17-woolworths-online-offline-until-new-year",
+  "title": "Woolworths says cyber recovery will take months, online shut until 2027",
+  "slug": "woolworths-online-offline-until-new-year",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "woolworths",
+    "cyber security",
+    "data breach",
+    "supermarkets",
+    "big w"
+  ],
+  "image_query": [
+    "Woolworths supermarket exterior Australia",
+    "empty supermarket shelves",
+    "supermarket distribution centre"
+  ],
+  "excerpt": "Woolworths boss Amanda Bardwell has told staff the recovery will be a long haul, with online shopping not back until the new year.",
+  "content_html": "<p>Woolworths has told staff that recovering from the cyber attacks that shut its online shopping will be a long haul, with online orders not expected to return until the new year and full recovery taking months.</p><p>Chief executive Amanda Bardwell briefed about 8,000 staff in an internal session on Wednesday afternoon, according to the ABC.</p><p>“This is going to be a marathon for us. Full operational recovery will take many months,” she told them.</p><p>Online shopping for Woolworths supermarkets and Big W was switched off on 8 December after a second incident, following an earlier breach of a customer database. The company said services would come back in stages once it was satisfied they were safe. Tech outlet EFTM reported on Wednesday that the shutdown would run into 2027.</p><p>Speaking to ABC News Breakfast on Thursday, Bardwell confirmed a criminal investigation was continuing. She said the stolen data included names, addresses and some dates of birth, and that there was no set date for online services to return.</p><h2>Empty shelves and fewer shifts</h2><p>Bardwell said gaps on shelves would continue, calling it “an extremely disappointing experience” for shoppers. South-east Queensland, Melbourne and Adelaide have been among the hardest-hit areas, with shortages of fresh produce, meat and grocery lines.</p><p>According to the ABC, hundreds of people are working around the clock on the recovery, including the company's engineers, outside cyber security specialists, government officials and Microsoft staff. Many tasks are being done by hand while key systems remain offline.</p><p>An internal email seen by the ABC said casual workers' hours could be cut, with permanent and part-time staff given priority for shifts.</p><p>Woolworths has already told the ASX it lost about $180 million in sales so far. JP Morgan analysts estimate the hit to first-half sales could reach $849 million, according to the ABC. Woolworths shares closed at $37.20 on Wednesday, down from about $42 before the attack.</p><h2>Wider threat</h2><p>The Woolworths outage is the most visible part of a wave of cyber attacks that has hit more than 20 Australian companies and several government agencies this month. Cyber security firm CyberCX has raised its national threat rating to severe for the first time, according to The Advertiser.</p><p>State and territory leaders are due to meet at a national cabinet on artificial intelligence and cyber security after Prime Minister Anthony Albanese called the meeting this week.</p><p>Customers worried about their personal information can contact IDCARE, the national identity and cyber support service.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
+      "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"
+    },
+    {
+      "name": "ABC News — Market updates live: Woolworths boss says criminal investigation is underway",
+      "url": "https://www.abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+    },
+    {
+      "name": "EFTM — Woolworths online shopping to remain offline into the 2027 new year",
+      "url": "https://eftm.com/2026/12/breaking-woolworths-online-shopping-to-remain-offline-until-into-2027-new-year-285062"
+    },
+    {
+      "name": "Greek Herald / The Advertiser — Australia's cyber threat level raised to 'severe' amid Woolworths crisis",
+      "url": "https://greekherald.com.au/news/australias-cyber-threat-level-raised-to-severe-amid-woolworths-crisis/"
+    },
+    {
+      "name": "SecurityBrief Australia / RNZ — Woolworths online services still down",
+      "url": "https://securitybrief.com.au/story/woolworths-online-services-still-down-changes-made-at-checkouts"
+    }
+  ],
+  "editor_notes": "Fact sheet: Bardwell briefed ~8,000 staff Wed 16 Dec; quote 'marathon ... many months' (ABC staff-briefing story; also The Advertiser via Greek Herald) - 16 words. Online not back until new year, return in stages (ABC; EFTM says into 2027). Online shut 8 Dec after second incident following earlier database breach (ABC; RNZ/SecurityBrief gives 8 Dec). Thursday News Breakfast: criminal investigation, names/addresses/some DOBs, no date, 'an extremely disappointing experience' (ABC live blog) - 4 words; two quotes total. Worst areas SEQ, Melbourne, Adelaide (ABC both pages). Hundreds working 24/7 incl. Microsoft, manual workarounds, casual hours email (ABC). $180m sales lost told to ASX (ABC). JP Morgan $849m first-half sales estimate, shares ~$42 to $37.20 (ABC live blog, attributed). CyberCX 'severe' first time - The Advertiser only, attributed. >20 companies hit and national cabinet called by Albanese (ledger 16 Dec story sources). Omitted dark-web sale claims (unverified), EFTM daily-cost estimate (speculative). Material new development vs 14 Dec ledger story (sales hit): new timeline into 2027, staff briefing, casual hours, threat rating. No named suspects; defamation fine. 411 words, headline 71, excerpt 130. image_query places/objects only.",
+  "created_at": "2026-12-17T12:00:00+10:00",
+  "run": "2026-12-17-1200"
+}
