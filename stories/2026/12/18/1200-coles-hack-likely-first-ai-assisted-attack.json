@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-18-coles-hack-likely-first-ai-assisted-attack",
+  "title": "Coles hack likely Australia's first AI-assisted attack, ABC reports",
+  "slug": "coles-hack-likely-first-ai-assisted-attack",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "coles",
+    "cyber security",
+    "artificial intelligence",
+    "liquorland",
+    "cybercx"
+  ],
+  "image_query": [
+    "supermarket distribution centre Australia",
+    "computer server room",
+    "supermarket checkout lanes"
+  ],
+  "excerpt": "The November cyber attack on Coles is believed to have used AI hacking tools and caused more disruption than the supermarket disclosed, the ABC reports.",
+  "content_html": "<p>The cyber attack on Coles last month is believed to be the first known case in Australia of hackers using artificial intelligence tools to break into a major company, and it caused more disruption than the supermarket giant has made public, according to an ABC investigation published on Friday.</p><p>Two sources told the ABC that AI appeared to have played a central role in the intrusion. One said the pace of the attack and the methods used pointed to newer tools that automate parts of the hacking process, though no particular tool was identified. The ABC described the AI link as likely rather than confirmed.</p><h2>How the attack unfolded</h2><p>According to the ABC, the intrusion began late on Friday 13 November through an online induction portal used for workplace safety training. The attacker then moved quickly across several servers and collected dozens of staff login credentials. Coles security systems later flagged an attempt to plant a backdoor that would have allowed the intruder to return.</p><p>The ABC reported that three supermarkets were cut off from the Coles network for a time, although they kept serving shoppers in store. The customer refunds system went down temporarily, hundreds of Liquorland orders were affected, and staff at distribution centres had to plan deliveries by hand. Some employees were told at an internal briefing last week that AI tools had been involved.</p><h2>What Coles has said</h2><p>Coles first disclosed the incident to the ASX and on its website on 16 November. At the time it said it had brought in global cyber security experts, was working with the Australian Cyber Security Centre, and had found no evidence that customer, staff or supplier data had been compromised. It told customers they could keep shopping as normal.</p><p>Coles declined to respond to the ABC's specific claims and said it considered the matter dealt with. Its experts regard the incident as \"contained\", the company said. It has not issued a public update since November.</p><p>Customers and staff also reported problems with Coles services on Thursday. One source told the ABC this was a separate denial-of-service attack, which Coles did not confirm. The company said only that it was aware of issues that had slowed its online store.</p><h2>A wider wave of attacks</h2><p>The report comes as Australian businesses deal with a run of serious cyber incidents. Woolworths has said its online shopping service will stay offline until the new year after an attack earlier this month.</p><p>Speaking generally rather than about Coles, CyberCX director of intelligence Leah Pinto told the ABC that attacks that once took weeks or months to build \"can be done in as little as hours or days now\".</p>",
+  "sources": [
+    {
+      "name": "ABC News — Coles breach believed to be Australia's first known AI-assisted hack",
+      "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
+    },
+    {
+      "name": "Cyber Daily — Coles investigating cyber security incident",
+      "url": "https://www.cyberdaily.au/security/14446-breached-australian-supermarket-giant-coles-investigating-cyber-security-incident"
+    },
+    {
+      "name": "iTnews — Coles Group investigating a cyber incident",
+      "url": "https://www.itnews.com.au/news/coles-group-investigating-a-cyber-incident-630361"
+    },
+    {
+      "name": "ABC News — Market updates live, 18 December",
+      "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+    }
+  ],
+  "editor_notes": "Editor checks: AI-assisted claim is ABC exclusive based on anonymous sources; attributed throughout as 'according to the ABC'/'the ABC reported' and described as likely, not confirmed (rule 3). November disclosure facts (16 Nov, ACSC, no evidence of data compromise, shop as normal) checked against Cyber Daily report of Coles statement. Coles response included for balance. Two quotes, both under 20 words and attributed: Coles ('contained'), Leah Pinto (CyberCX). No individuals accused of crimes; no attacker named. Woolworths context from ABC; Woolworths online outage previously covered 17 Dec, mentioned only as context. Headline 66 chars, excerpt under 160, ~440 words, Australian spelling. image_query: places/objects only. Original wording; no source sentences mirrored.",
+  "created_at": "2026-12-18T11:55:00+10:00",
+  "run": "2026-12-18-1200"
+}

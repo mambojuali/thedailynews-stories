@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-18-block-pays-964-million-cash-app-settlement",
+  "title": "Afterpay owner Block to pay US$964 million over Cash App failures",
+  "slug": "block-pays-964-million-cash-app-settlement",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "block",
+    "afterpay",
+    "cash app",
+    "money laundering",
+    "us justice department"
+  ],
+  "image_query": [
+    "United States Department of Justice building",
+    "Southern District of New York courthouse",
+    "smartphone payment app"
+  ],
+  "excerpt": "Block, the ASX-listed owner of Afterpay, has agreed to a US$964 million US penalty over anti-money laundering failures at its Cash App service.",
+  "content_html": "<p>Block, the US payments company that owns Afterpay and whose shares trade on the ASX, has agreed to a criminal penalty of about US$964 million to settle a US Justice Department case over weak anti-money laundering controls at its Cash App service.</p><h2>What happened</h2><p>The Justice Department announced on Thursday, US time, that Block had been charged with wilfully failing to put in place and keep an effective anti-money laundering program, as required under the US Bank Secrecy Act. The case was brought by federal prosecutors in Manhattan.</p><p>Rather than go to trial, Block entered a three-year deferred prosecution agreement. If the company sticks to the terms for that period, prosecutors have said they will ask the court to dismiss the charge.</p><p>The total penalty is US$964,432,110. That is made up of a US$200 million penalty and US$764,432,110 in forfeiture. Block receives a US$200 million credit for penalties it paid in 2025 over similar conduct, which brings the net amount down to about US$764 million. Reuters noted the final cost could still rise.</p><p>According to the Justice Department, the failings ran from about November 2019 to March 2023. As part of the deal, Block accepted a statement of facts acknowledging that it removed important anti-fraud controls, let users open unlimited accounts, relied on identity checks that did not work well, and did not monitor transactions adequately. Prosecutors said those gaps allowed fraud, money laundering, human trafficking and child exploitation activity to move through the platform, including large volumes of stolen state unemployment benefits during the pandemic.</p><p>Assistant Attorney General A. Tysen Duva, who heads the department's Criminal Division, said Block had chosen \"its bottom line over its obligation to protect the American public\".</p><p>A Block spokesperson said compliance was a \"top priority\", that its spending on compliance had grown meaningfully over five years, and that the Justice Department had recognised the remedial steps the company has already taken.</p><h2>Why it matters</h2><p>Block, led by co-founder Jack Dorsey, bought Australian buy now, pay later pioneer Afterpay in early 2022, and its shares have traded on the ASX through CHESS depositary interests since then, under the ticker XYZ. That makes it one of the few large US companies held directly by many Australian retail investors and super funds.</p><p>The settlement is one of the largest US penalties of its kind imposed on a fintech company. It follows a series of earlier actions over Cash App, including a US$80 million settlement with 48 US states in 2025 over similar compliance failings, according to Reuters. Block remains under an ongoing monitorship by the New York State Department of Financial Services, and an independent consultant oversees it under the multistate deal.</p><p>The case also adds to pressure on payment apps worldwide to show they can stop criminals from using fast, low-friction accounts to move money. Regulators in Australia have been sharpening their focus on the same issue as the country's anti-money laundering rules are extended.</p><h2>What it means for you</h2><p><strong>Investors:</strong> Holders of Block's ASX-listed securities have more certainty now that a long-running criminal case has a settled price, but the net payment of roughly US$764 million is a real cash cost, and the company will remain under close oversight for at least three years. Any breach of the agreement could revive the prosecution.</p><p><strong>Afterpay users:</strong> The case concerns Cash App, Block's US consumer payments and peer-to-peer transfer app. The Justice Department's announcement does not mention Afterpay, and nothing in it changes how Afterpay accounts work in Australia.</p><p><strong>Small business and fintechs:</strong> The case is a reminder that growth features such as easy account sign-up can carry heavy legal costs if identity checks and monitoring do not keep pace.</p><h2>What's next</h2><p>The case has been assigned to US District Judge Colleen McMahon. Over the next three years, Block must meet the agreement's conditions, including cooperating with authorities and continuing to overhaul its anti-money laundering program. If it does, prosecutors will seek to have the charge dropped when the agreement ends.</p>",
+  "sources": [
+    {
+      "name": "US Attorney's Office, Southern District of New York — Cash App operator Block charged",
+      "url": "https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act"
+    },
+    {
+      "name": "Reuters (via WKZO) — Payments firm Block agrees to $964 million US settlement",
+      "url": "https://wkzo.com/2026/12/17/payments-firm-block-agrees-to-964-million-us-settlement-over-cash-app/"
+    },
+    {
+      "name": "CoinDesk — Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"
+    },
+    {
+      "name": "ABC News — Market updates live, 18 December",
+      "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+    }
+  ],
+  "editor_notes": "Editor checks: all amounts (US$964,432,110; US$200m penalty; US$764,432,110 forfeiture; US$200m credit), dates (Nov 2019–Mar 2023), DPA term and Judge McMahon checked against the SDNY primary release; Reuters and CoinDesk agree on total and three-year DPA. Defamation: company is charged and admitted a statement of facts under a DPA; no individual accused; described as 'charged', not convicted. Two quotes, under 20 words, attributed (Duva; Block spokesperson 'top priority'). Block's response included for balance. Afterpay acquisition (2022) and ASX CDI listing (ticker XYZ) are long-standing public facts; no claim made about Afterpay beyond the DOJ release not mentioning it. Sentence on Australian AML reform kept general (no figures). No financial advice. Headline 65 chars, excerpt under 160, explainer ~690 words, Australian spelling. image_query: buildings/objects only.",
+  "created_at": "2026-12-18T11:55:00+10:00",
+  "run": "2026-12-18-1200"
+}
