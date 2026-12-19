@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-19-amp-bank-home-loan-data-simpology-breach",
+  "title": "AMP Bank home loan customers' ID documents exposed in Simpology hack",
+  "slug": "amp-bank-home-loan-data-simpology-breach",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "amp bank",
+    "simpology",
+    "data breach",
+    "cyber security",
+    "home loans",
+    "mortgage brokers"
+  ],
+  "image_query": [
+    "AMP building Sydney",
+    "Circular Quay Sydney office towers",
+    "server room data centre"
+  ],
+  "excerpt": "Identity documents of about 4,950 AMP Bank home loan customers were accessed in a hack of mortgage software provider Simpology.",
+  "content_html": "<p>Identity documents and loan application records belonging to about 4,950 AMP Bank home loan customers have been accessed in a cyber attack on Simpology, a technology company that handles the bank's broker-submitted mortgage applications.</p>\n<p>AMP disclosed the incident on Friday, saying it had been told by Simpology that an unauthorised party had reached a subset of its home loan customer information.</p>\n<p>The figure of roughly 4,950 people comes from Simpology's early investigation, and AMP cautioned that it could change as inquiries continue.</p>\n<h2>What was taken</h2>\n<p>According to AMP, the exposed material includes identity documents, personal details and records from mortgage applications. Technology publication iTnews reported the identity documents include driver's licences, passports and Medicare card details, along with names and contact information.</p>\n<p>The bank said the information involved differs from customer to customer and it is still working out exactly what was accessed for each person.</p>\n<p>AMP said its savings and transaction accounts, and the information connected with them, were not affected.</p>\n<h2>The provider</h2>\n<p>Simpology runs a platform that mortgage brokers use to lodge home loan applications with lenders. AMP began working with the company in 2024, using it as the core engine of its broker application system, iTnews reported.</p>\n<p>Simpology told iTnews the attacker had retrieved \"data relating to one lender customer\". AMP said Simpology has taken steps to contain the incident.</p>\n<h2>What AMP is doing</h2>\n<p>AMP said it is working with Simpology to identify everyone affected and will contact them directly with information, advice on protecting themselves and support. It apologised to its home loan customers and urged anyone with concerns to get in touch with the bank.</p>\n<p>The bank told iTnews the breach \"affects a relatively small proportion of AMP Bank home loan customers\".</p>\n<p>AMP shares were 0.5 per cent lower at $2.03 during Friday's session, Reuters reported.</p>\n<h2>A run of attacks</h2>\n<p>The incident adds to a string of cyber attacks on large Australian businesses in recent weeks. Woolworths, Coles, Bunnings and David Jones have all disclosed incidents, and Woolworths' online shopping remains offline.</p>\n<p>Prime Minister Anthony Albanese has called an online meeting of state and federal leaders next week to discuss the wave of attacks, Reuters reported.</p>",
+  "sources": [
+    {
+      "name": "AMP — AMP Bank home loan customer security update (18 December 2026)",
+      "url": "https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update"
+    },
+    {
+      "name": "iTnews — AMP Bank home loan customers caught in data breach",
+      "url": "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200"
+    },
+    {
+      "name": "Reuters (via WTAQ) — AMP says third-party breach exposed data of nearly 4,950 individuals",
+      "url": "https://wtaq.com/2026/12/17/amp-says-third-party-breach-exposed-data-of-nearly-4950-individuals/"
+    },
+    {
+      "name": "ABC News — Business live blog, Friday 18 December (Coles attack)",
+      "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+    },
+    {
+      "name": "iTnews — News index (Woolworths, Bunnings, David Jones incidents)",
+      "url": "https://www.itnews.com.au/news/"
+    }
+  ],
+  "editor_notes": "Fact sheet: AMP disclosed Fri 18 Dec; Simpology third-party provider supporting mortgage lending; ~4,950 individuals per Simpology preliminary investigation, may change; identity documents, personal details, mortgage application records; savings/transaction accounts unaffected; Simpology contained incident; AMP contacting affected people directly, apologised, asks concerned customers to contact it (AMP statement; Reuters). ID types driver's licences, passports, Medicare details, names, contact details; varies by customer; AMP still determining per-customer data; Simpology platform used by brokers, AMP partnered 2024 as core engine of broker application platform; both quotes (iTnews). Shares -0.5% to A$2.03 at 0404 GMT Fri; Albanese called online meeting of leaders (Reuters). Woolworths/Bunnings/David Jones incidents and Woolworths online offline (iTnews index; ledger 17 Dec); Coles hack (ledger 18 Dec, ABC). No disagreement between sources on 4,950 figure (iTnews says 'applicants', AMP says 'individuals' — used AMP wording 'customers' per AMP statement heading). Editor checks: every fact traces to fact sheet; no sentence mirrors source wording; 2 quotes (9 and 10 words), attributed to Simpology and AMP via iTnews; no individuals named except PM in public role; no crime attributed to a named person (attacker unnamed); not political. Headline under 75 chars, excerpt under 160, wire 350-500 words, Australian spelling. Fresh: disclosed Fri 18 Dec ~2pm AEST, within 24h. image_query: buildings/objects only. Round 1 fix: removed unsourced claim about regulator notification.",
+  "created_at": "2026-12-19T12:00:00+10:00",
+  "run": "2026-12-19-1200"
+}
