@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-19-severe-heatwave-southern-australia-before-christmas",
+  "title": "Severe heatwave to push Melbourne and Adelaide near 40C before Christmas",
+  "slug": "severe-heatwave-southern-australia-before-christmas",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "heatwave",
+    "weather",
+    "melbourne",
+    "adelaide",
+    "bushfire danger",
+    "bureau of meteorology"
+  ],
+  "image_query": [
+    "Melbourne skyline summer",
+    "Adelaide city skyline",
+    "dry grassland South Australia"
+  ],
+  "excerpt": "A pre-Christmas heatwave is moving east, with Melbourne and Adelaide tipped to reach about 40C and extreme fire danger likely in SA on Tuesday.",
+  "content_html": "<p>A severe heatwave building across southern Australia is forecast to push Melbourne and Adelaide close to 40C early next week, with some areas expected to run as much as 16 degrees above their usual December temperatures.</p><p>The hot air mass has already hit Western Australia, where Perth reached 38C on both Thursday and Friday, ABC meteorologist Tom Saunders reported. Inland parts of WA are expected to near 40C this weekend before the heat moves east.</p><h2>When the heat peaks</h2><p>South Australia is set to bear the worst of it on Monday and Tuesday, followed by Victoria and Tasmania on Tuesday and New South Wales on Tuesday or Wednesday, according to the ABC.</p><p>Forecasts for the capitals vary slightly between sources. The ABC expects about 39C in Adelaide on Monday and Tuesday and 40C in Melbourne on Tuesday. Weatherzone puts Melbourne at around 39C on Tuesday and Adelaide at 39C on Monday, easing to 38C the next day.</p><p>Both outlets tip Canberra to reach about 35C on Tuesday and Hobart between 34C and 35C. Sydney is expected to peak a day later, on Wednesday, in the mid-30s, while Penrith in the city's west could reach 40C.</p><p>If Melbourne reaches 40C it would be the city's hottest day since 27 January, when it hit 42.7C, according to the ABC. Northerly winds are expected to hold back the sea breeze that usually takes the edge off the heat in Melbourne, Adelaide and Hobart.</p><h2>Fire danger and a cool change</h2><p>Extreme fire danger is likely across most of South Australia on Tuesday, as well as in Victoria's Mallee and Wimmera districts, the ABC reported.</p><p>A cold front from the Southern Ocean is expected to end the heat, reaching Adelaide late on Tuesday afternoon, Melbourne early on Wednesday and Canberra and Sydney later on Wednesday. Thunderstorms with possible damaging wind gusts could accompany the change across much of the south.</p><p>Weatherzone said the timing of the change was still hard to pin down, with some models holding the heat in Melbourne into Wednesday. Most places are likely to face only one or two days of extreme heat, and Christmas Day is shaping up cooler in the most populated areas, it said.</p><h2>A hot end to the year</h2><p>The heat caps an unusually warm December. Sydney is on track for its hottest December on record, and 2026 could end as the warmest year on record for several cities including Sydney, Adelaide and Hobart, according to the ABC.</p><p>A Bureau of Meteorology outlook shows a high chance that temperatures from January to March will be among the warmest 20 per cent on record. Residents are urged to check the bureau's official heatwave and fire danger warnings, which are updated as forecasts change.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Pre-Christmas heatwave to send Australian temperatures up to 16C above normal",
+      "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"
+    },
+    {
+      "name": "Weatherzone — Temperatures to soar before Christmas in southeastern capitals",
+      "url": "https://www.weatherzone.com/au/news/temperatures-to-soar-before-christmas-in-southeastern-capitals/1891710"
+    },
+    {
+      "name": "Bureau of Meteorology — Heatwave forecasts",
+      "url": "https://www.bom.gov.au/weather-and-climate/specialised-forecasts-and-observations/heatwave"
+    }
+  ],
+  "editor_notes": "1700 Australia slot (highest-scoring Australia/World candidate; beat UNIFIL withdrawal vote and Newsom commutations on reader importance). ABC article published 5am Sat 19 Dec; Weatherzone ~18-19 Dec; fresh, not in ledger. Up to 16C above average, Perth 38C Thu/Fri, inland WA 40C, peak days by state, ABC capital forecasts, Melbourne 42.7C on 27 Jan, sea-breeze blocking, extreme fire danger SA/Mallee/Wimmera, cool change timing and storms, Sydney hottest December, warmest year, BOM Jan-Mar outlook: ABC (Tom Saunders), attributed. Weatherzone capital figures, model uncertainty, one-to-two-day spikes, cooler Christmas: Weatherzone, attributed. Source differences (Melbourne 39 vs 40, Hobart 34 vs 35, Sydney 34 vs 36) stated openly; Penrith/western Sydney 40C Wed and Canberra 35C Tue agree. BOM live heatwave map could not be read (JavaScript); linked as the official warning source only, no facts drawn from it beyond what ABC reports. No quotes. No death or injury claims. Headline 72 chars, excerpt <160. image_query places/scenes only. Wording original.",
+  "created_at": "2026-12-19T17:00:00+10:00",
+  "run": "2026-12-19-1700"
+}
