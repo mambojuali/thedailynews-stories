@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-20-home-affairs-cyber-incident-services-offline",
+  "title": "Home Affairs takes online services down after cyber incident",
+  "slug": "home-affairs-cyber-incident-services-offline",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "home affairs",
+    "cyber attacks",
+    "kmart",
+    "aldi",
+    "yotpo",
+    "tony burke"
+  ],
+  "image_query": [
+    "computer server room",
+    "laptop keyboard padlock",
+    "Canberra government offices"
+  ],
+  "excerpt": "The department that leads national cyber policy has pulled some forms and portals offline, a day after Aldi and Kmart reported attacks.",
+  "content_html": "<p>The Department of Home Affairs has taken some of its online forms and portals offline after what it called a cyber incident, making the federal agency that leads national cyber security policy the latest target of a wave of attacks on Australian organisations.</p>\n<p>In a notice posted on its website on Sunday, the department said a limited number of “non-core” online services had been affected. It said the forms and portals were pulled as a precaution while it investigates, and that it had set up alternative ways for people to reach affected services where it could. The department apologised for the inconvenience.</p>\n<p>It did not say which services were affected, when the incident was detected, how many people were affected or whether any data had been accessed. Reuters and AAP both reported that no further details had been released.</p>\n<h2>Retailers hit over the weekend</h2>\n<p>The incident follows attacks reported by two major retailers on Saturday. Aldi said some internal applications and supplier systems had been affected by a security incident. A spokesman said its supply chains had not been disrupted and customer data had not been affected, and that staff were working to restore access.</p>\n<p>Kmart, owned by Wesfarmers, told customers that an unauthorised party had accessed their names, email addresses, order numbers and details of products they bought. The data was held by Yotpo, an outside platform that runs product reviews and loyalty programs for more than 35,000 brands. Kmart said phone numbers, addresses, passwords and payment details had not been accessed and that the incident had been contained.</p>\n<p>Yotpo told Reuters it first learned of claims that its data had been accessed on 10 December, and that outside experts had advised by 14 December that the intrusion was contained. AAP reported that David Jones, Bonds and Kathmandu customers were also caught up in the Yotpo breach.</p>\n<h2>A fortnight of attacks</h2>\n<p>Woolworths' online shopping is not expected to return until early 2027, and Coles, AMP Bank and the Attorney-General's Department have all reported incidents this month. NSW and ACT police have also taken more than a dozen online services offline, according to AAP. Prime Minister Anthony Albanese said last week the government was investigating whether criminal groups were behind the attacks, and state and territory leaders are due to meet this week at a national cabinet on artificial intelligence.</p>\n<p>Government ministers have urged shoppers not to stockpile groceries ahead of Christmas. “Buy what you want for Christmas by all means, but there's no need for hoarding,” Energy Minister Chris Bowen said, AAP reported.</p>\n<p>The Coalition has accused the government of reacting too slowly. “When it comes to cyber attacks Labor is asleep at the wheel,” Opposition Leader Angus Taylor said earlier this month, according to the ABC. He has argued Australia should work more closely with the United States and frontier AI companies on cyber defence.</p>",
+  "sources": [
+    {
+      "name": "Reuters (via Yahoo News) — Australia's Home Affairs hit by cyber attack on online services",
+      "url": "https://www.yahoo.com/news/articles/australia-home-affairs-hit-cyber-013856681.html"
+    },
+    {
+      "name": "SBS News — Home Affairs takes some online services offline after 'cyber incident'",
+      "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
+    },
+    {
+      "name": "AAP (via The Nightly) — Federal department and Aldi on hackers' weekend hitlist",
+      "url": "https://thenightly.com.au/business/federal-department-and-aldi-on-hackers-weekend-hitlist-c-23323375"
+    },
+    {
+      "name": "SBS News / AAP — Aldi confirms supplier system incident following Kmart cyberattack",
+      "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8"
+    },
+    {
+      "name": "Reuters (via bdnews24) — Australian retailers Kmart, Aldi disclose cyberattacks",
+      "url": "https://bdnews24.com/technology/brm6v6m00g"
+    },
+    {
+      "name": "ABC News — Federal politics live blog, 9 December",
+      "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+    }
+  ],
+  "editor_notes": "Facts checked against Reuters, SBS and AAP (The Nightly) reports of the Home Affairs notice; Aldi/Kmart/Yotpo facts against SBS/AAP and Reuters. Department statement paraphrased; only the two-word 'non-core' phrase quoted from it. Two quotes total, both under 20 words and attributed (Bowen via AAP; Taylor via ABC, dated 'earlier this month'). Balance: government reassurance and Coalition criticism one paragraph each. No attribution of the attacks to any person or group; Albanese's investigation described as reported. No data-loss claims beyond what companies stated. Not a repeat: ledger covers Woolworths (17 Dec), Coles (18 Dec), AMP/Simpology (19 Dec); Home Affairs, Aldi and Kmart are new. Headline under 75 chars, excerpt under 160, Australian spelling, wire length. image_query names objects/places only.",
+  "created_at": "2026-12-20T12:00:00+10:00",
+  "run": "2026-12-20-1200"
+}
