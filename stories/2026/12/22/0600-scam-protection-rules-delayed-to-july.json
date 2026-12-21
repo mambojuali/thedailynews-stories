@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-22-scam-protection-rules-delayed-to-july",
+  "title": "Scam protection rules for banks and telcos pushed back to July",
+  "slug": "scam-protection-rules-delayed-to-july",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "scams",
+    "scams prevention framework",
+    "banks",
+    "telcos",
+    "consumer protection",
+    "daniel mulino"
+  ],
+  "image_query": [
+    "smartphone text message screen",
+    "mobile phone call scam",
+    "bank ATM Australia"
+  ],
+  "excerpt": "New legal duties on banks, telcos and platforms to stop scams will start on 1 July 2027, three months late. Here's what it means for you.",
+  "content_html": "<p>Tough new rules forcing banks, telcos and digital platforms to stop scams will start three months later than planned, after the federal government pushed the start date back to 1 July 2027.</p>\n<h2>What happened</h2>\n<p>Assistant Treasurer and Financial Services Minister Daniel Mulino announced on Monday that the Scams Prevention Framework would begin on 1 July next year instead of 31 March. The framework, passed by parliament in February 2025, makes businesses in the three sectors legally responsible for preventing, detecting and disrupting scams.</p>\n<p>Under it, banks must watch for high-risk transactions and block suspicious payments, telcos must block scam calls and texts, and digital platforms must vet advertisers and take down scam content. The detailed industry codes were published over the past week.</p>\n<p>Mulino said the extra time would let companies properly build and test their systems. He linked the decision to the wave of cyber attacks on Australian businesses this month, saying the rollout should complement, not distract from, cyber security work.</p>\n<p>It is the second time this year the timetable has moved, after a delay announced in May.</p>\n<h2>Why it matters</h2>\n<p>The framework is designed to move more of the burden of stopping scams away from individual customers and onto the businesses whose networks and services scammers use. Consumer advocates, including CHOICE, argue that relying on people to protect themselves has not worked.</p>\n<p>Australians lost more than $2 billion to scams in 2025, according to the ACCC. Consumer groups say every month without the rules leaves people exposed, and argue the recent hacks, which have put customers' personal details at risk, make the protections more urgent, not less.</p>\n<p>Consumer Action Law Centre chief executive Stephanie Tonkin said advocates had been blindsided by the decision. “The strongest protection would be turning on the SPF laws now,” she told the ABC. CHOICE wants the framework widened to cover dating apps, email services and app stores.</p>\n<p>Industry sees it differently. The Australian Telecommunications Association, which represents the big telcos, welcomed the extra breathing room. “The three-month delay is welcome, but industry still faces a substantial implementation task,” chief executive Luke Coleman said, according to iTnews. He said complying would take tens of millions of dollars in new investment, which could push up prices for customers.</p>\n<h2>What it means for you</h2>\n<p><strong>Households:</strong> Nothing changes in how you report a scam. If you lose money, contact your bank or provider straight away. If you cannot resolve it with them, you can still complain to the Australian Financial Complaints Authority (AFCA), which handles disputes now.</p>\n<p>What is delayed is the new legal duty on businesses. Once the framework starts, a bank, telco or platform that fails to take reasonable steps could be made to compensate victims. The government has proposed a faster dispute process for losses of $3,000 or less, and the ABC reports that process is due to be finalised early next year.</p>\n<p><strong>Small business:</strong> Businesses are scam targets too, and the same protections will apply once the rules start. Until then, the usual advice applies: check any change to a supplier's bank details by phone, using a number you already have.</p>\n<p><strong>Investors:</strong> The delay gives banks and telcos more time to spread their compliance spending. Coleman's warning about costs suggests some of that bill could reach customers.</p>\n<h2>What's next</h2>\n<p>Treasury will keep working on the codes and rules before the July start. A privacy impact assessment released with the codes recommended that Treasury consider barring companies from refusing or pricing services based on a person's past exposure to scams, outside scam prevention itself. Treasury said it would consider the risk.</p>\n<p>Consumer groups are expected to keep pressing for the rules to start sooner and for broader coverage.</p>",
+  "sources": [
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528"
+    },
+    {
+      "name": "iTnews",
+      "url": "https://www.itnews.com.au/news/gov-delays-scam-prevention-framework-by-three-months-631224"
+    },
+    {
+      "name": "BBRW",
+      "url": "https://bbrw.com/government-delays-new-scam-prevention-rules-for-banks-telcos-and-digital-platforms/"
+    },
+    {
+      "name": "Consumer Action Law Centre — May 2026 release on earlier delay",
+      "url": "https://consumeraction.org.au/unacceptable-harms-scam-laws-delay-will-see-aussies-robbed-of-billions/"
+    },
+    {
+      "name": "ASIC — Scams Prevention Framework",
+      "url": "https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework"
+    }
+  ],
+  "editor_notes": "Facts traced to fact sheet: new start 1 July 2027, old 31 March 2027 (iTnews, BBRW; ABC 'March'); announced Monday 21 Dec by Mulino (ABC, iTnews); government reasons paraphrased (ABC, iTnews, BBRW); sector obligations (ABC); codes published 17–21 Dec (iTnews, BBRW); passed Feb 2025 and earlier May 2026 delay (Consumer Action release 28 May 2026 — length of that delay inconsistent in source, so not stated); >$2bn lost in 2025 per ACCC (ABC); $3,000 dispute process to be finalised early next year (ABC, attributed); AFCA (ABC); CHOICE scope call (ABC); privacy impact assessment (iTnews, BBRW). Primary ministerial release for 21 Dec not found online; announcement corroborated by three outlets. Quotes: Tonkin 11 words (ABC), Coleman 13 words (iTnews) — two quotes, attributed. Balance: government reasons, consumer groups and industry each given; no Coalition response was reported by any source checked. Household/small-business tips are general consumer guidance, not financial advice; no predictions stated as fact. Freshness: announced 21 Dec, within 48h explainer window; not in ledger. Headline 61 chars, excerpt <160, explainer length in range, Australian spelling. image_query objects only, no people.",
+  "created_at": "2026-12-22T06:00:00+10:00",
+  "run": "2026-12-22-0600"
+}
