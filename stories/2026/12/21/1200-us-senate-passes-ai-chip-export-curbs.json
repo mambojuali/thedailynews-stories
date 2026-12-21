@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-21-us-senate-passes-ai-chip-export-curbs",
+  "title": "US Senate passes AI chip export curbs aimed at China",
+  "slug": "us-senate-passes-ai-chip-export-curbs",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "ai chips",
+    "export controls",
+    "us senate",
+    "nvidia",
+    "china"
+  ],
+  "image_query": [
+    "United States Capitol Washington",
+    "semiconductor wafer",
+    "computer chip circuit board"
+  ],
+  "excerpt": "A bipartisan package to block top AI chips and chipmaking tools from reaching China now heads to the US House, with a vote due on Tuesday AEDT.",
+  "content_html": "<p>The United States Senate has unanimously passed a package of bills that would bar the most powerful American AI chips from being sold to China and other adversaries, sending the measure to the House of Representatives for a vote expected on Monday, US time.</p>\n<p>Senators approved the package by unanimous consent early on Sunday, Washington time. It was put forward as a standalone bill after the annual defence spending legislation that originally carried the measures stalled in Congress.</p>\n<h2>What the bills would do</h2>\n<p>The package combines three measures. The AI Overwatch Act would block exports of the most advanced AI chips to countries the US treats as adversaries, including China and Iran, and give Congress a greater say over which chips American companies can sell to China.</p>\n<p>The Chip Security Act would require advanced chips sold overseas to carry location checks, so authorities can detect when they are diverted to China. The MATCH Act targets the machines used to manufacture chips, blocking their sale to companies in adversary countries and pressing allied toolmakers to adopt matching limits or face US export rules.</p>\n<p>TNW, citing Politico, reported the package also includes a measure aimed at the theft of American AI models and tougher civil penalties for breaching export controls.</p>\n<h2>Why now</h2>\n<p>The push follows congressional hearings into how restricted Nvidia chips reached China. Commerce Secretary Howard Lutnick acknowledged during his testimony that chip smuggling occurs.</p>\n<p>The bill has drawn support from both sides of politics. Democratic senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, called it \"a critical step forward to ensure advanced American technology does not end up in the hands of China\", TechCrunch reported.</p>\n<p>Republican senator Jim Banks urged the House to act, while Democratic senator Andy Kim posted on X that \"there's no time to wait\".</p>\n<h2>What happens next</h2>\n<p>The House is expected to consider the package under a fast-track procedure that needs a two-thirds majority, which would fall on Tuesday AEDT. If it passes, it goes to President Donald Trump to be signed into law.</p>\n<p>The rules could also reach beyond US companies. According to TNW, the Dutch government opposes the MATCH Act because it would further limit sales to China by Dutch chip-equipment maker ASML.</p>",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"
+    },
+    {
+      "name": "TNW",
+      "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+    }
+  ],
+  "editor_notes": "Facts checked against TechCrunch (20 Dec, 1:05pm PST), TNW (20 Dec, 6:15pm GMT) and Yahoo Finance (20 Dec, 11:21am PST); all agree on unanimous-consent passage early Sunday, the three bills (AI Overwatch, Chip Security, MATCH), stalled defence bill, House fast-track two-thirds vote expected Monday US time (Tuesday AEDT). Bill contents cross-checked across at least two outlets each. BLADE/penalties and Dutch/ASML opposition single-source, attributed to TNW (Politico). Lutnick acknowledgement from Yahoo Finance; hearings from Yahoo and TNW. Nvidia CEO personal allegations deliberately omitted (unproven, defamation risk). Quotes: Warren 18 words (TechCrunch), Kim 5 words (TNW, X post) - two quotes, both attributed. Bipartisan balance: Republican (Banks) and Democratic (Warren, Kim) senators both represented. Unsupported claims (sponsor detail, White House position) removed in round 1. Freshness: Senate vote ~24h before run. Ledger: no prior coverage of chip export bills. Headline 52 chars, excerpt 143, ~380 words wire, Australian spelling (defence), image_query places/objects only. No sentence mirrors source wording.",
+  "created_at": "2026-12-21T12:00:00+10:00",
+  "run": "2026-12-21-1200"
+}
