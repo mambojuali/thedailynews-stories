@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-22-rba-minutes-rate-rise-or-cut-2027",
+  "title": "Reserve Bank minutes leave door open to rate rise or cut in 2027",
+  "slug": "rba-minutes-rate-rise-or-cut-2027",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "rba",
+    "interest rates",
+    "inflation",
+    "mortgages",
+    "housing"
+  ],
+  "image_query": [
+    "Reserve Bank of Australia building Sydney",
+    "Martin Place Sydney"
+  ],
+  "excerpt": "Minutes of the Reserve Bank's December meeting show the board sees a case for either higher or lower rates next year, as inflation and housing pull apart.",
+  "content_html": "<p>The Reserve Bank board believes interest rates could plausibly need to go either up or down in 2027, according to minutes of its December meeting released on Tuesday, tempering market hopes for early relief.</p>\n<h2>What happened</h2>\n<p>The board met on 7 and 8 December and voted unanimously to keep the cash rate at 4.85 per cent, its highest level since 2008, after five increases this year.</p>\n<p>The minutes show members agreed it made sense to pause and watch how earlier increases flow through the economy, given the lag before rate changes take full effect and the uncertainty over where the neutral rate sits.</p>\n<p>Board members judged that policy was already restrictive. But they also said it would probably need to stay that way for a while to bring inflation back to the 2 to 3 per cent target within a reasonable time. The board described itself as \"being ready to adjust policy in either direction should that be required\".</p>\n<h2>Why it matters</h2>\n<p>The minutes paint a picture of an economy pulling in two directions. Inflation remains well above target and broad-based, and the bank's November forecasts had it staying above 3 per cent until late 2027. Wages and labour costs have also grown faster than expected.</p>\n<p>The bank's annual review of its forecasts found it underestimated inflation by about 1 percentage point, a large miss by historical standards. About half was put down to the Middle East conflict lifting energy and other prices, with most of the rest due to pressure on capacity at home.</p>\n<p>At the same time, the economy is cooling. Unemployment rose to 4.9 per cent in October before easing to 4.8 per cent in November, although full-time jobs fell. Members also noted that established home prices were falling faster than expected. New home loan commitments fell again in October, with investor lending dropping more sharply than in past rate-rise cycles.</p>\n<p>The board also flagged a new trend in business borrowing: financing for data centres accounted for roughly a fifth of the growth in business debt this year. Some overseas-based banks were said to be nearing their limits on lending to the sector.</p>\n<h2>What it means for you</h2>\n<p><strong>Borrowers:</strong> The minutes say scheduled mortgage repayments now take a little over 10 per cent of household disposable income, above the 2024 peak. About 40 per cent of borrowers have repayment buffers covering at least two years. The board's message is that relief is not guaranteed, and another increase has not been ruled out.</p>\n<p><strong>Investors:</strong> When the board met, market pricing implied no further increases and about half a percentage point of cuts across 2027. Market analysis site investingLive said the minutes gave little backing to that outlook. The Australian dollar's fall of about 5 per cent on a trade-weighted basis since November was judged to be in line with fundamentals, acting as a shock absorber rather than shifting policy settings.</p>\n<p><strong>Small business:</strong> Members pointed to stubborn price pressure in market services, partly from businesses resetting prices after changes to card surcharge rules.</p>\n<h2>What's next</h2>\n<p>The board's main downside risks are a deeper housing slump or a faster drop in demand for workers, either of which could cool inflation sooner. On the other side, a wider Middle East conflict, persistent cost pressures or rising inflation expectations could keep prices higher for longer.</p>\n<p>Before the minutes were released, markets were pricing a 91 per cent chance of no move at the February meeting and saw a first cut as a close call for May, the ABC reported.</p>\n<p>The next key test is the December-quarter inflation figures from the Australian Bureau of Statistics in late January, ahead of the board's first meeting of 2027 in February.</p>",
+  "sources": [
+    {
+      "name": "Reserve Bank of Australia — Minutes of the Monetary Policy Board Meeting, 8 December 2026",
+      "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+    },
+    {
+      "name": "investingLive",
+      "url": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/"
+    },
+    {
+      "name": "Squawk News",
+      "url": "https://squawknews.com/news/1126269-rba-minutes-cash-rate-held-unchanged-for-now-ready-to-adjust-policy-in-either-directio"
+    },
+    {
+      "name": "ABC News — Markets live",
+      "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+    }
+  ],
+  "editor_notes": "Facts checked against the RBA minutes (primary, 7-8 Dec meeting, released 22 Dec): unanimous hold at 4.85%, merit in waiting, policy restrictive and likely to stay so, two-way 2027 scenarios, ~1ppt forecast miss with half from Middle East, inflation above 3% to late 2027, wages higher than expected, unemployment 4.9% Oct, house prices falling faster, housing/investor loan commitments, mortgage payments >10% of income above 2024 peak, ~40% with 2-year buffers, data centres ~1/5 of business debt growth, offshore bank limits, TWI -5% since Nov, market pricing ~50bp cuts 2027, card surcharge repricing, risks both ways. Cross-checked against investingLive (00:36 UTC 22 Dec) and Squawk News (00:32 UTC). 'Highest since 2008' and 'five increases this year' from investingLive, consistent with our 6 and 9 Dec ledger stories. Market pricing 91%/May attributed to ABC. Single-source dates for CPI release and Feb meeting generalised to 'late January'/'February'. One quote (12 words) from the minutes, attributed. 6-3 November vote omitted (single secondary source). No advice or predictions as fact. Freshness: minutes released today, material new development on 9 Dec decision story. Headline 64 chars, excerpt <160, explainer ~700 words, Australian spelling. image_query places only. Original wording. Round 2: 'little backing' interpretation attributed to investingLive; November unemployment 4.8% and full-time job fall added (investingLive; ABS figures as in 17 Dec ledger story).",
+  "created_at": "2026-12-22T12:00:00+10:00",
+  "run": "2026-12-22-1200"
+}

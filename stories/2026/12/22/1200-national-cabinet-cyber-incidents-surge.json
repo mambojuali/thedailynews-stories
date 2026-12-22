@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-22-national-cabinet-cyber-incidents-surge",
+  "title": "Cyber incident reports up 70 per cent as leaders meet on attack wave",
+  "slug": "national-cabinet-cyber-incidents-surge",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "cyber security",
+    "national cabinet",
+    "australian signals directorate",
+    "anthony albanese",
+    "ai"
+  ],
+  "image_query": [
+    "Parliament House Canberra",
+    "computer server room",
+    "laptop keyboard padlock"
+  ],
+  "excerpt": "National cabinet heard Australia's spy agency logged 1,089 cyber incident reports since July, as leaders urged people to lock down their accounts.",
+  "content_html": "<p>Australia's federal, state and territory leaders met online on Tuesday to coordinate their response to a wave of cyber attacks, and were told reports of domestic incidents have climbed about 70 per cent on last year.</p>\n<p>Prime Minister Anthony Albanese chaired the virtual national cabinet meeting. Australian Signals Directorate (ASD) director-general Abigail Bradshaw told leaders the agency had received 1,089 reports of domestic cyber incidents between 1 July and 21 December, compared with 639 over the same stretch of 2025.</p>\n<p>According to the meeting's official statement, most of the attacks involved the theft of data, while some knocked out core services. The statement said attacks were becoming faster, more sophisticated and more persistent, and that artificial intelligence was helping criminals carry them out at greater scale.</p>\n<h2>What leaders agreed</h2>\n<p>First ministers committed to keep coordinating the national response, but announced no new laws or funding. The Nightly had reported before the meeting that no policy changes were expected.</p>\n<p>Instead, leaders backed a set of basic steps for households and businesses: use passkeys or long, unique passphrases, switch on multi-factor authentication, keep devices updated and back up important files. They also urged people to rely on official advice and to use cyber.gov.au, actnowstaysecure.gov.au and Scamwatch to get help or report problems.</p>\n<p>National Cyber Security Coordinator Lieutenant General Michelle McGuinness told the meeting her office had assessed 949 incidents and given direct support in 86 of them. The ASD has also launched a campaign urging organisations to prepare before Christmas.</p>\n<h2>Holiday risk</h2>\n<p>Home Affairs Minister Tony Burke warned on Monday that thinner staffing over the Christmas break leaves businesses more exposed. \"It does carry extra risks,\" he told ABC Radio National. His own department took some online services offline at the weekend after a cyber incident.</p>\n<p>The ASD has advised businesses to shrink their exposure by disconnecting any systems that do not need to be online.</p>\n<p>Industry Minister Tim Ayres said the meeting was about getting every government working from the same playbook.</p>\n<p>The Opposition said the government needed to do more. Opposition industry spokesman Andrew Hastie said: \"The Prime Minister has one job this summer: to protect Australians from the growing threat of cyber-attacks.\"</p>\n<h2>Background</h2>\n<p>In recent weeks attacks have hit major retailers including Woolworths, Kmart and Aldi, as well as NAB, Australia Post and several state and federal agencies, exposing the personal details of millions of customers. Woolworths has said its online shopping will not return until 2027.</p>\n<p>Leaders also discussed the final report of the royal commission into antisemitism and social cohesion, and Albanese briefed them on the G20 summit in the United States.</p>",
+  "sources": [
+    {
+      "name": "Prime Minister of Australia — Meeting of National Cabinet, 22 December 2026",
+      "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026"
+    },
+    {
+      "name": "The Nightly",
+      "url": "https://thenightly.com.au/politics/anthony-albanese-to-chair-national-cabinet-meeting-with-state-and-territory-leaders-to-discuss-cyber-attacks-c-23329377"
+    },
+    {
+      "name": "Yahoo News Australia (NCA NewsWire)",
+      "url": "https://au.news.yahoo.com/extra-cyber-risks-businesses-over-214216525.html"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270"
+    }
+  ],
+  "editor_notes": "Facts checked against the PM's official national cabinet statement (primary, 22 Dec): virtual meeting, ASD 1,089 reports 1 Jul-21 Dec vs 639 (=70.4% rise, rounded 'about 70 per cent'), data theft/core services, AI scaling, endorsed steps and websites, McGuinness 949 assessed/86 supported, pre-Christmas campaign, royal commission and G20 items. 'No policy changes expected' attributed to The Nightly (21 Dec), also reported by indusage. Burke quote (5 words) and staffing warning, Ayres paraphrase, Hastie quote (17 words), ASD advice to take systems offline, Kmart/Aldi/NAB/Australia Post from Yahoo/NCA NewsWire (21 Dec). Home Affairs weekend incident from Yahoo and ABC; Woolworths online until 2027 from ABC. Conflicting counts of breached companies (50+ vs 100+) deliberately omitted. Two quotes, both attributed, under 20 words. Balance: government (Albanese, Burke, Ayres) and Opposition (Hastie). Freshness: meeting today; ledger has covered individual breaches but not national cabinet outcome. Headline 69 chars, excerpt <160, wire ~430 words, Australian spelling. image_query places/objects only. Original wording; no source sentences mirrored.",
+  "created_at": "2026-12-22T12:00:00+10:00",
+  "run": "2026-12-22-1200"
+}
