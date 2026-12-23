@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-23-congress-sends-chip-curbs-sp-cuts-nvidia",
+  "title": "Congress sends AI chip export curbs to Trump as S&P cuts Nvidia",
+  "slug": "congress-sends-chip-curbs-sp-cuts-nvidia",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "nvidia",
+    "ai chip export controls",
+    "us congress",
+    "china",
+    "s&p global"
+  ],
+  "image_query": [
+    "computer chip wafer",
+    "semiconductor fabrication cleanroom",
+    "United States Capitol"
+  ],
+  "excerpt": "The US House passed a chip export control package 331-0, as S&P cut Nvidia's credit rating over governance and export scrutiny.",
+  "content_html": "<p>Legislation tightening US controls on exports of advanced artificial intelligence chips is headed to President Donald Trump after the House of Representatives passed it unanimously, on the same day ratings agency S&amp;P Global cut Nvidia's credit rating.</p>\n<p>The House voted 331-0 on Monday, US time, to approve the Export Controls Modernization Act, a day after the Senate cleared the package without opposition. It was the House's last sitting day before the current Congress ends. The White House has not said whether Trump will sign the bill.</p>\n<p>The package draws on several earlier bills, including the Chip Security Act and the MATCH Act. It sorts chips into two tiers using performance thresholds written by Congress. Chips in the top \"restricted\" tier, which includes Nvidia's Blackwell processors, could not be licensed for sale to companies inside China. The Commerce Department could approve exports of lower \"covered\" chips, such as the H200, after giving Congress 15 days' notice.</p>\n<p>The bill also targets Chinese firms that rent advanced US chips through cloud providers, requires Commerce to track AI data centre chips shipped overseas, and calls for location verification or similar safeguards on exported chips. It increases penalties for breaches.</p>\n<p>House Foreign Affairs Committee chair Brian Mast, a Republican, called it \"the most comprehensive package of export controls in the history of Congress\". Senate Democratic leader Chuck Schumer said it was \"only the beginning\" and that Democrats would push further on export controls and AI safeguards.</p>\n<p>China's Commerce Ministry condemned the legislation and threatened countermeasures if Washington pressed ahead.</p>\n<p>Separately, S&amp;P lowered Nvidia's long-term issuer rating one notch to AA- from AA, with a negative outlook. The agency cited material weaknesses in internal controls that Nvidia has disclosed, which it said pointed to weak executive oversight. It also noted federal and state investigations into the company's export compliance, management conduct and controls. None of those inquiries has found a violation.</p>\n<p>Nvidia has said the control weaknesses did not lead to any misstatement of its accounts, and it has set up a board committee to oversee national security and export matters. S&amp;P said it was too early to judge that committee, and warned of a further cut if investigators find material export breaches or if past disclosures about the company's China exposure prove misleading.</p>\n<p>Scrutiny of the chipmaker has grown since the Commerce Department last month blacklisted Singapore-based Megaspeed over concerns it had diverted Nvidia chips to China. Nvidia has said allegations about Megaspeed were investigated and debunked.</p>\n<p>Nvidia shares fell almost 5 per cent overnight and a broad index of chip stocks lost 5.6 per cent, helping drag the Nasdaq down 1.6 per cent. The Australian sharemarket largely shrugged off the slide, with the ASX 200 up about 1 per cent on Wednesday.</p>",
+  "sources": [
+    {
+      "name": "ABC News (US) — House passes chip export control package",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+      "name": "Yahoo News — Congress passes AI chip export controls",
+      "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html"
+    },
+    {
+      "name": "Quartz — House passes AI chip export controls",
+      "url": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126"
+    },
+    {
+      "name": "Yahoo Finance — S&P cuts Nvidia credit rating",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html"
+    },
+    {
+      "name": "ABC News — Markets live, 23 December",
+      "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+    },
+    {
+      "name": "Finimize — Coles lifts Australian shares",
+      "url": "https://finimize.com/content/coles-lifts-australian-shares-as-shoppers-switch-supermarkets"
+    }
+  ],
+  "editor_notes": "Material development on 21 Dec 1200 Senate story: House passage 331-0 (ABC US, Yahoo, Quartz), bill now with Trump, plus S&P downgrade (Yahoo Finance, ABC AU live blog). Bill contents from ABC US and Yahoo. China reaction in ABC AU blog and Yahoo. Rating details match Yahoo Finance; 'none has established a violation' per ABC AU. Market moves from ABC AU blog; ASX 200 ~1% per Finimize. Quotes: Mast (11 words) and Schumer (3 words), both attributed, two quotes. Defamation: no allegation stated as fact about individuals; Megaspeed blacklisting attributed to Commerce with Nvidia denial; personal matters around Nvidia CEO deliberately omitted. Headline 63 chars, Australian spelling, image_query has no people. Wording original.",
+  "created_at": "2026-12-23T12:00:00+10:00",
+  "run": "2026-12-23-1200"
+}
