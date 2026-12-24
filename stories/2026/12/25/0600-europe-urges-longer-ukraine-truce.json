@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-25-europe-urges-longer-ukraine-truce",
+  "title": "Europe backs Kyiv's call for longer truce as Kremlin rules out talks",
+  "slug": "europe-urges-longer-ukraine-truce",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "ukraine",
+    "russia",
+    "ceasefire",
+    "volodymyr zelenskyy",
+    "kremlin",
+    "european union"
+  ],
+  "image_query": [
+    "Saint Sophia Cathedral Kyiv",
+    "Independence Square Kyiv winter",
+    "Kyiv skyline"
+  ],
+  "excerpt": "Ukraine and European leaders want the Christmas ceasefire extended to 8 January, but Moscow says it is sticking to the three truces agreed.",
+  "content_html": "<p>Ukraine and its European allies have urged Russia to turn the first of three US-brokered holiday truces into an unbroken pause lasting until 8 January, but the Kremlin said on Thursday that no talks on an extension had taken place.</p><p>The 48-hour Christmas ceasefire began at 2101 GMT on Wednesday and is due to end at the same time on Friday, which is 8.01am AEDT on Saturday. Two further pauses have been agreed: one over New Year, from 31 December to 2 January, and one for Orthodox Christmas, from 6 to 8 January.</p><p>Leaders of the United Kingdom, France, Germany, Italy and Poland, together with the European Commission and European Council, issued a joint statement calling for &ldquo;a full and continuous ceasefire, on land, in the sky and at sea&rdquo; across the entire holiday period. They said they were prepared to take part in negotiations.</p><p>President Volodymyr Zelenskyy thanked US President Donald Trump for brokering the arrangement and backed the European proposal. &ldquo;It would be even better not to return to war after these ceasefires,&rdquo; he said.</p><p>Kremlin spokesman Dmitry Peskov told reporters Moscow had heard Kyiv's proposal but was working only from the three truces already agreed, and that no other decisions had been made.</p><h2>Claims of violations</h2><p>Both sides accused the other of breaching the truce on its first day. Russia's Defence Ministry said its forces had fully observed the ceasefire and accused Ukraine of 337 drone launches, 80 munitions drops and nine artillery and mortar attacks, according to Al Jazeera. It warned of an appropriate response to any breach. The claims could not be independently verified.</p><p>Russian officials also reported a death from a Ukrainian drone strike in the Rostov region, although it was not clear whether it happened before or after the truce began.</p><p>Zelenskyy said Russian violations were being logged but that most of the front was calm, and Ukraine reported fewer Russian missile and drone attacks on the first day. Russian President Vladimir Putin said there had been minor breaches of no real consequence, according to Euronews.</p><p>According to CBS News, a senior Ukrainian MP said the United States was monitoring the pause through a system run by US European Command. Peskov said Russia was not aware of any such mechanism.</p><h2>Background</h2><p>The truces followed separate phone calls on 11 December between Trump and the two leaders. They began hours after one of Russia's heaviest recent bombardments of Kyiv and other cities, which Ukrainian officials said killed more than a dozen people.</p><p>Trump said he expected both countries to fully honour their commitments. US-led negotiations have so far made little progress towards a permanent settlement of the war, which began with Russia's full-scale invasion in February 2022.</p>",
+  "sources": [
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+      "name": "Yeni Şafak (Anadolu Agency)",
+      "url": "https://en.yenisafak.com/world/kremlin-says-no-discussions-held-on-extending-christmas-ceasefire-3727133"
+    }
+  ],
+  "editor_notes": "Editor (round 1, pass): facts traced to fact sheet (Euronews, CBS, Al Jazeera/AFP, Yeni Safak/Anadolu). Truce timings: 2101 GMT Wed to 2101 GMT Fri (8.01am AEDT Sat) per Al Jazeera and Yeni Safak; Orthodox truce dates 6-8 Jan per Euronews and CBS (Al Jazeera said 5-7 Jan; went with the two-source dates). Single-source items attributed: Russian MoD violation counts (Al Jazeera), Putin minor-violations remark (Euronews), US EUCOM monitoring (CBS). Pre-truce toll kept general (sources differ: 14, 16, 17) per rule 7. Two quotes, both under 20 words and attributed (joint European statement, Zelenskyy). Kyiv and Moscow both given their say. No source sentences mirrored. Headline 68 chars, excerpt 139, 453 words, Australian spelling. image_query is places only. Follows 24 Dec barrage story with material new development (extension calls, Kremlin refusal, violation claims).",
+  "created_at": "2026-12-25T06:00:00+10:00",
+  "run": "2026-12-25-0600"
+}
