@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-24-federal-online-services-offline-christmas-cyber",
+  "title": "ATO, ASIC and other federal online services go dark for Christmas",
+  "slug": "federal-online-services-offline-christmas-cyber",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "ato",
+    "asic",
+    "cyber security",
+    "australian signals directorate",
+    "small business"
+  ],
+  "image_query": [
+    "Australian Taxation Office building",
+    "computer server room",
+    "laptop keyboard padlock"
+  ],
+  "excerpt": "The ATO, ASIC and other federal agencies have switched off dozens of online services until 4 January as a precaution against cyber attacks.",
+  "content_html": "<p>The Australian Taxation Office, the corporate regulator and several other federal agencies have switched off a long list of online services until early January, saying the move is a precaution against a surge in cyber attacks rather than a response to any breach.</p><p>The ATO's outage began on Thursday and runs to 4 January. Services going dark include the Australian Business Register, where businesses apply for and manage an ABN, the director ID website, superannuation tools such as SuperMatch and SuperTICK, the Tax Practitioners Board website and online services for foreign investors. Services for non-residents will stay offline until further notice.</p><p>The tax office said its systems had not been breached and no taxpayer data had been compromised. It said it acted on advice from the Department of Home Affairs and the Australian Cyber Security Centre to cut exposure to internet-facing threats. Individuals, businesses and tax agents can still lodge and pay through ATO Online, and the office said it would waive interest or penalties for people who miss obligations because of the outage.</p><h2>Registers closed</h2><p>The Australian Securities and Investments Commission suspended its online registers and portals on Wednesday afternoon until 9am on 4 January. That halts company and business name registrations, updates to company details, document lodgements and register searches. ASIC said it would not charge late fees or take regulatory action where a missed deadline was caused solely by the shutdown, and urged people to take care dealing with unfamiliar businesses they cannot check.</p><p>Treasury's Foreign Investment Portal and several business.gov.au services, including the grants portal, are also offline until 4 January, SBS News reported. The employment department has suspended systems including the Unique Student Identifier portal, while Queensland's state-owned Energex and Ergon Energy Network have closed customer and electrician portals, saying the power network itself is unaffected. According to AAP, more than 100 Commonwealth services across 10 departments and agencies have been switched off.</p><h2>Attack wave</h2><p>The shutdowns follow a month of cyber incidents affecting major retailers, banks and government bodies. The Australian Signals Directorate received 1,089 incident reports between 1 July and 21 December, up from 639 in the same period a year earlier.</p><p>Signals Directorate director-general Abigail Bradshaw said organisations taking systems offline were &ldquo;prioritising security over system availability in accordance with government advice&rdquo;. Cyber Security Minister Tony Burke has acknowledged the holiday period carries extra risk and warned that stolen data could be used in a later wave of scams.</p><p>The opposition has criticised the government's handling of the crisis. In a joint statement, Opposition Leader Angus Taylor and frontbenchers Andrew Hastie and Tim Wilson said the prime minister should &ldquo;urgently explain the extraordinary scale of the shutdown of commonwealth digital services&rdquo;. Opposition frontbencher Ted O'Brien said the government had been caught flat-footed despite months of warnings.</p>",
+  "sources": [
+    {
+      "name": "Australian Taxation Office — ATO systems December 2026 to January 2027",
+      "url": "https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027"
+    },
+    {
+      "name": "Australian Taxation Office — ATO takes precautionary steps to strengthen system security",
+      "url": "https://www.ato.gov.au/media-centre/ato-takes-precautionary-steps-to-strengthen-system-security"
+    },
+    {
+      "name": "SBS News",
+      "url": "https://www.sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56"
+    },
+    {
+      "name": "Yahoo News Australia (NCA NewsWire)",
+      "url": "https://au.news.yahoo.com/albanese-accused-being-flat-footed-211901811.html"
+    },
+    {
+      "name": "AAP via Canberra CityNews",
+      "url": "https://citynews.com.au/2026/small-firms-fear-hacks-as-government-shuts-services/"
+    },
+    {
+      "name": "Yahoo Finance Australia",
+      "url": "https://au.finance.yahoo.com/news/ato-asic-and-other-major-aussie-government-services-go-dark-over-christmas-and-nye-202458557.html"
+    }
+  ],
+  "editor_notes": "Freshness: ATO outage starts today (24 Dec); material new development on cyber wave (prior ledger items 20 and 22 Dec covered Home Affairs and National Cabinet, not the agency shutdowns). ATO services/dates/no-breach/penalty relief checked against two ATO primary pages. ASIC dates: SBS and NCA both say from Wednesday afternoon to 9am 4 Jan (Yahoo Finance said 22 Dec; used the majority version). DEWR, business.gov.au, Treasury FIRB portal, Energex/Ergon from SBS; '100+ services, 10 agencies' attributed to AAP. ASD figures from SBS (match 22 Dec ledger story). Quotes: Bradshaw (11 words, SBS) and Taylor/Hastie/Wilson joint statement (11 words, NCA), both attributed; 2 quotes total. Burke and O'Brien paraphrased. Balance: government (Burke, ASD) and opposition both given. No individuals accused of wrongdoing. Wording original; no source sentences mirrored. Headline 64 chars, excerpt under 160, Australian spelling. image_query: building/objects only.",
+  "created_at": "2026-12-24T12:00:00+10:00",
+  "run": "2026-12-24-1200"
+}
