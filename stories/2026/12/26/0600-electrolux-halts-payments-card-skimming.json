@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-26-electrolux-halts-payments-card-skimming",
+  "title": "Electrolux halts online payments as card-skimming attacks spread",
+  "slug": "electrolux-halts-payments-card-skimming",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "cyber attacks",
+    "electrolux",
+    "supré",
+    "card skimming",
+    "online shopping",
+    "retail"
+  ],
+  "image_query": [
+    "credit card payment terminal",
+    "online shopping laptop credit card",
+    "payment card"
+  ],
+  "excerpt": "Electrolux has frozen payments on five Australian sites after card-stealing code was found, a day after Supré warned 32,000 shoppers.",
+  "content_html": "<p>Electrolux has switched off online payments across five of its Australian appliance websites after security researchers found code designed to steal shoppers' card details, the second local retailer caught up in a card-skimming campaign in two days.</p><h2>What happened</h2><p>The affected stores are Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ and Unilux, which all run on the same e-commerce platform.</p><p>Australian cyber security firm Dvuln said the malicious code had been present on the Westinghouse site since at least 30 November and was still running at 3pm AEDT on Christmas Day, when it checked. UK researcher Scott Helme had first flagged the interference on Thursday.</p><p>\"We've confirmed a live payment card skimmer running on the check-out,\" Dvuln chief executive Jamieson O'Reilly told the ABC.</p><p>The code pops up a convincing copy of the payment window, captures the card number and sends it to a server controlled by the attacker. Dvuln tested it with dummy card details, so it did not see real data being taken. O'Reilly said the code did not appear on every visit, which makes it harder to spot.</p><p>Electrolux Group said it was \"investigating the issue to determine the extent of any activity and assess next steps\". It has stopped access to its payment gateways on all five sites while that work continues. The company has not said how long the code was active on each site, how many customers may be affected, or whether any card data was taken.</p><p>The disclosure came a day after fashion chain Supré said more than 32,000 online shoppers may have had their card details stolen. TMC Insight reported the company had notified 32,462 customers.</p><p>At Supré, the checkout was compromised from 10 November to 24 December. Attackers did not breach the retailer directly. Instead they slipped code in through SkyGlue, an outside website analytics tool, according to the ABC. Dvuln's review of the attackers' server found full card numbers, expiry dates and security codes, along with names, email and postal addresses and phone numbers. Supré said it disabled the tool and its website was now secure.</p><h2>Why it matters</h2><p>Dutch security firm Sansec has linked the Supré attack to a group it calls QuickFetch, which it says has been targeting online stores around the world in the same way since October.</p><p>Rather than breaking into a retailer's own systems, the group tampers with scripts supplied by third-party vendors that many websites load, such as analytics, privacy or translation tools. BleepingComputer reported that the group has recently hit the checkout of US security company DigiCert and compromised scripts used by bookseller Barnes &amp; Noble.</p><p>No link between the Electrolux code and QuickFetch has been confirmed.</p><p>The attacks add to a run of cyber incidents that has hit Australian businesses and government agencies in recent weeks. They also land in the busiest stretch of the retail calendar, with Boxing Day sales pushing large numbers of shoppers online.</p><h2>What it means for you</h2><ul><li><strong>Shoppers:</strong> If you bought from Supré online between 10 November and 24 December, or from one of the five Electrolux-group stores since late November, check your card statements closely and contact your bank if anything looks unfamiliar. Supré has contacted customers it believes were affected, and those customers should ask their bank for a replacement card.</li><li><strong>Warning signs:</strong> Researchers said victims may have typed in their card details twice, because the fake window disappears and the real one loads in its place. Many would have assumed the site had simply glitched.</li><li><strong>Wallet payments:</strong> The ABC reported no sign that people who paid at Supré with Apple Pay, Google Pay or PayPal were affected.</li><li><strong>Losses:</strong> A cyber security expert told the ABC that banks are generally good at picking up misuse, and customers should not end up out of pocket.</li><li><strong>Small online retailers:</strong> The attacks show the risk of loading code from outside vendors at checkout. Businesses can review which third-party scripts run on their payment pages and ask their platform provider what monitoring is in place.</li></ul><h2>What's next</h2><p>Electrolux has not said when payments will be restored on its sites or when its investigation will finish. Customers can expect further detail once the company establishes whether any card data was taken and how many people were exposed.</p><p>Supré has said the affected analytics tool has been switched off and that independent specialists have checked its website. Sansec has said it is continuing to track the QuickFetch campaign.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Electrolux",
+      "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+    },
+    {
+      "name": "ABC News — Supré",
+      "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+    },
+    {
+      "name": "Beinsure",
+      "url": "https://beinsure.com/news/electrolux-suspends-online-payments-after-card-skimming-attack/"
+    },
+    {
+      "name": "TMC Insight",
+      "url": "https://insight.tmcnet.com/insight/card-skimming-attack-puts-32462-supr-shoppers-at-risk-ba89e4"
+    },
+    {
+      "name": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards"
+    }
+  ],
+  "editor_notes": "Editor (round 1, pass after two fixes: removed an expert's name because spelling could not be confirmed in a second source; replaced an unsourced claim in 'What's next'). Electrolux brands, 30 November start, 3pm AEDT Christmas Day check and Electrolux statement match ABC and Beinsure. Supré window (10 Nov to 24 Dec), SkyGlue vector, data types and 32,000+ figure from ABC; exact 32,462 attributed to TMC Insight. QuickFetch attribution to Sansec per ABC; DigiCert/Barnes & Noble per BleepingComputer, attributed. No link between Electrolux and QuickFetch claimed. Unverified single-source items (regulator notifications, count of attacked businesses) left out. Two quotes, under 20 words, attributed (O'Reilly, Electrolux Group). Consumer tips are factual, from researchers and ABC; no financial advice. No mirrored sentences. Headline 64 chars, excerpt 133, word count in range, Australian spelling. image_query objects only.",
+  "created_at": "2026-12-26T06:00:00+10:00",
+  "run": "2026-12-26-0600"
+}

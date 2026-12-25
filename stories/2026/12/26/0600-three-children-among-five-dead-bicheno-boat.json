@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-26-three-children-among-five-dead-bicheno-boat",
+  "title": "Three children among five dead in Tasmanian east coast boat tragedy",
+  "slug": "three-children-among-five-dead-bicheno-boat",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "tasmania",
+    "bicheno",
+    "boating accident",
+    "tasmania police",
+    "coroner"
+  ],
+  "image_query": [
+    "Bicheno Tasmania coastline",
+    "Bicheno Gulch",
+    "Tasmania east coast sea"
+  ],
+  "excerpt": "Searchers found the bodies of two men on Christmas Day, a day after three children were recovered when their boat overturned off Bicheno.",
+  "content_html": "<p>Five people, including three children, have died after a small recreational boat overturned off Bicheno on Tasmania's east coast, with searchers recovering the last two bodies on Christmas Day morning.</p><p>Tasmania Police said an adult man's body was found on the beach near Four Mile Creek, north of Bicheno, at about 6.15am on Friday. A second body was located close to shore, south of the creek, at about 9am.</p><p>Police believe the two are brothers aged 62 and 57 who had been missing since Wednesday. Formal identification has not yet taken place.</p><p>The bodies of three children, two brothers aged 12 and 14 and an 11-year-old girl, were recovered on Christmas Eve during a large air and sea search. The upturned vessel was found the same day.</p><h2>What happened</h2><p>The group set out from the Bicheno Gulch boat ramp at about 6.45am on Wednesday in a 5.1-metre aluminium half-cabin boat to check craypots. A relative raised the alarm when they had not come back by 1.30pm.</p><p>The search involved police vessels including the Cape Wickham, the Westpac Rescue Helicopter and an Australian Maritime Safety Authority rescue jet. Rough conditions, including seas of up to three metres and strong winds, slowed the effort in its early stages, according to the ABC.</p><p>All five were from the Launceston area. Police said the children were living in the care of one of the men and his wife.</p><h2>Cause still unknown</h2><p>Police have not determined why the boat capsized or how all five people ended up in the water. They believe the vessel carried the required safety equipment, including life jackets, the ABC reported.</p><p>A report will be prepared for the coroner, and police said their investigation is continuing.</p><p>Tasmania Police Commander Jason Elmer described the loss as an \"incredibly tragic event\" and thanked the crews who had searched over two days in difficult weather.</p><p>\"Our hearts go out to everyone affected during this incredibly difficult time,\" Elmer said in a police statement.</p><p>Police said it was the state's deadliest recreational boating accident since 1999, when five people died off Cape Bruny in the south-east.</p><p>Premier Jeremy Rockliff offered his condolences to the families and the Bicheno community, Pulse Tasmania reported.</p><p>Police said they would not release further details about those who died, and the families have asked for privacy.</p>",
+  "sources": [
+    {
+      "name": "Tasmania Police — media release",
+      "url": "https://www.police.tas.gov.au/news-events/media-releases/bodies-of-two-men-located-after-bicheno-boating-incident/"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568"
+    },
+    {
+      "name": "ABC News — 24 December",
+      "url": "https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318"
+    },
+    {
+      "name": "Pulse Tasmania",
+      "url": "https://pulsetasmania.com.au/news/five-now-dead-as-bodies-of-two-men-found-after-bicheno-boat-tragedy/"
+    }
+  ],
+  "editor_notes": "Editor (round 1, pass): times, places, ages, 5.1m boat, Bicheno Gulch ramp, search assets and coroner report checked against the Tasmania Police release (primary) and ABC. Sea conditions and life jackets attributed to the ABC. Worst since 1999 Cape Bruny per ABC and Pulse Tasmania. Rockliff condolence single-source, attributed to Pulse Tasmania. No victims named; children identified by age only, matching police; families' privacy request noted. No speculation on cause. Two quotes under 20 words, attributed (Elmer via ABC and police release). No mirrored sentences. Headline 67 chars, excerpt 137, 386 words, Australian spelling. image_query is places only.",
+  "created_at": "2026-12-26T06:00:00+10:00",
+  "run": "2026-12-26-0600"
+}
