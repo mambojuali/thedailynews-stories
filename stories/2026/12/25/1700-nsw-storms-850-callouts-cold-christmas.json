@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-25-nsw-storms-850-callouts-cold-christmas",
+  "title": "NSW storms bring 850 call-outs on Sydney's coldest Christmas in years",
+  "slug": "nsw-storms-850-callouts-cold-christmas",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "nsw ses",
+    "severe weather",
+    "sydney",
+    "bureau of meteorology",
+    "christmas",
+    "flooding"
+  ],
+  "image_query": [
+    "Sydney storm clouds harbour",
+    "flooded road New South Wales",
+    "SES rescue vehicle"
+  ],
+  "excerpt": "A coastal low brought rain, flooding and a winter-like chill to NSW on Christmas Day, with 850 SES call-outs and nine flood rescues by mid-afternoon.",
+  "content_html": "<p>Emergency crews in New South Wales answered 850 calls for help and carried out nine flood rescues on Christmas Day, as a coastal low drenched the state's east and gave Sydney its chilliest 25 December in more than a decade.</p><p>The NSW State Emergency Service said more than 300 volunteers had been sent out between midnight and 2.30pm on Friday. Most jobs involved trees brought down by wind, roofs letting in water and requests for sandbags. Sydney's metropolitan zone accounted for 514 of the incidents and the northern zone for 244.</p><p>Crews moved a child and family out of a caravan park at Lemon Tree Passage and were called to a car caught in floodwater at Wisemans Ferry. On the South Coast, the sea was eating into the shoreline at Surfside, near Batemans Bay, where volunteers knocked on doors and warned some residents they may have to leave if conditions worsened.</p><p>More than 6,000 homes and businesses between the Blue Mountains and Ulladulla had no power at 7am, according to the ABC.</p><h2>A cold, wet Christmas</h2><p>Sydney's top temperature was about 17 degrees, and gusty southerly winds made it feel far cooler. The Bureau of Meteorology blamed the coastal low for the conditions, AFP reported. Earlier in the month, parts of the south-east had sweltered in temperatures close to 40 degrees. A light dusting of snow also fell in the Snowy Mountains on Christmas Eve.</p><p>The SES expects the worst of the weather to clear from Newcastle, the Hunter and Sydney overnight, but to shift south, bringing more rain and damaging winds to the Illawarra and South Coast into Boxing Day. Unusually high tides on Saturday could cause more trouble along the coast. The service had forecast 50 to 70 millimetres of rain on Saturday, with isolated falls of up to 90 millimetres, before conditions settle on Sunday.</p><p>The emergency comes two days after crews dealt with more than 870 requests for help when severe thunderstorms hit the Central West, Sydney and Newcastle on Wednesday.</p><p>NSW SES Assistant Commissioner Dean Storey asked people to take care over the holiday period. &ldquo;We don&rsquo;t want lives lost due to people making poor decisions,&rdquo; he said on Christmas Eve.</p><h2>Heat in the west and north</h2><p>The rest of the country had very different weather. Perth was forecast to reach the low to mid-30s, and a total fire ban was declared across much of Western Australia, where inland areas near Onslow were tipped to reach 46 or 47 degrees. A heatwave warning was in place for Queensland's tropical north, and the bureau told NCA NewsWire there was a moderate chance a low off north Queensland could become a cyclone from Boxing Day.</p><p>People who need help with floods or storms can call the NSW SES on 132 500. In a life-threatening emergency, call triple zero (000).</p>",
+  "sources": [
+    {
+      "name": "NSW SES — media release via Medianet, 25 December",
+      "url": "https://newshub.medianet.com.au/2026/12/media-release-christmas-day-floods-and-storms-impact-nsw/188032/"
+    },
+    {
+      "name": "NSW SES — Christmas coastal low forecast, 24 December",
+      "url": "https://www.ses.nsw.gov.au/news/christmas-coastal-low-forecast-nsw-ses-urges-communities-prepare"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434"
+    },
+    {
+      "name": "AFP via Malay Mail",
+      "url": "https://www.malaymail.com/news/world/2026/12/25/sydney-shivers-as-coldest-christmas-in-over-a-decade-brings-wind-rain-and-outages/248409"
+    },
+    {
+      "name": "DPA via Yahoo News",
+      "url": "https://www.yahoo.com/news/weather-news/articles/sydney-marks-coldest-christmas-day-050328108.html"
+    },
+    {
+      "name": "NCA NewsWire via Yahoo News Australia",
+      "url": "https://au.news.yahoo.com/wild-weather-christmas-weekend-235728377.html"
+    }
+  ],
+  "editor_notes": "Editor (round 1, fixes made: Wednesday storms re-dated to 'two days after'; dropped unsourced Lemon Tree Passage location detail; earlier heat softened to 'earlier in the month' because DPA says days and AFP says weeks). SES figures (850 incidents, 9 flood rescues, 300+ volunteers, 514 Metro, 244 Northern, Surfside erosion, Lemon Tree Passage relocation, Wisemans Ferry) match the NSW SES 25 December release; 870+ requests on 23 December and Saturday rain totals from the SES 24 December release. 6,000 outages attributed to the ABC (carried by DPA and others). Sydney 17C: AFP says coldest Christmas since 2012 per BOM, DPA says since 2007, so copy says 'more than a decade'. City temperatures, WA fire ban, Onslow, Qld heatwave from the ABC weather wrap; cyclone chance attributed to the bureau via NCA NewsWire. Minns quote left out (one outlet only). One quote (Storey, 11 words, primary SES release). No mirrored sentences. Not political. Headline 69 chars, excerpt 149, about 470 words, Australian spelling. image_query is places/objects only.",
+  "created_at": "2026-12-25T17:00:00+10:00",
+  "run": "2026-12-25-1700"
+}
