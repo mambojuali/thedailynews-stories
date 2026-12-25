@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-25-dutch-court-bans-meta-glasses-sales",
+  "title": "Dutch court bans sales of Meta's camera glasses over privacy",
+  "slug": "dutch-court-bans-meta-glasses-sales",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "meta",
+    "smart glasses",
+    "privacy",
+    "netherlands",
+    "gdpr",
+    "ai"
+  ],
+  "image_query": [
+    "Amsterdam courthouse",
+    "smart glasses camera",
+    "Amsterdam canal houses"
+  ],
+  "excerpt": "An Amsterdam court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands, finding they breach European privacy law.",
+  "content_html": "<p>A court in Amsterdam has banned the sale of Meta's camera-equipped smart glasses in the Netherlands, ruling on Thursday that the devices breach Europe's data protection law by capturing people who never agreed to be recorded.</p><p>The Amsterdam District Court also ordered the US tech giant to stop using video and audio of people living in the Netherlands, gathered through the glasses, to train its artificial intelligence models.</p><p>Meta faces penalties of €100,000 (about US$107,000) for each day it fails to comply from 18 January, up to a ceiling of €10 million, according to the Associated Press and Dutch outlet DutchReview.</p><h2>Why the court acted</h2><p>The urgent case was brought by the Dutch Consumers' Association, known as the Consumentenbond, and two digital rights foundations, Offlimits and The Firewall. A hearing was held on 26 November.</p><p>The judge found Meta had not adequately explained its legal basis under the EU's General Data Protection Regulation (GDPR) for handling the personal data of bystanders filmed by wearers. The court pointed to the glasses' ordinary appearance and said the small LED light that signals recording did little to warn people nearby.</p><p>The ruling described the risk as a large-scale and structural unlawful breach of personal privacy, according to the AP. Claims against eyewear maker EssilorLuxottica, Meta's manufacturing partner, were dismissed because the judge found they mainly concerned Meta, The Firewall said.</p><p>Offlimits director Robbert Hoving welcomed the decision. \"This is the first place in the world where this has succeeded,\" he told DutchReview.</p><h2>Meta to appeal</h2><p>Meta said it would appeal. The company said the decision was \"based on an incorrect assessment of how our products and privacy protections work\", according to UPI, and argued the glasses meet European rules including the GDPR.</p><p>In court, Meta had argued the recording light was enough warning and that it should not be held responsible for misuse by wearers. The judge rejected both arguments.</p><p>The ban is provisionally enforceable, meaning it stays in force while an appeal is heard, according to The Firewall. UPI reported it was unclear whether people who already own the glasses could keep using them.</p><h2>Australian scrutiny</h2><p>The ruling comes as regulators elsewhere examine camera glasses. In August, the Office of the Australian Information Commissioner sent preliminary inquiries about smart glasses to companies including Meta, Google and Kmart, according to law firm Pinsent Masons, and later opened an investigation into a China-based smart glasses app maker that did not respond.</p><p>In November, the Dutch privacy watchdog advised consumers not to buy smart glasses at all, UPI reported, without singling out Meta.</p>",
+  "sources": [
+    {
+      "name": "Associated Press via ABC News (US)",
+      "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747"
+    },
+    {
+      "name": "UPI via Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/dutch-court-rules-meta-smart-141138231.html"
+    },
+    {
+      "name": "DutchReview",
+      "url": "https://dutchreview.com/news/court-makes-netherlands-first-country-to-ban-sale-of-meta-glasses/"
+    },
+    {
+      "name": "The Firewall — statement on the ruling",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+    },
+    {
+      "name": "Pinsent Masons Out-Law — OAIC smart glasses probe",
+      "url": "https://www.pinsentmasons.com/out-law/news/australia-smart-glasses-probe"
+    }
+  ],
+  "editor_notes": "Freshness: ruling Thursday 24 Dec (Amsterdam), within 24h; not in ledger. Facts cross-checked AP, UPI, DutchReview and plaintiff The Firewall. Fine figures (EUR100,000/day from 18 Jan, EUR10m cap) match AP, UPI and DutchReview; US$ conversion per AP. Firewall says effective on service; used AP/DutchReview 18 Jan penalty date. Plaintiffs, GDPR basis, LED-light reasoning, EssilorLuxottica dismissal (Firewall only, attributed). Australian angle: OAIC preliminary inquiries from August per Pinsent Masons (attributed). Quotes: Hoving 12 words (DutchReview), Meta 13 words (UPI); 2 quotes, attributed. Meta's side given. Omitted unverified single-source watchdog test details. Wording original. Headline 60 chars, excerpt <160, Australian spelling. image_query: places/objects only.",
+  "created_at": "2026-12-25T12:00:00+10:00",
+  "run": "2026-12-25-1200"
+}
