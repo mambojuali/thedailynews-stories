@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-26-japan-mynaportal-hack-300000-exposed",
+  "title": "Hack of Japan's online ID portal may have exposed 300,000 people's data",
+  "slug": "japan-mynaportal-hack-300000-exposed",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "cyber attacks",
+    "japan",
+    "digital agency",
+    "mynaportal",
+    "data breach",
+    "my number"
+  ],
+  "image_query": [
+    "Tokyo Kasumigaseki government buildings",
+    "Japan My Number card",
+    "server room data centre"
+  ],
+  "excerpt": "Japan's Digital Agency says names, addresses, ID numbers and bank details may have leaked after intruders reached systems linked to its Mynaportal site.",
+  "content_html": "<p>Personal details of about 300,000 people may have been exposed after intruders gained access to online application systems linked to Mynaportal, the website Japanese residents use to deal with government through the national My Number ID scheme, Japan's Digital Agency said on Friday.</p><p>The agency said names and addresses were involved for all of those people. The 12-digit My Number identification codes of about 9,000 people may also have leaked, along with bank account numbers that about 11,000 applicants had typed into forms, according to Jiji Press and technology site ITmedia.</p><p>Email addresses and phone numbers may also have been exposed. The agency said account balances were not part of the data and that all of the figures could change as its investigation continues.</p><p>Most of the records came from applications that people started but never finished, through an online system for filing paperwork with local councils and a one-stop service for registering new companies, ITmedia reported.</p><h2>How it was found</h2><p>Staff noticed a string of errors in the application system on 19 December and took both services offline the same day. Digital Transformation Minister Toshiharu Furukawa announced the unauthorised access on 22 December, but did not say then that personal data may have leaked.</p><p>\"We take the incident very seriously,\" Furukawa told a news conference on Friday, Jiji Press reported.</p><p>The agency said it had found no sign so far that the information had been misused. It has not said how the intruders got in, and the cause remains under investigation.</p><h2>Services still offline</h2><p>The agency said the Mynaportal site itself and the system that links My Number cards to health insurance were not affected, and the cards can still be used.</p><p>But online applications for changes of address, passports and pensions remain suspended, as does registering a bank account to receive government payments. Residents have been told to go to council offices or passport centres, or to apply by post. The agency aims to restore the services as early as possible in January.</p><p>It has also warned people to watch for scam emails, calls and text messages pretending to come from government agencies, saying it never asks for passwords or credit card details that way.</p><p>The breach comes as governments elsewhere deal with their own attacks. In Australia, ASIC and several other federal agencies switched off some online services over the Christmas break as a precaution amid a wave of cyber attacks.</p>",
+  "sources": [
+    {
+      "name": "Nippon.com (Jiji Press)",
+      "url": "https://www.nippon.com/en/articles/-/59548"
+    },
+    {
+      "name": "ITmedia News",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/"
+    },
+    {
+      "name": "Taipei Times — World News Quick Take",
+      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/26/2003870136"
+    },
+    {
+      "name": "ABC News — agencies offline over holidays",
+      "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
+    }
+  ],
+  "editor_notes": "Editor (round 1, pass). Freshness: Digital Agency disclosed the scale of the possible leak on Friday 25 December JST; earlier 22 December announcement gave no leak figures, so this is new. 300,000 / 9,000 / 11,000 figures, data types, 19 Dec detection, 22 Dec ministerial announcement match Jiji (Nippon.com) and ITmedia; Taipei Times agrees on figures and January restoration. Unaffected systems, suspended services, scam warning and 'no misuse confirmed' from ITmedia, misuse point also in Jiji. One quote (Furukawa, 6 words, attributed to Jiji, translated). Cause not stated by any source, so none given. Dropped unverified Mynaportal user count (AI-generated aggregator only) and the single-source South Korea customs hack. Australian context line supported by ABC 23 Dec report already covered in ledger. No people in image_query. Headline 70 chars, excerpt under 160, wire length, Australian spelling. Round 2 fix: removed unsupported 'several attacks in the region' framing.",
+  "created_at": "2026-12-26T12:00:00+10:00",
+  "run": "2026-12-26-1200"
+}

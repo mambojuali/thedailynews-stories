@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-26-missiles-hit-kyiv-as-christmas-truce-ends",
+  "title": "Missiles hit Kyiv within an hour of Christmas truce ending",
+  "slug": "missiles-hit-kyiv-as-christmas-truce-ends",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "ukraine",
+    "russia",
+    "kyiv",
+    "holiday ceasefire",
+    "finland"
+  ],
+  "image_query": [
+    "Kyiv skyline Dnipro river winter",
+    "Kyiv city centre night",
+    "air raid shelter Kyiv metro"
+  ],
+  "excerpt": "Russian ballistic missiles struck Kyiv early on Saturday, shortly after a US-brokered 48-hour Christmas ceasefire between Russia and Ukraine expired.",
+  "content_html": "<p>Russian ballistic missiles struck Kyiv early on Saturday, shortly after a US-brokered 48-hour Christmas ceasefire between Russia and Ukraine ran out at the end of Friday.</p><p>The truce expired at 11pm Kyiv time, midnight in Moscow. Explosions were heard in the Ukrainian capital at about 12.05am, roughly an hour later, the Kyiv Independent and Radio Free Europe/Radio Liberty reported. That was about 9am on Saturday, Sydney time.</p><p>\"Explosions in Kyiv. The capital is under ballistic attack. Take cover!\" Kyiv mayor Vitali Klitschko wrote on Telegram. He said infrastructure sites had been hit and urged residents to stay in shelters.</p><p>No casualties were immediately reported.</p><h2>A truce that mostly held</h2><p>The US military said neither side carried out major long-range strikes while the ceasefire was in place, Reuters reported. Fighting continued along the front line, however, and each side accused the other of breaking the deal.</p><p>Ukraine's General Staff reported 101 Russian assaults, about 4,000 drone strikes and at least 665 shelling incidents over the two days. Russia claimed Ukraine committed more than 3,500 violations. Neither set of figures has been independently verified.</p><p>Russian strikes on front-line areas of the Zaporizhzhia and Kherson regions killed at least one person and injured five on Christmas Day, Ukrainian military officials said, according to the Kyiv Independent.</p><p>Moscow had rejected calls from Kyiv and European governments to extend the pause. Russian President Vladimir Putin said in a television interview that Russia had received no proposal for ceasefires beyond the three two-day periods already agreed, Reuters reported.</p><p>The remaining two truces are due to cover New Year and Orthodox Christmas, which falls on 7 January.</p><p>At least 20 people were killed in a Russian barrage on Wednesday, before the ceasefire began, according to Reuters. Ukrainian President Volodymyr Zelensky said Russia fired more than 80 missiles and over 200 drones at energy, water and transport sites.</p><h2>Finland reports new incursion</h2><p>Separately, Finland's defence ministry said it had detected, late on Friday, a likely breach of its airspace over the Gulf of Finland, off the town of Porvoo near Helsinki, probably by a Russian military aircraft, RFE/RL reported. An investigation is under way.</p><p>Two days earlier, Finland's air force shot down an object that President Alexander Stubb said was highly likely a Russian cruise missile carrying explosives. Stubb said there were no grounds to believe it had been deliberately aimed at Finland.</p><p>Kremlin spokesman Dmitry Peskov said he would not comment on the missile until it had been properly investigated, RFE/RL reported.</p>",
+  "sources": [
+    {
+      "name": "Reuters via The Jerusalem Post",
+      "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384"
+    },
+    {
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+      "name": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
+    },
+    {
+      "name": "Aju Press",
+      "url": "https://www.ajupress.com/view/20261226090756825"
+    }
+  ],
+  "editor_notes": "Editor (round 1, one fix then pass). Material new development since 24-25 Dec Ukraine stories: truce has ended and strikes resumed. End time (11pm Kyiv / midnight Moscow) and ~12.05am blasts from Kyiv Independent and RFE/RL; Reuters says 'moments after', so copy says 'within an hour'. 12.05am Kyiv = 9.05am AEDT. Klitschko quote (10 words) per RFE/RL; shelter call per Reuters. No casualties immediately reported per Kyiv Independent and Aju Press. Violation counts from RFE/RL, both sides given and flagged unverified. Putin and US military lines from Reuters (Aju Press agrees). Fix: upcoming truce dates differ between sources (30 Dec-1 Jan / 5-7 Jan vs 31 Dec-1 Jan / 6-7 Jan), so exact dates removed. Pre-truce toll 'at least 20' attributed to Reuters. Finland incursion attributed to RFE/RL; Stubb remarks per RFE/RL, 'not deliberate' also reported by NYT summary. Round 2 fixes: removed unsourced 'one of its largest attacks of the winter'; replaced 'Kremlin has not commented on either incident' with Peskov declining comment on the missile pending investigation (RFE/RL), paraphrased. Two quotes max: one used. No graphic detail. image_query places only. Headline 58 chars, excerpt under 160, Australian spelling.",
+  "created_at": "2026-12-26T12:00:00+10:00",
+  "run": "2026-12-26-1200"
+}
