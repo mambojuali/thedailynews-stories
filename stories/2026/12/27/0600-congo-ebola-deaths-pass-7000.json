@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-27-congo-ebola-deaths-pass-7000",
+  "title": "Congo's Ebola outbreak passes 7,000 deaths as violence hampers response",
+  "slug": "congo-ebola-deaths-pass-7000",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "ebola",
+    "democratic republic of the congo",
+    "world health organization",
+    "bundibugyo virus",
+    "public health"
+  ],
+  "image_query": [
+    "Beni North Kivu",
+    "North Kivu Democratic Republic of the Congo",
+    "Ebola treatment unit tent"
+  ],
+  "excerpt": "More than 7,000 people have now died in Congo's worst Ebola outbreak, with fighting in the east making it harder to contain the virus.",
+  "content_html": "<p>The death toll from the Ebola outbreak in the Democratic Republic of the Congo has climbed above 7,000, according to Health Ministry figures released on Saturday, making it the deadliest the country has recorded.</p><p>The ministry's data shows 7,021 deaths from 13,946 confirmed infections, while 3,921 people have recovered. In October, local health officials had put the number of deaths at about 5,000, the ABC reported.</p><p>The outbreak was declared on 15 May and is Congo's 17th. It is now the second-deadliest Ebola epidemic on record, behind the West African outbreak of 2014 to 2016, which killed more than 11,000 of the more than 28,000 people infected.</p><h2>A rare strain with no vaccine</h2><p>This outbreak is caused by the Bundibugyo species of Ebola, which is uncommon. There is no approved vaccine or dedicated treatment for it, although trials are under way.</p><p>Eight provinces have reported cases. Four of them are affected by armed conflict, as government troops fight rebel groups in the mineral-rich east of the country.</p><p>The violence has made the response much harder. More than 130 health facilities have been caught up in attacks or fighting since May, and both civilians and health workers have been targeted, according to the Associated Press.</p><p>World Health Organization director-general Tedros Adhanom Ghebreyesus visited Bunia and other hotspots last weekend and called for a ceasefire so medical teams could work safely. He said earlier this month that two workers carrying supplies had been killed in an armed attack, and noted that conditions had improved in areas free of fighting.</p><h2>Signs of progress in some provinces</h2><p>Four provinces, South Kivu, Nord-Ubangi, Sud-Ubangi and Bas-Uélé, have now gone 42 days without a new confirmed case. That is the benchmark used before an area can be declared free of Ebola.</p><p>The virus also reached Kenya, Uganda and Nigeria during the year. All three have since been declared Ebola-free.</p><h2>Risk to Australia low</h2><p>The Australian Centre for Disease Control rates the risk to Australia as low, saying the outbreak remains concentrated in Congo and neighbouring countries. No human case has been recorded in Australia.</p><p>Travellers arriving from Congo, Uganda and South Sudan are identified through travel history checks at the border and may be referred to biosecurity officers for health advice.</p><p>Earlier this month, a man from the NSW Mid North Coast who had returned from Congo was assessed at the NSW Biocontainment Centre at Westmead Hospital. He tested negative for Ebola and positive for malaria, the ABC reported.</p>",
+  "sources": [
+    {
+      "name": "AP via PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response"
+    },
+    {
+      "name": "ABC News (Reuters)",
+      "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"
+    },
+    {
+      "name": "Australian Centre for Disease Control — situation report",
+      "url": "https://www.cdc.gov.au/resources/publications/ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-situation-report-19"
+    },
+    {
+      "name": "ABC News — 8 December",
+      "url": "https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164"
+    }
+  ],
+  "editor_notes": "Editor (round 1, pass): 7,021 deaths / 13,946 cases / 3,921 recovered checked against AP (PBS) and ABC (Reuters), both citing Congo Health Ministry data released Saturday 26 Dec. 15 May declaration, 17th outbreak and October ~5,000 figure per ABC (attributed). West Africa comparison, Bundibugyo strain, no vaccine, eight provinces/four in conflict, 130+ facilities, 42-day provinces and Kenya/Uganda/Nigeria Ebola-free all in both AP and ABC. Tedros remarks paraphrased (no verbatim quotes in sources). Australian risk and border screening from Australian CDC situation report (primary). NSW malaria case from ABC 8 Dec, man not named. No quotes used. No death-toll speculation; official figures dated. No mirrored sentences. Headline 71 chars, excerpt 134, ~420 words, Australian spelling. image_query places/objects only.",
+  "created_at": "2026-12-27T06:00:00+10:00",
+  "run": "2026-12-27-0600"
+}
