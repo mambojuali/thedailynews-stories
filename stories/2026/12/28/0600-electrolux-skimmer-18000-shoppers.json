@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-28-electrolux-skimmer-18000-shoppers",
+  "title": "Electrolux card skimmer may have hit 18,000 shoppers since September",
+  "slug": "electrolux-skimmer-18000-shoppers",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "electrolux",
+    "card skimming",
+    "cyber security",
+    "online shopping",
+    "data breach"
+  ],
+  "image_query": [
+    "credit card payment terminal",
+    "online shopping laptop credit card",
+    "kitchen appliances showroom"
+  ],
+  "excerpt": "Electrolux says code planted through a supplier's access may have taken card details from about 18,000 customers of five Australian web stores.",
+  "content_html": "<p>Electrolux says about 18,000 Australian customers may have had their credit card details stolen by malicious code that ran on five of its online stores for almost four months, far longer than first thought.</p><h2>What happened</h2><p>The Swedish appliance maker said on Sunday that data may have been harvested from shoppers between 1 September and 25 December. Its statement said \"approximately 18,000 consumers may be impacted by this incident\".</p><p>The affected sites are the online shops for Electrolux, Westinghouse, AEG, Beefeater BBQ and Unilux accessories. According to Reuters, the problem mainly hit the parts of the business selling spare parts and accessories to consumers.</p><p>Electrolux said the harmful script was planted using access held by one of its outside suppliers. It sent shoppers to a fake form that asked for their name, email and postal address, phone number and card details, which a third party could then collect.</p><p>The company said the issue was fixed on Saturday, that it had added security measures and stepped up monitoring, and that forensic work was continuing. It said it would contact affected customers once it had clearer information about their contact details.</p><p>The new figures are a major update. When researchers first raised the alarm before Christmas, they could trace the code on the Westinghouse site back only to late November, and Electrolux had not said how many people were exposed. It switched off payments across the five sites while it investigated.</p><h2>Why it matters</h2><p>Card-skimming attacks of this kind do not need to break into a retailer's main systems. Instead, attackers tamper with the code that runs on a checkout page, often through a link with an outside provider. Electrolux has now confirmed a supplier's access was the entry point.</p><p>It is the second Australian online retailer in a week to disclose a large skimming incident. Fashion chain Supré said on Christmas Eve that more than 32,000 online shoppers may have had card details taken after code was slipped in through a third-party analytics tool, the ABC reported.</p><p>The disclosures come amid a broader run of cyber incidents hitting Australian companies and government agencies this month. Woolworths was forced to shut its online service after attacks earlier in December, and Reuters reported that Kmart and Aldi disclosed separate attacks last week. Prime Minister Anthony Albanese has said the incidents are being examined for links to criminal groups, according to Reuters.</p><h2>What it means for you</h2><ul><li><strong>Recent buyers:</strong> If you bought from any of the five Electrolux-group web shops between 1 September and Christmas Day, go through your card statements for that period and since. The ABC reported that customers should contact their bank or card issuer about anything unfamiliar.</li><li><strong>Replacement cards:</strong> Your bank can tell you whether to cancel and reissue a card that may have been exposed. Doing so stops the old number being used even if the details are sold on.</li><li><strong>Follow-up contact:</strong> Names, phone numbers and email addresses were also in the data collected, so be wary of unexpected messages that mention an Electrolux order and ask for payment or card details. Electrolux has said it will contact affected customers itself.</li><li><strong>Small online retailers:</strong> Both Electrolux and Supré were reached through outside providers rather than direct break-ins. Businesses selling online can check which third-party tools load on their payment pages, who has access to them, and what monitoring their platform provider offers.</li></ul><h2>What's next</h2><p>Electrolux has not named the supplier or said whether any stolen card numbers have been used. Its forensic investigation is continuing, and it has not said when it expects to finish notifying customers.</p><p>The company has also not said when full online payments will return across all five stores. More detail is likely once investigators confirm exactly which customers entered card details into the fake form.</p>",
+  "sources": [
+    {
+      "name": "Reuters via Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/electrolux-cyberattack-australian-online-stores-impact-18000-customers"
+    },
+    {
+      "name": "ABC News — Electrolux 18,000 customers",
+      "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
+    },
+    {
+      "name": "ABC News — skimming attack confirmed on Electrolux websites",
+      "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+    },
+    {
+      "name": "ABC News — Supré",
+      "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+    }
+  ],
+  "editor_notes": "Material new development on 26 Dec story (0600-electrolux-halts-payments-card-skimming): company now confirms ~18,000 affected, a 1 Sep–25 Dec window (previously traced only to late November), supplier access as entry point, fix on 26 Dec. Facts from Electrolux statement as reported by Reuters (via Khaleej Times) and ABC; five sites listed per ABC. Quote from Electrolux statement (9 words), attributed; one quote total. Kmart/Aldi attacks and Albanese comment are Reuters-only, attributed. Supré 32,000 per ABC 24 Dec, attributed. 'Mainly spare parts and accessories' attributed to Reuters. Payments restoration status not reported, so stated as not announced. Consumer guidance is general and attributed where from sources; no financial advice. No source sentences mirrored. Headline 68 chars, excerpt under 160, Australian spelling, word count checked. image_query objects/scenes only.",
+  "created_at": "2026-12-28T06:00:00+10:00",
+  "run": "2026-12-28-0600"
+}
