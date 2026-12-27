@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-27-telstra-boxing-day-data-outage-nsw-act",
+  "title": "Telstra restores mobile data after Boxing Day outage in NSW and ACT",
+  "slug": "telstra-boxing-day-data-outage-nsw-act",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "telstra",
+    "mobile outage",
+    "nsw",
+    "act",
+    "telecommunications",
+    "acma"
+  ],
+  "image_query": [
+    "Telstra mobile phone tower",
+    "mobile phone tower Sydney",
+    "telecommunications tower Australia"
+  ],
+  "excerpt": "Telstra customers in NSW and the ACT lost 4G and 5G data for hours on Boxing Day. Calls and triple zero kept working, the company said.",
+  "content_html": "<p>Telstra's 4G and 5G mobile data network failed for some customers across New South Wales and the ACT on Boxing Day afternoon, before the telco began bringing services back shortly before 6pm.</p><p>Telstra said services started returning at 5:58pm AEDT on Saturday, but warned that some customers could still notice problems. It told anyone still affected to switch their phone off and on again and retry.</p><p>The company apologised to customers and described the disruption as affecting isolated pockets of data services, according to News Corp's NewsWire. It has not said what caused the fault or how many people lost their connection. While the disruption was under way, the company gave no estimate of when it would be fixed and said only that it would share more details as soon as it could, EFTM reported.</p><p>Voice calls and calls to triple zero were not affected, Telstra told NewsWire, and the ABC reported the same.</p><h2>When it started</h2><p>Accounts of when the problems began differ. The ABC said complaints on the outage-tracking site Downdetector climbed sharply from about 1pm AEDT, while NewsWire put the first reports at about 4pm. Readers who contacted the technology site EFTM said trouble began around the middle of the afternoon. The number of error reports fell away once the repair took hold, the ABC said.</p><p>Some of those readers said services that resell access to Telstra's network were also hit, naming Woolworths Mobile, Exetel and Belong. Telstra did not confirm which other brands were affected.</p><p>NewsWire reported that the federal government was looking into the outage.</p><h2>A difficult year for the network</h2><p>The disruption is the latest in a run of Telstra network failures in 2026. On 8 July, a fault hit about 45 per cent of calls and data sessions on its mobile network, and Telstra told a Senate inquiry that 604 triple zero calls failed to connect.</p><p>An independent review later traced that outage to a replaced power supply that reset a GPS timing card to 2006, sending the wrong time through the network. Telstra chief executive Vicki Brady accepted the review's findings. The Australian Communications and Media Authority is still investigating, and the company faces possible fines of up to $30 million, the ABC reported.</p><p>Earlier this month, customers around Harvey in Western Australia were without service for five days, according to the ABC.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Telstra services being restored after mobile data issue",
+      "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"
+    },
+    {
+      "name": "NewsWire (News Corp) via Australia News Beep",
+      "url": "https://www.newsbeep.com/au/1011563/"
+    },
+    {
+      "name": "EFTM — Telstra data outage in NSW",
+      "url": "https://eftm.com/2026/12/telstra-data-outage-in-nsw-affecting-aldi-woolworths-and-other-carriers-285626"
+    },
+    {
+      "name": "ABC News — Telstra July outage review findings",
+      "url": "https://www.abc.net.au/news/2026-09-02/telstra-outage-review-findings-known-network-issues-not-priority/107106588"
+    }
+  ],
+  "editor_notes": "Editor (round 1: two fixes, then pass). Freshness: outage Saturday 26 Dec afternoon AEDT, within 24 hours; not in ledger. 5:58pm restoration, residual impact, restart advice, calls/000 unaffected: Telstra statements via ABC and NewsWire (agree). Start time disagrees (ABC ~1pm AEDT via Downdetector; NewsWire ~4pm; EFTM mid-afternoon) so the story reports the disagreement. Apology and 'isolated pockets' attributed to NewsWire. Reseller brands are reader reports to EFTM, attributed and flagged unconfirmed. Government investigating: NewsWire only, attributed; no minister named. Cause and customer numbers not given by any source, so none stated. July outage facts (8 July, 45%, 604 failed 000 calls, GPS timing cause, Brady, ACMA, $30m) and Harvey WA outage from ABC. No direct quotes (statements paraphrased). Fixes: cut 'ruled out cyber attack' (seen only in an unfetchable News24 video headline) and an unverified 'no minister commented' line; cut cyber-wave context paragraph as not needed. No people in image_query. Headline 67 chars, excerpt under 160, wire length, Australian spelling, no source sentences mirrored.",
+  "created_at": "2026-12-27T12:00:00+10:00",
+  "run": "2026-12-27-1200"
+}
