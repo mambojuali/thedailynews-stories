@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-28-bunnings-warns-all-online-shoppers-breach",
+  "title": "Bunnings warns all online shoppers their details may have been exposed",
+  "slug": "bunnings-warns-all-online-shoppers-breach",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "bunnings",
+    "data breach",
+    "cyber security",
+    "flybuys",
+    "online shopping"
+  ],
+  "image_query": [
+    "Bunnings Warehouse store",
+    "hardware store aisle",
+    "laptop online shopping"
+  ],
+  "excerpt": "Bunnings has emailed every online customer warning their details may have been accessed, suggesting its December breach is wider than 70,000 people.",
+  "content_html": "<p>Bunnings has emailed every customer who has shopped with it online to warn that their personal details may have been stolen, a sign that a cyber breach detected earlier this month could reach well beyond the 70,000 people it first identified.</p><p>The hardware chain sent the warnings on Boxing Day and again on Sunday, the ABC reported. According to the broadcaster, the email said some information held on Bunnings' e-commerce platforms may have been illegally accessed, and that the company could not confirm whether further customers had been affected.</p><p>Some people who were told earlier in December that their information was safe have now received the new warning, the ABC said.</p><p>The details at risk include names, email addresses, billing and delivery addresses, phone numbers, online order details and Flybuys account numbers, according to the email. Bunnings says it has found no evidence that passwords, dates of birth or credit card details were taken.</p><h2>How the breach unfolded</h2><p>Bunnings says it detected unauthorised access on Wednesday 9 December, through a system weakness affecting accounts on its Australian and New Zealand websites, its trade sites, its retail and PowerPass apps and some supplier systems. That first incident involved the records of about 70,000 customers and suppliers.</p><p>On 14 December the company disclosed a second intrusion, this time into the e-commerce platforms that process orders placed through its websites, apps and Bunnings Marketplace on both sides of the Tasman. It said the two incidents involved different systems but appeared to share a single root cause, which it says has been fixed.</p><p>“I'm sorry we've let you down,” Bunnings managing director Mike Schneider said at the time.</p><p>The company has not said how many customers may be affected or how many warnings it has sent, and the ABC said Bunnings did not answer its questions. Bunnings says it has stopped the access, brought in independent cyber security experts and reported both breaches to regulators in Australia and New Zealand.</p><h2>What customers can do</h2><p>Bunnings has urged customers to watch for scam emails, texts and calls that use their real details. It says its genuine emails come only from addresses ending in @emails.bunnings.com.au or @emails.bunnings.co.nz, and suspicious messages can be forwarded to its scam-reporting address. It also recommends turning on multi-factor authentication, using a different passphrase for each account and never sharing verification codes. Suspected scams can be reported to Scamwatch.</p><h2>Part of a wider wave</h2><p>Bunnings is one of many Australian organisations caught up in a run of cyber attacks this month. Kmart and Aldi have also disclosed attacks, health insurer nib has reported breaches, and some online services at the Department of Home Affairs were hit.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Bunnings data breach could be larger than first thought",
+      "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944"
+    },
+    {
+      "name": "Bunnings — cyber security incident page",
+      "url": "https://www.bunnings.com.au/data-breach"
+    },
+    {
+      "name": "Bunnings — further update on cyber security incident (14 December)",
+      "url": "https://www.bunnings.com.au/media-centre/media-releases/2026/bunnings-update-on-cyber-security-incident"
+    },
+    {
+      "name": "iTnews — Kmart and Aldi Australia disclose cyberattacks",
+      "url": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219"
+    },
+    {
+      "name": "iTnews — nib breach hits internal document storage system",
+      "url": "https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240"
+    },
+    {
+      "name": "iTnews — Home Affairs non-core online services hit by cyber attack",
+      "url": "https://www.itnews.com.au/news/home-affairs-non-core-online-services-hit-by-cyber-attack-631218"
+    }
+  ],
+  "editor_notes": "Material new development on Bunnings breach (ledger 11 Dec): company now warning all online customers (emails 26-27 Dec), per ABC 27 Dec 1:36pm AEDT. Email contents and 'some previously cleared customers received it' attributed to ABC (single outlet). Background (9 Dec detection, ~70,000 records, systems list, 14 Dec second incident, same root cause, data types, regulators notified, scam advice) from Bunnings' own incident page (updated 18 Dec) and 14 Dec release — primary. Schneider quote 7 words from 14 Dec release, attributed; one quote. Wider-wave examples from iTnews. No numbers beyond sourced figures; affected count stated as unknown. No source sentences mirrored. Headline 70 chars, excerpt <160, Australian spelling, word count in wire range. image_query places/objects only.",
+  "created_at": "2026-12-28T12:00:00+10:00",
+  "run": "2026-12-28-1200"
+}
