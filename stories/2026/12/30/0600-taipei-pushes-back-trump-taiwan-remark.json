@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-30-taipei-pushes-back-trump-taiwan-remark",
+  "title": "Taipei pushes back after Trump describes Taiwan as part of China",
+  "slug": "taipei-pushes-back-trump-taiwan-remark",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "taiwan",
+    "china",
+    "donald trump",
+    "semiconductors",
+    "kuomintang",
+    "export controls"
+  ],
+  "image_query": [
+    "Taipei 101 skyline",
+    "Presidential Office Building Taipei",
+    "semiconductor wafer"
+  ],
+  "excerpt": "Taiwan's government and opposition have reacted with alarm after a Trump post on AI chips lumped the island in with China.",
+  "content_html": "<p>Taiwan's government has rejected a social media post by US President Donald Trump that treated the island as part of China, while the opposition has demanded answers from President Lai Ching-te over what it sees as a possible shift in American policy.</p><p>In a Truth Social post on Sunday, US time, Trump attacked a bill aimed at limiting China's access to advanced artificial intelligence chips. He wrote that \"almost all Chips are made in China (Taiwan!)\". Bloomberg reported it was the second time in a month he had publicly described Taiwan in this way.</p><p>Axios and The Wall Street Journal also reported that Trump had told some Republican lawmakers that cutting China off from AI chips would make a Chinese invasion of Taiwan inevitable.</p><h2>Taiwan responds</h2><p>On Monday, Taiwan's foreign ministry called the comments erroneous without naming Trump, saying Taiwan and China are separate and neither is subordinate to the other. Ministry spokesperson Hsiao Kuang-wei described Taiwan as a democratic nation whose products are made in Taiwan, not China.</p><p>Premier Cho Jung-tai said on Tuesday that the island's identity and global role should not be defined by geography, and called for supply chains free of Chinese involvement, built with like-minded partners. Senior Democratic Progressive Party lawmaker Wang Ting-yu argued that Washington's chip controls themselves show the US does not treat Taiwan as part of China.</p><p>The opposition Kuomintang took a sharper line on Tuesday. Chen I-hsin, who heads the party's culture and communications committee, asked whether Lai and Foreign Minister Lin Chia-lung grasped the implications and how they planned to respond. Bloomberg reported the party described the apparent change in tone as a major risk to national security. Lai's office did not immediately comment.</p><h2>Beijing and Washington</h2><p>China's foreign ministry urged the US to handle the issue carefully. Spokeswoman Mao Ning said \"the Taiwan question is China's internal affair\" and called on Washington to stick to the one China principle. The White House did not immediately respond to Bloomberg's request for comment.</p><p>Under its long-standing One China policy, the US takes no official position on Taiwan's sovereignty but keeps close unofficial ties and is the island's main arms supplier. Concern in Taipei has grown this year after Trump froze a US$14 billion arms package and cultivated close relations with Chinese President Xi Jinping.</p><p>Taiwan produces about 90 per cent of the world's most advanced semiconductors and is home to TSMC, the largest contract chipmaker. Beijing claims the self-governed island and has never ruled out using force to take it; Taipei rejects that claim.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Taipei alarmed after Trump describes Taiwan as part of China (Reuters)",
+      "url": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
+    },
+    {
+      "name": "Reuters via Investing.com — Trump's remarks raise concerns in Taiwan over US policy shift",
+      "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728"
+    },
+    {
+      "name": "Al Jazeera — Taiwan rejects 'erroneous remarks' after Trump post",
+      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+    },
+    {
+      "name": "Bloomberg via Business Standard — Trump's remarks on Taiwan fuel fears of a shift in US policy",
+      "url": "https://business-standard.com/amp/world-news/donald-trump-s-remarks-on-taiwan-fuel-fears-of-a-shift-in-us-policy-126122901354_1.html"
+    }
+  ],
+  "editor_notes": "Fresh: Tuesday (29 Dec Taipei) KMT demand and premier's comments, ABC 30 Dec 1:05am AEDT; no Taiwan story in ledger (Megaspeed 29 Dec is a different topic). Facts: post wording and Sunday timing (Reuters, ABC, Al Jazeera); second time in a month (Bloomberg, attributed; Al Jazeera also notes earlier similar remark); Axios/WSJ 'inevitable' report (Reuters, ABC, attributed); MOFA Monday statement, separate/not subordinate (Al Jazeera, Bloomberg); Hsiao paraphrased (Reuters/ABC); Cho and Wang (Reuters/ABC); Chen I-hsin (Reuters/ABC); KMT 'national security risk' (Bloomberg, attributed); Mao Ning (Al Jazeera); White House no comment (Bloomberg); US$14b freeze (Reuters, Bloomberg); 90% advanced chips (Al Jazeera); TSMC (Reuters). Balance: Taiwan government (DPP) and opposition (KMT) both represented, plus Beijing; US side via One China policy and no-comment. Two quotes, both under 20 words and attributed. 'Non-red' paraphrased as supply chains free of Chinese involvement. No minors/court/defamation issues. Original wording checked against sources. Headline 64 chars, excerpt under 160, image_query places/objects only.",
+  "created_at": "2026-12-30T06:00:00+10:00",
+  "run": "2026-12-30-0600"
+}

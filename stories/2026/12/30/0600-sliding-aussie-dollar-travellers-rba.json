@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-30-sliding-aussie-dollar-travellers-rba",
+  "title": "Sliding Aussie dollar squeezes travellers and complicates RBA's task",
+  "slug": "sliding-aussie-dollar-travellers-rba",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "australian dollar",
+    "rba",
+    "interest rates",
+    "inflation",
+    "travel",
+    "federal reserve"
+  ],
+  "image_query": [
+    "Australian dollar banknotes",
+    "Sydney Airport international terminal",
+    "currency exchange board"
+  ],
+  "excerpt": "The Aussie is hovering near 65 US cents, making overseas holidays dearer and adding to inflation pressure the Reserve Bank must weigh.",
+  "content_html": "<p>The Australian dollar is ending 2026 close to 65 US cents, a slide that is pushing holidaymakers towards cheaper destinations and giving the Reserve Bank another inflation risk to watch as it weighs its next move on interest rates.</p><h2>What happened</h2><p>The Reserve Bank's daily reference rate put the dollar at 65.10 US cents on Tuesday, 29 December, with the trade-weighted index, which measures the currency against a basket of trading partners, at 61.2. The ABC reported the dollar had shed about 8 per cent against the greenback over recent months, and that some economists believe it could slip to 64 cents or lower.</p><p>Much of the weakness reflects a growing gap between interest rate settings in Australia and the United States. The US Federal Reserve raised its benchmark rate to a range of 4 to 4.25 per cent this month, according to NewsWire, and markets expect further rises. The RBA left its cash rate at 4.85 per cent on 9 December after five increases this year.</p><p>FXStreet reported that renewed tension between Washington and Beijing over semiconductor export controls also weighed on the currency on Monday, ending a seven-day winning streak.</p><h2>Why it matters</h2><p>A cheaper dollar raises the price of imported goods. The ABC noted official figures already show higher import prices for items such as computers and data processing equipment. A rough rule of thumb cited by NewsWire holds that a 10 per cent fall in the currency adds about one percentage point to inflation over three years.</p><p>That matters because inflation remains well above the RBA's 2 to 3 per cent target band. Betashares chief economist David Bassanese told NewsWire that \"a weaker currency adding to import inflation is not something the RBA would welcome\". He told the ABC that a drop into the low 60s alongside further US rate rises would strengthen the argument for another RBA increase.</p><p>Deutsche Bank currency strategist Lachlan Dynan told the ABC the dollar's path would largely depend on how strong the US economy proves to be, and that if the RBA stays on hold while the Fed keeps tightening, the Australian currency would face further pressure. He noted it fell to about 61 US cents a few years ago.</p><h2>What it means for you</h2><p><strong>Travellers:</strong> Spending money converted into US dollars, or currencies that track it, does not stretch as far. Hobart travel agent Dwayne Good told the ABC Australians are shifting towards more affordable Asian destinations, with bookings to Vietnam up about 18 per cent on a year earlier. One traveller at Sydney Airport told the ABC the exchange rate shapes \"what we decide, where we go, and how long we're going to stay\". Another, bound for Bali, said she planned to spend less while away.</p><p><strong>Households:</strong> Imported products, particularly electronics, may cost more over time as the weaker currency feeds through to shelf prices.</p><p><strong>Borrowers:</strong> The RBA has so far held rates steady. However, any extra price pressure from a falling dollar is one of the factors economists say the board will have to consider, and Bassanese has flagged it could add to the case for a rise.</p><p><strong>Small business:</strong> Firms that rely on imported stock or equipment face higher costs that they may need to absorb or pass on.</p><h2>What's next</h2><p>Minutes from the Fed's December meeting are due this week, according to FXStreet, and traders will be watching for signals on further US rate rises. Minutes from the RBA's December meeting showed the board saw plausible scenarios in which rates would need to go higher and others in which they could come down, the ABC reported. The board's next decision in the new year will hinge on incoming inflation data, with the currency now part of that picture.</p>",
+  "sources": [
+    {
+      "name": "Reserve Bank of Australia — Exchange rates",
+      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
+    },
+    {
+      "name": "Reserve Bank of Australia — Cash rate target",
+      "url": "https://www.rba.gov.au/statistics/cash-rate/"
+    },
+    {
+      "name": "ABC News — Weaker Australian dollar putting pressure on Reserve Bank, travellers",
+      "url": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"
+    },
+    {
+      "name": "NewsWire via Yahoo Finance — Slumping Aussie dollar adds to RBA woes",
+      "url": "https://au.finance.yahoo.com/news/slumping-aussie-dollar-adds-rba-060537729.html"
+    },
+    {
+      "name": "FXStreet — Australian Dollar slides on US-China chip tensions",
+      "url": "https://fxstreet.com/news/australian-dollar-slides-on-us-china-chip-tensions-202612280228"
+    },
+    {
+      "name": "ABC News — RBA minutes, markets live blog (22 December)",
+      "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+    }
+  ],
+  "editor_notes": "Explainer within 48h: ABC report 29 Dec 7:31pm AEDT; RBA reference rate 29 Dec. Not in ledger. Numbers: AUD 0.6510 and TWI 61.2 from RBA exchange-rate page (29 Dec); cash rate 4.85%, held 9 Dec, five rises in 2026 (RBA cash rate table: Feb, Mar, May, Sep, Nov); ~8% fall and 64c expectation, import prices, Dynan, Bassanese low-60s view, Good and Vietnam +18% (ABC); Fed 4-4.25% range, 10%->1pt rule of thumb, Bassanese quote (NewsWire, attributed); chip-tension driver, seven-day streak, Fed minutes this week (FXStreet, attributed); RBA minutes scenarios (ABC 22 Dec). Did not use unsourced inflation figure; target band 2-3% is RBA's published target (NewsWire). Avoided ABC's ambiguous 'high 60s' forecast and 12-month vs few-months inconsistency (used 'recent months'). Two quotes, both under 20 words and attributed (Bassanese via NewsWire; traveller via ABC). Bali traveller spending less is from ABC. No financial advice; expectations attributed to economists. Original wording checked against sources. Headline 68 chars, excerpt under 160.",
+  "created_at": "2026-12-30T06:00:00+10:00",
+  "run": "2026-12-30-0600"
+}
