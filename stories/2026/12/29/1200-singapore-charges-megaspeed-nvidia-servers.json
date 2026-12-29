@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-29-singapore-charges-megaspeed-nvidia-servers",
+  "title": "Singapore charges Megaspeed over US$162m Nvidia server transfers",
+  "slug": "singapore-charges-megaspeed-nvidia-servers",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "megaspeed",
+    "nvidia",
+    "singapore",
+    "ai chips",
+    "export controls"
+  ],
+  "image_query": [
+    "GPU server rack",
+    "data centre server racks",
+    "Singapore skyline Marina Bay"
+  ],
+  "excerpt": "Prosecutors allege the cloud firm helped move 576 servers fitted with Nvidia chips that had been obtained through fraud. The case returns in February.",
+  "content_html": "<p>Singapore prosecutors on Monday laid criminal charges against cloud computing company Megaspeed International, alleging it helped move 576 servers packed with Nvidia artificial intelligence chips that had been obtained through crime.</p><p>The company faces two charges. Prosecutors allege that between January and May 2024 it worked with another Singapore firm, Aperia International, to pass the servers on to a third local company, Superphi.</p><p>One charge covers 512 Dell servers valued at US$142.8 million. The other relates to 64 Asus servers worth about US$19 million. Together they come to roughly US$162 million, or about $249 million. The machines contained Nvidia H800 processors, a cut-down chip the US company designed for China after Washington blocked exports of its more powerful models in 2022. The H800 was itself brought under US export controls a year later.</p><p>The matter has been adjourned to 22 February. According to the Associated Press, each charge carries a maximum fine of S$1 million or twice the value of the criminal proceeds, whichever is greater.</p><p>Megaspeed's lawyer, Sreenivasan Narayanan, declined to comment, the ABC reported. The company has denied any wrongdoing, according to AP.</p><h2>A widening investigation</h2><p>Singapore police said five people and seven companies, Megaspeed among them, have now been charged in the wider inquiry into the server deals. Aperia was charged earlier with fraud by false representation over declarations it allegedly made when buying the equipment.</p><p>The finance ministry said authorities had been examining Megaspeed and others since February 2025 over suspected false declarations in server purchases. This month the government also appointed an inspector to look into Megaspeed and three related companies.</p><p>The Singapore case is about how the servers were obtained and traded locally. It does not deal with alleged breaches of US export rules.</p><h2>US scrutiny</h2><p>Megaspeed has separately been under investigation in the United States since 2024 over whether it helped get around American limits on China's access to advanced AI chips. The US Commerce Department added the company to its trade blacklist last month.</p><p>Earlier in December, US prosecutors indicted Chinese businessman Shuwei Shao, alleging he financed purchases of Nvidia-powered servers for Megaspeed and its customers and helped divert equipment to China. Megaspeed has not been charged in that case. It denies authorising Shao to act on its behalf and denies breaching US export controls.</p><p>Senior minister K. Shanmugam has said Singapore will not let itself be used as a channel for getting around other countries' export controls, Euronews reported.</p>",
+  "sources": [
+    {
+      "name": "ABC News (Reuters)",
+      "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"
+    },
+    {
+      "name": "Euronews (with AP)",
+      "url": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
+    }
+  ],
+  "editor_notes": "Fresh: charges laid Mon 28 Dec (Singapore); not in ledger. Facts checked: two charges, Jan-May 2024, Aperia/Superphi, 512 Dell US$142.8m + 64 Asus ~US$19m, A$ conversion summed from ABC figures (A$219.7m + A$29.2m); H800 background (ABC); adjourned 22 Feb (ABC, Euronews, TechCrunch 'late Feb'); max fine S$1m or 2x proceeds per charge attributed to AP (single source); 5 people + 7 companies charged (ABC police, Euronews); Aperia fraud by false representation (ABC, Euronews); probe since Feb 2025 + inspector (ABC, Euronews); separate from US export rules (Euronews, TechCrunch); US probe since 2024, blacklisting (ABC, TechCrunch); Shao indictment + Megaspeed denials (ABC, Euronews); Shanmugam paraphrase attributed to Euronews. Defamation: all conduct framed as allegations/charges; no individual named as offender; deliberately omitted the Alice Huang/Jensen Huang affair and intelligence allegations. No direct quotes. Original wording checked against sources. Headline 64 chars, excerpt 150, ~408 words, Australian spelling. image_query: objects/places only.",
+  "created_at": "2026-12-29T12:00:00+10:00",
+  "run": "2026-12-29-1200"
+}

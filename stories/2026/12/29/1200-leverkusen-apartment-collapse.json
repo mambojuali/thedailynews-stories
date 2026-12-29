@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-29-leverkusen-apartment-collapse",
+  "title": "Two dead and 10 missing after German apartment block collapses",
+  "slug": "leverkusen-apartment-collapse",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "germany",
+    "leverkusen",
+    "building collapse",
+    "north rhine-westphalia"
+  ],
+  "image_query": [
+    "Leverkusen",
+    "Technisches Hilfswerk vehicle",
+    "German fire brigade engine"
+  ],
+  "excerpt": "About 300 rescuers searched the rubble of a four-storey block in Leverkusen, western Germany, as police began investigating the cause.",
+  "content_html": "<p>Two people have been confirmed dead and 10 are missing after a four-storey apartment building collapsed in the western German city of Leverkusen early on Monday local time.</p><p>The building, in the city's Alkenrath district north of Cologne, came down at about 3.30am, or 1.30pm AEDT. It held eight flats.</p><p>Early figures on who was inside varied. Firefighters initially believed 11 people were missing, while North Rhine-Westphalia's interior minister, Herbert Reul, said 12 had been reported in the building and a city spokeswoman put the number of residents at 15, German broadcaster ZDF reported. Reul said authorities did not know how many people were actually there when it fell.</p><p>Rescuers recovered one body during Monday morning and a second later in the day.</p><p>Four people survived. Emergency crews pulled three from the rubble and took them to hospital, while a fourth escaped without help, according to the German news agency dpa.</p><h2>Rescue effort</h2><p>About 300 emergency workers were sent to the site, including members of the federal technical relief agency THW. Crews arriving in the dark found flames still burning in the debris, which slowed the search. Firefighters first cleared rubble by hand before bringing in heavy machinery, sniffer dogs and a drone.</p><p>Two neighbouring buildings were evacuated as a precaution. The city set up a crisis team, and police opened a hotline for relatives of those unaccounted for.</p><h2>Cause unknown</h2><p>Several residents called emergency services to report hearing explosions, the newspaper Bild reported. Reul has suggested a blast may have occurred on one of the upper floors, but officials have not confirmed what happened. Criminal police have begun an investigation.</p><p>Firefighters rejected early speculation about a gas explosion, saying the building had no gas connection and was supplied by district heating, according to the German news site inFranken.</p><p>\"It is simply much too early to determine the cause,\" fire service spokesman Nico Blum said, according to dpa.</p><p>The building was owned by housing company Vivawest, dpa reported.</p><p>Leverkusen's mayor, Stefan Hebbel, said he was deeply shaken, describing it as \"a sad day for Leverkusen\". State premier Hendrik Wüst visited the scene on Monday.</p>",
+  "sources": [
+    {
+      "name": "Yahoo News (dpa)",
+      "url": "https://www.yahoo.com/news/world/articles/two-dead-10-missing-germany-191831002.html"
+    },
+    {
+      "name": "The Local Germany (AFP)",
+      "url": "https://www.thelocal.de/20261228/germany-building-collapse-leaves-two-dead-and-several-missing"
+    },
+    {
+      "name": "Gulf News (AFP)",
+      "url": "https://gulfnews.com/world/europe/germany-building-collapse-leaves-one-dead-about-10-missing-1.500798176"
+    },
+    {
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html"
+    },
+    {
+      "name": "inFranken.de",
+      "url": "https://www.infranken.de/deutschland/hauseinsturz-leverkusen-ein-toter-vier-ueberlebende-elf-vermisste-feuerwehr-widerspricht-geruechten-art-6421348"
+    }
+  ],
+  "editor_notes": "Fresh: collapse ~02:30 UTC Mon 28 Dec (1.30pm AEDT); not in ledger. Facts checked: two dead, 10 missing, four survivors (3 rescued to hospital, 1 self-freed) (dpa via Yahoo; AFP via The Local); Alkenrath, four storeys, eight flats (dpa, inFranken/WDR, ZDF); varying counts 11/12/15 (ZDF); ~300 personnel (dpa, The Local, ZDF), THW (inFranken), flames/hand clearing/dogs/drone (The Local, Gulf News, ZDF); evacuations, crisis team (dpa, ZDF), hotline (ZDF); explosions reported per Bild (AFP); Reul upper-floor (dpa, inFranken); criminal police probe (dpa); gas denial attributed to inFranken (single source); Vivawest attributed to dpa (single source); Wüst visit (The Local). Mayor's first name differs: AFP/dpa 'Steffen', ZDF and inFranken 'Stefan' Hebbel - used Stefan per German primary outlets; flag for human check. Quotes: 2, both <20 words, attributed (Blum via dpa; Hebbel via AFP). Death toll is official figure with source; no speculation, nothing graphic. Headline 62 chars, excerpt 134, ~354 words. image_query: places/vehicles only.",
+  "created_at": "2026-12-29T12:00:00+10:00",
+  "run": "2026-12-29-1200"
+}
