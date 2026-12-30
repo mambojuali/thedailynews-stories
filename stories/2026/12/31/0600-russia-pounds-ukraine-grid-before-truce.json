@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-31-russia-pounds-ukraine-grid-before-truce",
+  "title": "Russia pounds Ukraine's power grid hours before New Year truce",
+  "slug": "russia-pounds-ukraine-grid-before-truce",
+  "format": "wire",
+  "category": "World",
+  "tags": [
+    "ukraine",
+    "russia",
+    "volodymyr zelensky",
+    "kyiv",
+    "ceasefire",
+    "energy infrastructure"
+  ],
+  "image_query": [
+    "Kyiv skyline at night",
+    "high-voltage power lines Ukraine",
+    "Dnipro river Kyiv"
+  ],
+  "excerpt": "Russia fired about 55 missiles and 350 drones at Ukraine's energy system, leaving hundreds of thousands of homes dark before a 48-hour truce.",
+  "content_html": "<p>Russia launched a large wave of missiles and drones at Ukraine's power network overnight into Wednesday, leaving hundreds of thousands of households without electricity just hours before a US-brokered New Year ceasefire was due to take effect.</p><p>President Volodymyr Zelensky said about 55 missiles and close to 350 drones were fired at energy, heating and water facilities. Ukraine's air force said the salvo included 15 ballistic and 40 cruise missiles, and that its crews brought down or jammed 310 drones, 38 cruise missiles and two of the ballistic missiles. The Kyiv Independent noted Ukraine's stocks of Patriot interceptors are running close to empty.</p><h2>Blackouts and casualties</h2><p>National grid operator Ukrenergo imposed emergency power cuts in Kyiv and nine other regions. Zelensky later said electricity had returned to the Black Sea port of Odesa, but more than 420,000 families elsewhere were still without supply. The Kyiv Independent, citing the Energy Ministry, reported that Ukraine's three operating nuclear power plants had to reduce output because of damage to the grid.</p><p>In the central industrial city of Kryvyi Rih, a citywide blackout cut power to mines and left 223 miners stranded underground. Local official Oleksandr Vilkul later said all of them had been brought back to the surface.</p><p>In the capital, Mayor Vitali Klitschko said missiles struck two sites on the eastern side of the Dnipro River. Four people were hurt in the city, among them a 14-year-old girl, and one person was killed in a strike on a warehouse in the surrounding Kyiv region, according to regional authorities.</p><h2>Reaction</h2><p>Writing on Telegram, Zelensky said: \"Putin does not want to allow even a single minute of relief in this war.\" He urged allies to supply more air defence systems and to tighten sanctions on Moscow.</p><p>Russia maintains that strikes on energy targets are legitimate because they weaken Ukraine's ability to wage war. Kyiv says they are a deliberate attempt to make civilians suffer through the winter.</p><h2>Truce and prisoner exchange</h2><p>The 48-hour ceasefire was set to start at 11.01pm Kyiv time on Wednesday (8.01am AEDT on Thursday) and run until 1 January. It is the second of three short holiday truces agreed at US-mediated talks in the United Arab Emirates last month, with a third planned for 5 to 7 January, around Orthodox Christmas. Washington has not yet secured a longer pause in the fighting.</p><p>Both sides also confirmed an exchange of 700 prisoners of war was going ahead on Wednesday under the same Abu Dhabi arrangements, following a swap of more than 2,000 prisoners in mid-December.</p>",
+  "sources": [
+    {
+      "name": "ABC News — Russian strikes plunge parts of Ukraine into darkness ahead of New Year ceasefire",
+      "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
+    },
+    {
+      "name": "Al Jazeera — Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+    },
+    {
+      "name": "The Kyiv Independent — Russia targets Kyiv with missiles, drones hours before New Year's ceasefire",
+      "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    }
+  ],
+  "editor_notes": "Fresh: strikes overnight 29-30 Dec Kyiv time; ABC 30 Dec 11:46pm AEDT. Ledger has Russia-Ukraine prisoner swap (30 Dec 1200); this is a material new development (major strike wave, truce start). Facts: ~55 missiles/~350 drones and Odesa restored/420,000+ families without power, Vilkul all miners surfaced, Russia's justification (ABC); 15 ballistic/40 cruise, 310/38/2 downed, Patriot stocks, nuclear plants output (attributed), truce until 1 Jan and third truce 5-7 Jan (Kyiv Independent); Ukrenergo Kyiv + nine regions, 223 miners, Klitschko two sites east bank, 21:01 GMT start, UAE talks, 700 POWs Wednesday, 2,000+ mid-Dec swap (Al Jazeera). 21:01 GMT = 11.01pm Kyiv = 8.01am AEDT Thu. Sources disagreed on town of the fatality (Boryspil vs Brovary) and on whether the death was in Kyiv city, so wrote 'surrounding Kyiv region, according to regional authorities'. Minor not named. Dropped single-source Bryansk claim. One quote (Zelensky, 14 words, attributed, via ABC). Russia's position included for balance. Original wording checked. Australian spelling. Editor round 1: replaced unsourced 'heaviest barrage' characterisation.",
+  "created_at": "2026-12-31T06:00:00+10:00",
+  "run": "2026-12-31-0600"
+}
