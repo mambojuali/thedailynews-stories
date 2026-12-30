@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-30-nextdc-ackland-board-fight-escalates",
+  "title": "Data centre fight escalates as NEXTDC's top holder accuses board",
+  "slug": "nextdc-ackland-board-fight-escalates",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "nextdc",
+    "goodman group",
+    "digital realty",
+    "data centres",
+    "asx"
+  ],
+  "image_query": [
+    "data centre server racks",
+    "server room data center",
+    "Artarmon Sydney"
+  ],
+  "excerpt": "A Goodman and Digital Realty venture says NEXTDC's board may be digging in after it rejected a push for two board seats and an asset-for-shares deal.",
+  "content_html": "<p>The contest over Australian data centre operator NEXTDC has escalated, with its largest shareholder, a venture owned by Goodman Group and Digital Realty, accusing the company's directors and management of digging in after they rejected its plan for two board seats.</p><p>The venture, Ackland Investments, said on Wednesday it was disappointed by the board's response, a day after NEXTDC's directors unanimously rejected proposals set out in its 26 December letter.</p><p>Under the plan, Goodman chief executive Greg Goodman and Digital Realty chief executive Andy Power would join the NEXTDC board, lifting it to 10 members while keeping an independent majority. NEXTDC would remain listed on the ASX, narrow its focus to Australia and New Zealand, fund growth through outside private capital, and issue new shares in exchange for Digital Realty's colocation businesses in both countries. Goodman could also contribute its SYD01 development at Artarmon in Sydney.</p><p>NEXTDC's board said the package would give Ackland effective control without paying other shareholders a takeover premium. It said the plan put no value on the assets or price on the new shares, and estimated the issue could lift the two companies' combined stake to as much as 30 per cent.</p><p>“The chief executives of two competitors cannot sit on this board without creating unworkable conflicts,” NEXTDC chairman Doug Flynn said.</p><p>Ackland rejected that view. It said it was not seeking control and had no present intention of making a takeover proposal. It also said NEXTDC chief executive Craig Scroggie had encouraged Power in writing on 21 October to buy NEXTDC shares, before the venture made its first investment.</p><p>“We believe the board has a responsibility to objectively consider credible opportunities to enhance shareholder value,” Ackland said in a statement.</p><h2>How the stake was built</h2><p>Ackland reports a 19.9 per cent interest in NEXTDC. According to NEXTDC, about half of that is held through total return swaps that carry no votes for now, and Ackland cannot take delivery of those shares without Foreign Investment Review Board approval. NEXTDC estimates the venture has committed about $1.65 billion.</p><p>The buying began in November, weeks after NEXTDC's share price plunged when a delay in connecting power to its M3 campus in Melbourne forced it to cut its outlook for the 2027 financial year. In December, Ackland agreed to buy a 5 per cent stake from the Canada Pension Plan Investment Board at $12.25 a share.</p><p>NEXTDC says a focus solely on Australia and New Zealand would mean pulling out of Asia, where it opened its first overseas data centre in Kuala Lumpur in May and is building another in Tokyo.</p><h2>What's next</h2><p>The NEXTDC board says it remains open to any offer that pays all shareholders a full control premium and is talking to other interested parties. It expects to appoint a new chair and another independent director early in 2027.</p><p>NEXTDC shares fell as much as 1.9 per cent in early trade on Wednesday, while Goodman dropped as much as 1.4 per cent, Reuters reported.</p>",
+  "sources": [
+    {
+      "name": "Digital Realty — Ackland responds to NEXTDC board announcement (incl. 26 December letter)",
+      "url": "https://investor.digitalrealty.com/news-releases/news-release-details/re-ackland-responds-nextdc-board-announcement"
+    },
+    {
+      "name": "Business News Australia",
+      "url": "https://www.businessnewsaustralia.com/articles/goodman-and-digital-realty-hit-back-after-nextdc-board-rejects-its-proposals.html"
+    },
+    {
+      "name": "iTnews (Reuters)",
+      "url": "https://www.itnews.com.au/news/nextdc-rebuffs-goodman-digital-realty-proposal-631278"
+    },
+    {
+      "name": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/goodman-digital-realty-venture-disappointed-by-nextdc-response-to-board-asset-proposals"
+    },
+    {
+      "name": "Mingtiandi",
+      "url": "https://www.mingtiandi.com/real-estate/data-centres/nextdc-board-rejects-goodman-digital-realty-proposal"
+    },
+    {
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675"
+    }
+  ],
+  "editor_notes": "Fresh: NEXTDC rejection Tue 29 Dec; Ackland response Wed 30 Dec (Reuters, BNA, Digital Realty release); not in ledger. Facts checked: 50:50 JV, 26 Dec letter, unanimous rejection (BNA, Mingtiandi, Investing); proposal terms incl. 10-member board w/ independent majority, ANZ focus, private capital model, DLR ANZ colocation for shares, SYD01 Artarmon (DR letter, BNA, Investing); no asset values/share numbers (iTnews/Reuters, BNA); up to 30% (Investing, Mingtiandi); Scroggie 21 Oct letter claim attributed to Ackland (DR release, BNA); 'no present intention' (DR letter); 19.9%, ~half via swaps, FIRB, ~$1.65b (BNA, Mingtiandi); CPPIB 5% at $12.25 (BNA, Mingtiandi, Market Index); M3 power delay/FY27 outlook cut (Reuters, Market Index); KL May/Tokyo (Reuters, Mingtiandi); new chair early 2027 (Reuters, BNA); share moves attributed to Reuters. Quotes: Flynn (15 words, BNA) and Ackland (16 words, DR release/Reuters) — 2 quotes, attributed. Ackland's entrenchment claim paraphrased and attributed; no wrongdoing alleged against any person. Original wording checked. Headline 64 chars, excerpt <160, 499 words, Australian spelling. image_query: objects/places only.",
+  "created_at": "2026-12-30T12:00:00+10:00",
+  "run": "2026-12-30-1200"
+}
