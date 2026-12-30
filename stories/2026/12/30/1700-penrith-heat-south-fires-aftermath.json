@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-30-penrith-heat-south-fires-aftermath",
+  "title": "Penrith hits 41.9C as heat moves north after 100 fires in the south",
+  "slug": "penrith-heat-south-fires-aftermath",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "heatwave",
+    "bushfires",
+    "sydney",
+    "victoria",
+    "nsw rural fire service",
+    "power outages"
+  ],
+  "image_query": [
+    "Penrith New South Wales skyline",
+    "Wimmera grassland Victoria",
+    "bushfire smoke Australia"
+  ],
+  "excerpt": "Western Sydney sweltered on Wednesday as crews in Victoria, SA and Tasmania mopped up after more than 100 fires sparked by Tuesday's extreme heat.",
+  "content_html": "<p>Penrith in Sydney's west reached 41.9C on Wednesday as the heatwave that fuelled more than 100 fires across southern Australia a day earlier pushed into New South Wales.</p><p>Richmond peaked at 41.7C and Western Sydney Airport at about 41.3C before a southerly change reached the western suburbs from about 2pm AEDT, according to Weatherzone. The city itself topped out at 36.4C soon after 11am, and the change had cut Sydney Airport to 24C by 1pm.</p><p>Parts of inland NSW were hotter still. Walgett recorded 42.9C, Moree 42.6C and Cessnock 41.9C.</p><p>Excessive heat warnings covered most of the state, and a total fire ban applied in the Central Ranges around Orange, Bathurst and Mudgee, where fire danger was rated extreme. “That area of the state is going to be a concern for us,” NSW Rural Fire Service Commissioner Trent Curtin said.</p><p>In the south, crews in Victoria, South Australia and Tasmania dealt with more than 100 blazes on Tuesday as a gusty cool change followed temperatures above 44C at Mildura.</p><p>Victoria had four emergency warnings at the peak on Tuesday afternoon, for fires in the southwest and the Wimmera, including at Kiata, Grassmere, Winslow and Cressy. All were downgraded within about two hours. By Wednesday morning, the remaining threats were two long-running fires near Dereel, south of Ballarat. The ABC reported no property losses, and Deputy Premier Danny O'Brien said the state had “perhaps avoided the worst”.</p><p>Strong winds also brought down power across Victoria. More than 130,000 homes and businesses lost electricity at some stage, AAP reported, citing distributors AusNet and Powercor. All but a couple of thousand had been reconnected overnight.</p><p>According to AAP, a 56-year-old NSW woman died when a tree branch fell at a campsite at Narracan in Gippsland on Tuesday night, as gusts reached 82km/h.</p><p>In South Australia, residents of Swan Reach, a Murray River town about 125km northeast of Adelaide, were told to shelter in place as a grass fire burned nearby. Crews contained the 1100-hectare fire overnight. In Tasmania, fires burned on Flinders Island and east of Launceston, with showers expected to ease conditions on Wednesday.</p><p>Federal Emergency Management Minister Kristy McBain thanked people who heeded Tuesday's warnings, noting that music festivals had been called off and national parks closed. She urged anyone who sees a fire start to report it.</p><p>Fire danger ratings across the three southern states eased to high or moderate on Wednesday. In Sydney, Weatherzone expects a cooler spell, with showers and storms possible on New Year's Eve and temperatures unlikely to reach 30C again until next Tuesday.</p>",
+  "sources": [
+    {
+      "name": "The New Daily (AAP) — Emergency crews flood 100 fires as heatwave moves north",
+      "url": "https://www.thenewdaily.com.au/news/weather/2026/12/30/emergency-crews-heatwave"
+    },
+    {
+      "name": "ABC News — Victoria 'got lucky' in catastrophic conditions",
+      "url": "https://abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584"
+    },
+    {
+      "name": "Weatherzone — Western Sydney nudges 42C as NSW bakes",
+      "url": "https://weatherzone.com/au/news/western-sydney-nudges-42c-as-nsw-bakes/1891731"
+    },
+    {
+      "name": "SBS News in Easy English — 30 December 2026",
+      "url": "https://www.sbs.com.au/news/podcast-episode/sbs-news-in-easy-english-30-december-2026/l077ixath"
+    },
+    {
+      "name": "Michael West Media (AAP) — Heat grips north, relief comes for fire-affected south",
+      "url": "https://michaelwest.com.au/sleepless-night-as-wind-change-extends-fire-danger-aap"
+    }
+  ],
+  "editor_notes": "Scout: 1700 slot, Australia pick (highest score). Material new development on 27 Dec ledger item (wimmera-catastrophic-fire-danger-tuesday): the event day, its aftermath and Wednesday's NSW heat. Facts: NSW temperatures and timings from Weatherzone observations; fires, Mildura, warnings, Dereel, Swan Reach, Tasmania, McBain from AAP (New Daily, Michael West) cross-checked with ABC; Mildura given as 'above 44C' because AAP says 44.1 and ABC says 45. Power: AAP and SBS both give 130,000+ (ABC's earlier figure was 40,000+), attributed to AAP. Campsite death reported by AAP only, attributed and unnamed, no detail. Arson charge on Mornington Peninsula omitted (unnecessary risk). Two quotes, both under 20 words and attributed (Curtin, O'Brien). Not political beyond emergency response; no balance issue. Wording original, checked against sources. Headline/excerpt lengths and word count checked by script. image_query: places/scenes only. Word count 428.",
+  "created_at": "2026-12-30T17:00:00+10:00",
+  "run": "2026-12-30-1700"
+}
