@@ -1,0 +1,43 @@
+{
+  "id": "2027-01-01-commsec-passports-stolen-au10tix-hack",
+  "title": "CommSec customers' passports stolen in hack of ID check supplier",
+  "slug": "commsec-passports-stolen-au10tix-hack",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "commsec",
+    "commonwealth bank",
+    "au10tix",
+    "data breach",
+    "identity theft",
+    "share trading"
+  ],
+  "image_query": [
+    "Commonwealth Bank Place Sydney",
+    "Australian passport",
+    "stock market trading screen"
+  ],
+  "excerpt": "Hackers who breached ID verification firm AU10TIX took passport and ID images from some CommSec international trading customers.",
+  "content_html": "<p>Some CommSec customers who applied to trade international shares have had copies of their passports and other identity documents stolen, after hackers broke into an overseas identity verification company used in the sign-up process.</p><h2>What happened</h2><p>The breach happened at AU10TIX, an identity checking firm that verifies new customers for banks, brokers, payment companies and crypto exchanges. AU10TIX says it detected unauthorised access on 25 November, closed the gap within hours and disclosed the incident on 5 December.</p><p>CommSec, the online broker owned by the Commonwealth Bank, told the ABC it learned on 21 December that its customers were caught up, and began contacting them this week. The ABC reported that the stolen material included passport or photo ID images, and that at least one customer was told the selfie taken alongside their passport had also been taken. The Nightly reported that driver’s licences and facial images were among the stolen data.</p><p>The affected group is limited to people who applied for an international shares account, according to both outlets. The Nightly said they had applied during a two-week window in November, and that CommSec’s own systems were not compromised. CommSec has not said how many people are involved.</p><p>“We have been advised that an unauthorised party accessed a small number of customers’ personal information,” a CommSec spokesman told The Nightly.</p><h2>Why it matters</h2><p>Identity documents are among the most sensitive data a company can hold, because they are used to open bank, phone and investment accounts. A passport image paired with a matching photo of the holder’s face is harder to replace than a password.</p><p>CommSec is not the only firm hit. Crypto exchange Coinbase, investment bank Saxo Bank and payments company Payoneer have also told customers their details were exposed through AU10TIX. In a filing with the Texas attorney-general, Coinbase reported that 17,382 people in that state were affected. It warned customers that the information could be used to impersonate them or make phishing attempts more convincing, BleepingComputer reported.</p><p>According to Biometric Update, AU10TIX said the attacker began with genuine verification links issued through one client’s account, then exploited a flaw in its platform to reach data belonging to other clients. AU10TIX has not said how many organisations or individuals were affected. A proposed class action has been filed against it in a Texas federal court, though the claims have not been tested.</p><h2>What it means for you</h2><ul><li><strong>Affected customers:</strong> CommSec has urged people it has contacted to get in touch with the Australian Passport Office and to watch for signs of identity theft, the ABC reported.</li><li><strong>Monitoring:</strong> According to The Nightly, CommSec is offering affected customers 12 months of free access to the Truyu identity monitoring service, and has asked those who want to replace a passport or licence to contact it directly.</li><li><strong>Not yet contacted:</strong> CommSec told the ABC that most affected customers have been told and it is working to reach the rest. Customers who opened only a domestic trading account are not reported to be affected.</li><li><strong>Scams:</strong> Coinbase’s warning about phishing is a reminder that criminals may use stolen details to make fake emails, texts or calls look genuine.</li></ul><h2>What’s next</h2><p>CommSec says it is still notifying the remaining customers. AU10TIX says it has tightened its access and authentication controls, expanded security monitoring, reported the breach to authorities and had an independent firm check its fix.</p><p>Neither CommSec nor the Commonwealth Bank has named an executive to speak on the breach, and neither report said whether Australia’s privacy regulator has been notified. Other companies that relied on AU10TIX may yet disclose that their customers were affected.</p>",
+  "sources": [
+    {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+    },
+    {
+      "name": "The Nightly",
+      "url": "https://thenightly.com.au/business/australian-passports-drivers-licence-details-and-facial-id-stolen-in-commsec-supplier-hack-c-23356236"
+    },
+    {
+      "name": "Biometric Update",
+      "url": "https://www.biometricupdate.com/202612/au10tix-breach-exposes-the-risks-of-concentrated-identity-data"
+    },
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+    }
+  ],
+  "editor_notes": "Facts checked against ABC (21 Dec discovery, passport/selfie images, Passport Office advice) and The Nightly (two-week November window, licences/facial images, Truyu offer, spokesman quote) — data-type detail differs between outlets and is attributed to each. AU10TIX timeline and statements from Biometric Update and BleepingComputer. One quote, 16 words, attributed. Single-outlet details attributed (rule 3). Unverified claim linking breach to a float sign-up surge dropped. Class action described as untested. No financial advice; consumer steps attributed to CommSec. Not in ledger. Headline/excerpt lengths and word count checked; Australian spelling.",
+  "created_at": "2027-01-01T06:00:00+10:00",
+  "run": "2027-01-01-0600"
+}
