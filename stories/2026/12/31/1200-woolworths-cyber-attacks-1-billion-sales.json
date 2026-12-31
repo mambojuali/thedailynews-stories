@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-31-woolworths-cyber-attacks-1-billion-sales",
+  "title": "Woolworths puts a $1 billion price tag on its December cyber attacks",
+  "slug": "woolworths-cyber-attacks-1-billion-sales",
+  "format": "explainer",
+  "category": "Technology",
+  "tags": [
+    "woolworths",
+    "cyber security",
+    "big w",
+    "supermarkets",
+    "asx"
+  ],
+  "image_query": [
+    "Woolworths supermarket Australia",
+    "supermarket checkout Australia",
+    "supermarket shelves"
+  ],
+  "excerpt": "Woolworths says the hacks cost it about $1 billion in sales over three weeks, and online shopping should return before the end of January.",
+  "content_html": "<p>Woolworths Group says the cyber attacks that crippled its systems this month wiped about $1 billion from its sales in a little over three weeks, and that Australian shoppers will not be able to order groceries online again until late January.</p><h2>What happened</h2><p>In an update to the ASX on Thursday, the supermarket giant said sales across the group fell by roughly $1 billion between 8 and 30 December after cyber criminals gained unauthorised access to its systems.</p><p>Most of the damage landed on its core business. Australian Food lost about $860 million in sales, New Zealand Food about NZ$90 million and discount department store chain Big W about $80 million.</p><p>The company said the hit was heaviest in the week before Christmas, when shopper demand peaked while stock on shelves was limited. It said the daily losses have eased a little since then.</p><p>The new figure dwarfs the company's first estimate. On 14 December, Woolworths put lost sales at about $180 million for the six days from 8 to 13 December, about $140 million of it in Australian Food. That means the losses continued at a faster daily pace through the rest of the month, as the Christmas rush arrived with online ordering still switched off.</p><h2>Why it matters</h2><p>The attacks are among the most disruptive to hit an Australian company. Woolworths first told the market on 4 December that someone had accessed a customer database holding about 14 million Australian records. Four days later it reported suspected access to other systems and switched off online shopping and most Everyday Rewards services.</p><p>The intrusion also reached its warehouse and inventory systems, which left gaps on supermarket shelves in some regions in the lead-up to Christmas.</p><p>Woolworths said several of its most important systems are now running again, including its SAP business software, its warehouse management systems and its core operational cloud environment. It expects all core retail systems to be working by the end of January, having been restored and strengthened, while the rest of its technology environment is due to be fully restored during the third quarter.</p><p>Its main rival has picked up much of the lost trade. Coles has said it booked an extra $360 million in sales between 8 and 22 December and now expects sales well above its earlier guidance, Yahoo Finance reported.</p><h2>What it means for you</h2><p><strong>Shoppers:</strong> Woolworths expects online shopping in Australia to resume before the end of January. Customers can already look up products, prices and weekly specials on its website, and on-demand delivery is restarting through MILKRUN and DoorDash. Online services for its other businesses will come back only once the company is satisfied they are secure.</p><p><strong>Investors:</strong> The $1 billion figure covers lost sales, not lost profit, and Woolworths has not yet said how much the attacks will cost its bottom line. Its shares have fallen about 12 per cent in December, while Coles shares have gained about 14 per cent over the same period, according to Yahoo Finance.</p><p><strong>Everyday Rewards members:</strong> Most of the loyalty program's online services were suspended alongside online shopping on 8 December. Thursday's update did not set a date for every rewards service to return in full, so members may need to keep checking with the company.</p><p><strong>Businesses:</strong> The breach began with customer data but spread to the systems that move stock from warehouses to stores, so the disruption hit the supply chain during the busiest trading weeks of the year.</p><h2>What's next</h2><p>Woolworths said it will give a full account of the financial impact on its first half no later than its half-year results in February.</p><p>Nobody has publicly claimed responsibility for the attacks, and the people behind them have not been publicly identified.</p>",
+  "sources": [
+    {
+      "name": "Woolworths Group — Cyber incident and sales impact update (via Finance News Network)",
+      "url": "https://www.finnewsnetwork.com.au/archives/finance_news_network6483420.html"
+    },
+    {
+      "name": "Yahoo Finance Australia — Woolworths reveals $1 billion hit as online shoppers switch to Coles",
+      "url": "https://au.finance.yahoo.com/news/woolworths-reveals-1-billion-hit-as-online-shoppers-switch-to-coles-230938364.html"
+    },
+    {
+      "name": "Grafa — Woolworths Group cyber incidents hit $1B",
+      "url": "https://grafa.com/en/news/australia/woolworths-group-cyber-incidents-hit-1b"
+    },
+    {
+      "name": "ShareCafe — Woolworths Group provides cyber incident and sales impact update",
+      "url": "https://www.sharecafe.com.au/2026/12/31/woolworths-group-provides-cyber-incident-and-sales-impact-update/"
+    },
+    {
+      "name": "Woolworths Group — ASX announcement, 14 December 2026",
+      "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+    }
+  ],
+  "editor_notes": "Category Technology (cyber), explainer format because the story is mainly about the money impact (STYLE.md Technology rule). Fresh: ASX update released 31 Dec (FNN 10:48am). Material new development since ledger 23 Dec (first full-period figure, restoration timeline). Facts checked against Woolworths statement (FNN and ShareCafe copies): ~$1.0bn 8-30 Dec; A$860m Aus Food, NZ$90m NZ Food, A$80m Big W; heaviest pre-Christmas week, daily impact eased slightly; SAP, WMS, core operational cloud restored; core retail systems by end Jan; broader environment Q3; online before end Jan; browse now, MILKRUN and DoorDash; other eCommerce once secure; H1 F27 update by February results. $180m 8-13 Dec from 14 Dec ASX announcement (also Grafa). 14m records and 4 Dec/8 Dec timeline from Grafa and earlier ledger coverage. Coles $360m and share moves (-12%/+14% in December) attributed to Yahoo Finance; Grafa share price figures conflicted so not used. 'Third quarter' kept as company wording, not converted to months. No quotes used. No financial advice; no attribution of the attack to anyone. Editor round 1: word count 546 below explainer minimum, added sourced context ($140m Aus Food in first estimate; daily-pace comparison is arithmetic on company figures: $30m/day vs ~$48m/day) and Everyday Rewards line (suspension 8 Dec per earlier coverage); removed single-source detail on balances/redemptions; reworded 'Businesses' paragraph to factual. Original wording. Headline under 75, excerpt under 160, Australian spelling.",
+  "created_at": "2026-12-31T12:00:00+10:00",
+  "run": "2026-12-31-1200"
+}
