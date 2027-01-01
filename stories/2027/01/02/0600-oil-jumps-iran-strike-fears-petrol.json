@@ -1,0 +1,51 @@
+{
+  "id": "2027-01-02-oil-jumps-iran-strike-fears-petrol",
+  "title": "Oil jumps 7 per cent on Iran strike fears, putting pressure on petrol",
+  "slug": "oil-jumps-iran-strike-fears-petrol",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "oil prices",
+    "petrol prices",
+    "iran",
+    "accc",
+    "strait of hormuz",
+    "inflation"
+  ],
+  "image_query": [
+    "petrol station Australia",
+    "oil tanker Strait of Hormuz",
+    "fuel pump nozzle"
+  ],
+  "excerpt": "Crude surged on the final trading day of 2026 as the US weighed new strikes on Iran. Here's what it could mean for Australian drivers.",
+  "content_html": "<p>Global oil prices leapt about 7 per cent on the last trading day of 2026 after reports that US President Donald Trump was weighing fresh military strikes on Iran, raising the risk of dearer petrol for Australians early in the new year.</p><h2>What happened</h2><p>Brent crude, the international benchmark, climbed US$6.01 to US$90.33 a barrel on Thursday, US time, a rise of 7.1 per cent, Reuters reported. US West Texas Intermediate crude gained US$4.51, or 5.9 per cent, to settle at US$80.87.</p><p>The jump followed reports that Trump's senior security advisers had met at his Mar-a-Lago estate in Florida to discuss next steps in the war with Iran, which began with US and Israeli strikes in February. Trump told reporters no action was imminent but accused Tehran of misbehaving, while Iranian Foreign Minister Abbas Araghchi said his country was ready for war.</p><p>Shipping through the Strait of Hormuz, which carried about a fifth of the world's oil before the conflict, remains badly disrupted. Iran's military has said a number of tankers caught fire after striking sea mines east of the strait in recent days, though its figures have varied and have not been independently confirmed. Houthi forces in Yemen also claimed attacks on Saudi Arabia.</p><p>Reuters said thin trading between Christmas and New Year probably magnified the move. Both benchmarks ended 2026 with their biggest annual gains since 2021, with Brent up about 48 per cent and US crude about 41 per cent over the year.</p><h2>Why it matters</h2><p>Australian pump prices follow international benchmarks, including the Singapore petrol price known as Mogas 95, and are also shaped by the exchange rate, according to the Australian Competition and Consumer Commission.</p><p>Fuel was already expensive before this week's spike. The ACCC's latest weekly monitoring report put average unleaded petrol across the five largest capitals at 192.7 cents a litre on 22 December, up 0.4 cents on the week before. Diesel averaged 238.7 cents a litre. Both remain well below their peaks at the end of March, when petrol was 64.5 cents higher and diesel 83.7 cents higher.</p><p>Wholesale terminal gate prices on the same day were 188.3 cents a litre for petrol and 218.4 cents for diesel, the regulator said. Because fuel is part of the consumer price index, a lasting rise in oil would add to inflation at a time when inflation remains a concern for central banks, including the US Federal Reserve, which raised rates in December.</p><h2>What it means for you</h2><p><strong>Households:</strong> How much of the rise reaches the bowser will depend on whether crude holds at these levels, on the value of the Australian dollar and on local competition. In the big capitals, petrol prices move in regular cycles, which the ACCC tracks in its weekly reports, so timing a fill-up for the cheaper part of the cycle can still save money. Diesel prices do not follow those cycles.</p><p><strong>Small business:</strong> Transport operators, farmers, tradies and delivery businesses that rely on diesel are most exposed to sustained rises, which can flow through to freight and other costs.</p><p><strong>Investors:</strong> Higher oil prices generally improve the earnings outlook for oil and gas producers and raise costs for fuel-heavy industries such as airlines and freight.</p><p>Analysts quoted by Reuters said geopolitical risk was likely to keep supporting prices. “The biggest challenge remains the unresolved disruption to shipping through the Strait of Hormuz,” said Priyanka Sachdeva of broker Phillip Nova, who said oil could carry a geopolitical premium through at least the first half of 2027.</p><p>Saxo Bank's Ole Hansen said 2027 was likely to start with “a great deal of geopolitical uncertainty that will potentially underpin prices”.</p><h2>What's next</h2><p>Iran says foreign ministers from Qatar, Saudi Arabia, Egypt, Turkey and Pakistan will meet in Tehran on Sunday to discuss regional security. Qatar's emir, Sheikh Tamim bin Hamad Al Thani, spoke with Trump by phone on Thursday and stressed the need for dialogue, according to Qatar's state news agency.</p><p>In Washington, Democrats take control of both houses of Congress next week and have promised to try to limit Trump's war powers, Reuters reported. The ACCC will keep publishing weekly fuel price reports until 31 March, giving motorists a regular read on whether the jump in crude is reaching the pump.</p>",
+  "sources": [
+    {
+      "name": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40456272/oil-prices-surge-7pc"
+    },
+    {
+      "name": "ACCC — Weekly fuel price monitoring report, 23 December 2026",
+      "url": "https://www.accc.gov.au/system/files/weekly-fuel-price-monitoring-report-23-december-2026.pdf"
+    },
+    {
+      "name": "Euronews (via Yahoo Finance)",
+      "url": "https://ca.finance.yahoo.com/news/oil-prices-jump-more-4-084154022.html"
+    },
+    {
+      "name": "Reuters (via GMA News)",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+    }
+  ],
+  "created_at": "2027-01-02T06:00:00+10:00",
+  "run": "2027-01-02-0600",
+  "editor_notes": "Prices checked against Reuters (Brent +US$6.01/7.1% to US$90.33; WTI +US$4.51/5.9% to US$80.87; annual gains ~48%/41%, biggest since 2021), consistent with Euronews intraday figures and the Wallstreetcn WTI settlement. Australian fuel numbers taken from the ACCC weekly report of 23 Dec (primary source): ULP 192.7 cpl, diesel 238.7 cpl, TGPs 188.3/218.4, changes since 31 March, diesel does not cycle, reporting until 31 March 2027. Iran tanker counts conflict between outlets (2, 4, 9, 13), so described as a number of tankers, unverified. Trump's remark given without the day because sources disagree (Wed vs Thu). Two analyst quotes (14 and 11 words), attributed to Reuters. No financial advice; investor line is general. Not in ledger; Iran/oil not covered in last 3 days. Headline 69 chars, excerpt 134, about 710 words, Australian spelling. image_query: places/objects only."
+}
