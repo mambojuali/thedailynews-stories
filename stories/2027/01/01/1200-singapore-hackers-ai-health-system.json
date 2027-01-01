@@ -1,0 +1,42 @@
+{
+  "id": "2027-01-01-singapore-hackers-ai-health-system",
+  "title": "Singapore warns hackers using AI are targeting its health system",
+  "slug": "singapore-hackers-ai-health-system",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "singapore",
+    "cyber security",
+    "healthcare",
+    "artificial intelligence",
+    "data breach"
+  ],
+  "image_query": [
+    "Singapore General Hospital",
+    "Singapore skyline Marina Bay",
+    "hospital server room"
+  ],
+  "excerpt": "Singapore's health minister says AI-assisted hackers are hitting hospitals and clinics, and some public-facing systems may be switched off.",
+  "content_html": "<p>Singapore's Health Minister Ong Ye Kung has warned that the city-state's healthcare sector is a prime target for hackers armed with artificial intelligence tools, and that some public-facing hospital systems may have to be switched off while defences are strengthened.</p><p>In a Facebook post on Thursday, Ong said Singapore was facing a sustained campaign. “Singapore is under attack by hackers,” he wrote, according to AsiaOne.</p><p>He said detected attacks on the health sector had climbed steeply in recent months and that AI tools made them “faster and more powerful”, Channel NewsAsia reported. Ransom demands have been received, but providers that were targeted reported the attacks to police or the Ministry of Health and did not pay, the minister said.</p><h2>Who has been hit</h2><p>AsiaOne listed several recent incidents. A breach in the NHG Health system exposed personal details of about 1.1 million people, and about 12,300 patients of Mount Alvernia Hospital had records compromised. IHH Healthcare took the websites of four private hospitals, including Gleneagles and Mount Elizabeth, offline after reports of unauthorised access.</p><p>HIV charity Action for AIDS Singapore disclosed on 29 December that it had received a ransom demand after an alleged data theft from its registration systems. About 2,100 people could be affected, AsiaOne reported.</p><p>Ong said the attacks had so far reached only internet-facing systems, and that core hospital systems and data stores remained intact. The ministry is patching software urgently, using AI-assisted penetration testing and building a central inventory of public healthcare IT systems. It is also working to remove links from official text messages, which scammers often imitate.</p><p>Senior Minister of State for Health Tan Kiat How will make a statement to Parliament on the incidents in January.</p><h2>A regional wave</h2><p>The health sector warnings come amid a broader run of attacks across Asia over the Christmas period, Fortune reported. Singapore raised its national cyber threat alert on 21 December after at least 33 publicly reported incidents in two months, according to the magazine, which said a breach at Changi Airport Group had exposed passport data for about 1.7 million travellers.</p><p>Fortune also reported that about 1,160 Maybank Singapore customers were caught up in a Christmas Eve hack involving unauthorised transfers, and that South Korea's customs agency disclosed a suspected AI-driven breach of its traveller declaration portal on Christmas Day. Australia has faced its own string of attacks on major retailers this month, including Woolworths.</p><p>Ong urged the public to be alert to healthcare-related scams and asked people not to share leaked personal information, but to delete it.</p>",
+  "sources": [
+    {
+      "name": "AsiaOne",
+      "url": "https://www.asiaone.com/singapore/ong-ye-kung-on-healthcare-data-breach-cyberattacks"
+    },
+    {
+      "name": "Channel NewsAsia (republished by Red Hot Singapore)",
+      "url": "https://www.redhot.sg/singapore-s-core-healthcare-it-systems-unaffected-by-recent-cyberattacks-ong-ye-kung-755508.html"
+    },
+    {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/"
+    },
+    {
+      "name": "Quartz",
+      "url": "https://qz.com/singapore-healthcare-hackers-ai-ransom-demands-123126"
+    }
+  ],
+  "editor_notes": "Fact sheet: Ong Facebook post Thu 31 Dec (AsiaOne, CNA, Quartz agree on AI tools, ransom demands, possible disabling of internet-facing systems). Incident numbers (NHG 1.1m, Mount Alvernia 12,300, IHH four hospital sites, AfA 2,100 / 29 Dec) from AsiaOne, attributed. Regional items (alert raised 21 Dec, 33 incidents, Changi 1.7m, Maybank 1,160, Korea customs) single-sourced to Fortune and attributed. Two quotes, both under 20 words and attributed (AsiaOne; CNA). No sentences mirror sources. No individuals named as victims; no criminal allegations against named people. Headline 64 chars, excerpt under 160, ~470 words, Australian spelling (defences, organisation). image_query: places/objects only. Freshness: post made 31 Dec, within 24 hours.",
+  "created_at": "2027-01-01T12:00:00+10:00",
+  "run": "2027-01-01-1200"
+}

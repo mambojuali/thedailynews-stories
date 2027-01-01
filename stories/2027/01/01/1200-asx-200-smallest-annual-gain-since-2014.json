@@ -1,0 +1,38 @@
+{
+  "id": "2027-01-01-asx-200-smallest-annual-gain-since-2014",
+  "title": "ASX 200 ends 2026 with its smallest annual gain since 2014",
+  "slug": "asx-200-smallest-annual-gain-since-2014",
+  "format": "explainer",
+  "category": "Business",
+  "tags": [
+    "asx",
+    "sharemarket",
+    "rba",
+    "interest rates",
+    "superannuation"
+  ],
+  "image_query": [
+    "Australian Securities Exchange Sydney",
+    "Bridge Street Sydney",
+    "stock market ticker board"
+  ],
+  "excerpt": "The ASX 200 rose about 3.2 per cent in 2026, its weakest year of gains since 2014, as rate rises, an energy shock and an AI sell-off bit.",
+  "content_html": "<p>Australian shares closed out 2026 with a modest rise, as a year of interest rate hikes, an oil-driven inflation shock and a slump in technology stocks held the local market well behind most of its overseas peers.</p><h2>What happened</h2><p>The S&amp;P/ASX 200 fell 81.3 points, or 0.9 per cent, to 8,994.5 in a shortened New Year's Eve session on Thursday, according to Trading Economics data. That left the benchmark about 3.2 per cent higher for the calendar year.</p><p>It was the index's fourth annual rise in a row, but the smallest since 2014, Reuters reported. AAP noted it was also the weakest result since 2022, when the market fell 5.45 per cent.</p><p>The final day was a broad retreat. By midday, 10 of the 11 sectors were in the red, with materials down almost 2 per cent as BHP, Rio Tinto and Fortescue all lost ground, AAP reported. The big four banks also slipped. Woolworths edged higher after saying it expected online shopping to be restored by the end of January following this month's cyber attack.</p><p>Wall Street's overnight losses weighed on sentiment, AAP said, with US investors uneasy about how long the artificial intelligence boom can last, how the heavy borrowing behind AI data centres will be repaid, and the prospect of US Federal Reserve rate rises in 2027.</p><h2>Why it matters</h2><p>Reuters attributed the subdued year to several forces. War between the US and Iran disrupted shipping through the Strait of Hormuz, triggering a global energy crisis and pushing up prices. With inflation proving stubborn, the Reserve Bank lifted the cash rate five times to 4.85 per cent, its highest level in 18 years. A global sell-off in AI-linked shares also dented confidence, although the ASX's heavy weighting towards banks and miners limited the direct damage.</p><p>The result was a sharp split between sectors, according to Reuters:</p><ul><li><strong>Energy</strong> surged nearly 32 per cent on the back of higher oil prices.</li><li><strong>Healthcare</strong> gained close to 9 per cent, recovering from an eight-year low in June after CSL and Cochlear cut their profit forecasts.</li><li><strong>Miners</strong> rose about 5.7 per cent, helped by stronger copper prices.</li><li><strong>Financials</strong> managed only about 1.4 per cent, their weakest result in four years of gains, amid concern about loan quality as the housing market endures its worst downturn in four decades.</li></ul><p>The local market trailed Japan's Nikkei, the Euro STOXX, Britain's FTSE 100 and the US S&amp;P 500, all of which posted bigger gains, Reuters said. Across the Tasman, New Zealand's NZX 50 finished the year up 7.8 per cent.</p><h2>What it means for you</h2><p><strong>Super members:</strong> Australian shares are a large slice of most balanced and growth super options, so a low single-digit year on the local market will temper returns. The ASX 200 figure measures price changes only; dividends paid by companies are extra and make up a meaningful share of total returns from Australian shares. Members will see the full picture when funds report their December quarter results.</p><p><strong>Investors:</strong> The year rewarded exposure to energy and, later, healthcare, while bank shareholders saw little price growth. The wide gap between sectors shows how much outcomes depended on where money was held.</p><p><strong>Borrowers and households:</strong> The same forces that held back shares, high fuel costs and five rate rises, have also lifted mortgage repayments and petrol bills for many households.</p><p><strong>Travellers:</strong> The Australian dollar was buying about 64.7 US cents on Thursday, AAP reported,, down from 64.94 US cents the previous afternoon.</p><h2>What's next</h2><p>Investors will be watching early 2027 economic data for signs that the worst of the tightening cycle has passed, according to Reuters. Figures on Boxing Day and holiday retail spending are due next week, AAP said, after consumer discretionary stocks fell on fears the post-Christmas sales had disappointed.</p><p>The ASX reopens for trading on Monday, 4 January, after the New Year's Day public holiday.</p>",
+  "sources": [
+    {
+      "name": "AAP (via Michael West Media)",
+      "url": "https://michaelwest.com.au/aussie-bourse-to-end-the-year-higher-but-not-by-much-aap"
+    },
+    {
+      "name": "Reuters (via Business Recorder)",
+      "url": "https://www.brecorder.com/news/40456137/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite"
+    },
+    {
+      "name": "Trading Economics — S&P/ASX 200",
+      "url": "https://tradingeconomics.com/australia/stock-market"
+    }
+  ],
+  "editor_notes": "Fact sheet: close 8,994.5, -81.3 pts / -0.9% and ~3.2% calendar-year gain from Trading Economics; consistent with AAP noon figures (8,990.8, -0.94%, +3.17% YTD) and Reuters (smallest gain since 2014, fourth straight rise). Reuters intraday figure of ~3.5% superseded by close data; noted disagreement, used 3.2%. 'Worst since 2022 (-5.45%)' from AAP. Drivers, sector annual moves, peer comparison, NZX 50 +7.8%, RBA five hikes to 4.85% from Reuters. Final-day sector/stock moves and A$ 64.74c from AAP (noon). Dividends-excluded point is general index methodology. ASX reopens Monday 4 Jan (Fri 1 Jan holiday, then weekend). No quotes used. No advice or predictions; outlook attributed. Headline 58 chars, excerpt under 160, ~700 words, Australian spelling. image_query: places/objects only. Round 1 fix: removed unsourced year-on-year A$ comparison; A$ prior figure (64.94c Wed 5pm) from AAP.",
+  "created_at": "2027-01-01T12:00:00+10:00",
+  "run": "2027-01-01-1200"
+}
