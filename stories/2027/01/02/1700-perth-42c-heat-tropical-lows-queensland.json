@@ -1,0 +1,43 @@
+{
+  "id": "2027-01-02-perth-42c-heat-tropical-lows-queensland",
+  "title": "Perth bakes towards 42C as tropical lows threaten Queensland's north",
+  "slug": "perth-42c-heat-tropical-lows-queensland",
+  "format": "wire",
+  "category": "Australia",
+  "tags": [
+    "weather",
+    "heatwave",
+    "perth",
+    "bureau of meteorology",
+    "tropical cyclone",
+    "queensland"
+  ],
+  "image_query": [
+    "Perth skyline Swan River",
+    "Kings Park Perth",
+    "Gulf of Carpentaria coast"
+  ],
+  "excerpt": "Perth passed 40C before lunch on Saturday as a 42C day loomed, while forecasters watched two tropical lows off Queensland that could become cyclones.",
+  "content_html": "<p>Perth was heading for its hottest day in two years on Saturday, with the temperature passing 40C before lunchtime, as forecasters tracked two tropical lows near Queensland that could develop into cyclones over the weekend.</p><p>The Bureau of Meteorology forecast a top of 42C for the city, with the Perth Hills expected to reach 44C and Midland up to 45C, The Guardian reported. Weatherzone said the mercury was already above 40C before midday, following a top of 39.8C on Friday.</p><p>Reaching 42C would probably make Saturday Perth's hottest day in two years, according to Weatherzone. The city last went above that mark in January 2025.</p><p>Bureau senior meteorologist Angus Hines said a deep coastal trough &ldquo;almost lines perfectly with the west coast of the country&rdquo;, driving the heat. He said a wind change was due in Perth around 2pm or 3pm local time, which could cut temperatures by about 10C. Inland parts of the Wheatbelt and Great Southern, already in the 40s, were not expected to get that relief. Perth's forecast top for Sunday is 27C.</p><p>Racing WA moved the Perth Cup from Friday to Sunday because of the forecast heat.</p><h2>Warnings across the north</h2><p>An extreme heatwave warning covers the Kimberley until at least Monday, and the heat there could last into the middle of next week. A severe heatwave warning applies to the Pilbara, where inland tops in the high 40s were forecast. Heatwave warnings were also in place for parts of the Northern Territory and northern Queensland on Saturday.</p><h2>Two lows to watch</h2><p>In the Coral Sea, a system known as 06U has a high chance of becoming a cyclone but is expected to turn away towards Fiji before it reaches the Queensland coast, the ABC reported.</p><p>A second system, 05U, lies between the Northern Territory and the Gulf of Carpentaria. The bureau gives it a moderate chance of becoming a cyclone, especially on Sunday. The Guardian put the risk at 40 per cent between Sunday and Monday, and said it could also cross Cape York Peninsula.</p><p>Even without strengthening, the low could bring several falls of 100mm or more to the Queensland Gulf coast early next week, with flash flooding possible. The ABC said remote communities including Normanton and Kowanyama could face flooding. Hines told the ABC the system &ldquo;could bring some pretty serious weather with it&rdquo;.</p><h2>Heat moves east next week</h2><p>New South Wales has had a mild start to the year, and no significant weather warnings were in place for Victoria, South Australia or the ACT on Saturday. That is set to change. Weatherzone said most of South Australia could top 40C on Tuesday, with Adelaide forecast to reach 37C, and Adelaide, Melbourne, Canberra and Sydney were likely to reach the mid-30s later in the week. Little rain is expected when the cool changes arrive.</p>",
+  "sources": [
+    {
+      "name": "The Guardian Australia (via Kiosk) — Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+      "url": "https://kiosknews.app/article/9763a877420db503"
+    },
+    {
+      "name": "Weatherzone — Saturday scorcher for Perth then a hot and dry week for southeast Australia",
+      "url": "https://www.weatherzone.com/au/news/saturday-scorcher-for-perth-then-a-hot-and-dry-week-for-southeast-australia/1891736"
+    },
+    {
+      "name": "ABC News — Two tropical systems form in Queensland's north as south welcomes cool change",
+      "url": "https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636"
+    },
+    {
+      "name": "Bureau of Meteorology — Perth forecast",
+      "url": "https://www.bom.gov.au/location/australia/western-australia/lower-west/bwa_pt053-perth/accessible-forecast"
+    }
+  ],
+  "editor_notes": "Fact sheet: Perth 42C forecast, Perth Hills 44C, Midland 45C, wind change 2-3pm local with ~10C drop, Wheatbelt/Great Southern no change, last above 42C in Jan 2025, Kimberley extreme warning into Monday, Pilbara severe (high 40s), NT/north Qld warnings, 05U 40% chance Sun-Mon and possible Cape York crossing, 100mm+ Gulf coast, Perth Cup moved Fri to Sun, NSW mild, no significant warnings Vic/SA/ACT (Guardian, quoting BOM's Angus Hines). Perth over 40C before lunch, Friday 39.8C, 42C = likely hottest in two years, Sunday 27C, SA 40C+ Tuesday, Adelaide 37C, mid-30s capitals later in week, dry changes (Weatherzone). 06U high chance, U-turn toward Fiji; 05U moderate chance esp. Sunday; Normanton/Kowanyama flood risk (ABC). Perth Cup move also reported by Practical Punting/Racing WA headline. Observed Perth maximum not yet published at filing time, so story reports forecast plus the pre-noon 40C observation only. Quotes: two short Hines fragments (9 and 8 words), attributed to Guardian and ABC. No death or damage claims. Wording original, checked against fetched copy. Headline 68 chars, excerpt <160, ~470 words, Australian spelling. image_query places only. Distinct from 30 Dec south-east heat story.",
+  "created_at": "2027-01-02T16:55:00+10:00",
+  "run": "2027-01-02-1700"
+}
