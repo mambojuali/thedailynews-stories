@@ -1,0 +1,39 @@
+{
+  "id": "2027-01-02-chemist-warehouse-offline-breach-retailers",
+  "title": "Chemist Warehouse pulls website as breaches hit three more retailers",
+  "slug": "chemist-warehouse-offline-breach-retailers",
+  "format": "wire",
+  "category": "Technology",
+  "tags": [
+    "chemist warehouse",
+    "data breach",
+    "cyber security",
+    "smiggle",
+    "peter alexander",
+    "mycar"
+  ],
+  "image_query": [
+    "pharmacy shopfront Australia",
+    "credit card payment terminal",
+    "shopping centre Australia"
+  ],
+  "excerpt": "Chemist Warehouse has shut its online store after a breach hit about 4,300 customers, as mycar, Smiggle and Peter Alexander report hacks.",
+  "content_html": "<p>Chemist Warehouse shut down its website on New Year's Day after finding that hackers had accessed the personal details of about 4,300 customers in Australia and New Zealand, the latest in a run of cyber incidents to hit Australian retailers over the holidays.</p><p>The pharmacy chain said the stolen material was a file of online payments that had been declined because they looked potentially fraudulent, according to iTnews. The file held some customers' personal information along with the last four digits and expiry dates of the cards used.</p><p>The company said the intrusion had gone unnoticed for several weeks before its security monitoring picked it up, and that it was fully identified and closed off on 29 December. It said it would contact every affected customer and had notified the relevant cyber security, privacy and government authorities.</p><p>Its online store will stay down until further notice, with the company saying the site was \"temporarily unavailable while we complete work to further enhance our security measures\". The ABC reported that the shutdown did not appear to have been planned.</p><h2>Three more retailers caught up</h2><p>Car servicing chain mycar Tyre &amp; Auto, formerly Kmart Tyre and Auto Service, said on Thursday that someone had gained unauthorised access to part of its website and online booking system. The breach was first detected on 23 December.</p><p>Names, contact details and partial card numbers of customers who booked online were exposed, the company said. It said full card numbers were not accessed and that people who booked in store or through its contact centre were not affected.</p><p>Sleepwear label Peter Alexander and stationery chain Smiggle, both owned by billionaire retailer Solomon Lew, posted matching notices on Thursday. They said hackers took customers' first names and email addresses, plus surnames and mobile numbers where these had been supplied.</p><p>Both brands said passwords, home addresses, dates of birth, payment details and order histories were not taken. It is not yet clear whether the two were hit in one attack or separately. Both are still trading online, and they urged customers to \"avoid clicking on suspicious links\" and never to hand over passwords or verification codes in reply to unexpected messages.</p><h2>A difficult season for retail</h2><p>None of the three companies has said how many of its customers were affected.</p><p>The four disclosures add to a long list of Australian businesses breached in recent months. Woolworths, the most prominent casualty, has said its sales losses from a series of December attacks have passed $1 billion after it pulled most of its IT systems offline to rebuild them.</p><p>Customers of any of the affected retailers should be wary of emails, texts and calls that claim to come from the companies, particularly messages asking them to confirm card or login details.</p>",
+  "sources": [
+    {
+      "name": "iTnews — Chemist Warehouse finds breach of declined payments dataset",
+      "url": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300"
+    },
+    {
+      "name": "ABC News — Peter Alexander, Smiggle and mycar affected in latest cybersecurity breaches",
+      "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+    },
+    {
+      "name": "iTnews — Woolworths restores SAP and cloud infrastructure after cyberattacks",
+      "url": "https://www.itnews.com.au/news/woolworths-restores-sap-and-cloud-infrastructure-after-cyberattacks-631298"
+    }
+  ],
+  "created_at": "2027-01-02T12:10:00+10:00",
+  "run": "2027-01-02-1200",
+  "editor_notes": "Fact sheet: Chemist Warehouse site offline 1 Jan (ABC + iTnews); ~4,300 AU/NZ customers, declined-payments extract with personal info + last four digits/expiry, hidden several weeks, shut down 29 Dec, will contact customers, reported to authorities (iTnews quoting company statement; attributed to iTnews as single-outlet detail). mycar: detected 23 Dec, statement 31 Dec, names/contact/partial card, in-store not affected (ABC + iTnews agree). Peter Alexander/Smiggle: owned by Solomon Lew, identical statements 31 Dec, data fields and exclusions per ABC, iTnews agrees on fields; unclear if single hack (ABC). Woolworths >$1bn sales losses (iTnews; already in ledger 31 Dec, used as context only). No customer counts given for the three (ABC). Two quotes, 12 and 5 words, attributed to company statements. No wrongdoing alleged against any person; no suspects named. Fresh: disclosures 31 Dec-1 Jan, not in ledger (ledger 'cyber attacks wave' covered Woolworths, CommSec, Singapore only). Headline 69 chars, excerpt under 160, ~480 words, Australian spelling. image_query: places/objects only, no people, no logos."
+}
